@@ -1,0 +1,90 @@
+{
+ "l=2,m=3": {
+  "paper": {
+   "u": -4,
+   "v": 7,
+   "D": 11,
+   "inside": 64,
+   "inside_ok": 64,
+   "max_err_inside": 3.6739403974420623e-16,
+   "outside": 0,
+   "outside_coincident": 0
+  },
+  "narrow": {
+   "u": 0,
+   "v": 2,
+   "D": 2,
+   "inside": 56,
+   "inside_ok": 56,
+   "max_err_inside": 6.123233995736766e-16,
+   "outside": 8,
+   "outside_coincident": 0
+  }
+ },
+ "l=2,m=6": {
+  "paper": {
+   "u": -4,
+   "v": 10,
+   "D": 14,
+   "inside": 4096,
+   "inside_ok": 4096,
+   "max_err_inside": 7.347880794884148e-16,
+   "outside": 0,
+   "outside_coincident": 0
+  },
+  "narrow": {
+   "u": 2,
+   "v": 4,
+   "D": 2,
+   "inside": 3200,
+   "inside_ok": 3200,
+   "max_err_inside": 1.2246467991473533e-15,
+   "outside": 896,
+   "outside_coincident": 0
+  }
+ },
+ "l=3,m=3": {
+  "paper": {
+   "u": -7,
+   "v": 13,
+   "D": 20,
+   "inside": 729,
+   "inside_ok": 729,
+   "max_err_inside": 2.506102189128626e-11,
+   "outside": 0,
+   "outside_coincident": 0
+  },
+  "narrow": {
+   "u": 2,
+   "v": 4,
+   "D": 2,
+   "inside": 513,
+   "inside_ok": 513,
+   "max_err_inside": 4.1648163766400556e-15,
+   "outside": 216,
+   "outside_coincident": 0
+  }
+ },
+ "l=3,m=4": {
+  "paper": {
+   "u": -6,
+   "v": 14,
+   "D": 20,
+   "inside": 6561,
+   "inside_ok": 6561,
+   "max_err_inside": 1.0581625097362035e-10,
+   "outside": 0,
+   "outside_coincident": 0
+  },
+  "narrow": {
+   "u": 3,
+   "v": 5,
+   "D": 2,
+   "inside": 4131,
+   "inside_ok": 4131,
+   "max_err_inside": 5.9880041192891475e-15,
+   "outside": 2430,
+   "outside_coincident": 0
+  }
+ }
+}
