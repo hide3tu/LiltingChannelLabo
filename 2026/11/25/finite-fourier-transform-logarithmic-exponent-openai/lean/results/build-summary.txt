@@ -1,0 +1,7 @@
+warning: OAI/LinearAlgebra/MatrixMultiplication/Model.lean:37:7: `eval.match_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+warning: ComparatorChallenges/ExactFourier.lean:57:8: declaration uses `sorry`
+warning: ComparatorChallenges/ExactFourier.lean:245:8: declaration uses `sorry`
+warning: ComparatorChallenges/ExactFourier.lean:310:8: declaration uses `sorry`
+Build completed successfully (17126 jobs).
+    15426.70 real    113597.44 user     24234.56 sys
+         27714764800  maximum resident set size

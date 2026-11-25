@@ -29,3 +29,42 @@ stage2の複素数は浮動小数点で計算し、差が `1e-6` 未満を一致
 ## 分かっていないこと
 
 `D` は予測の多項式の次数で、論文の構成で実際に使う計算の段数やゲート数ではない。このスクリプトからFFTより何倍速いかは分からない。
+
+## Lean証明の確認（`lean/`）
+
+openai/math コミット `3344da5` の `OAI.LinearAlgebra.FiniteFourier.Main` が、`ComparatorChallenges/ExactFourier.lean` の3定理（`OAI.ExactFourier.main_theorem`、`fourierComplexity`、`batchedFourierComplexity`）を証明しているかを、Comparatorを使わずに項目ごとに確かめたときのスクリプト。M1 Max 64GB、Lean v4.34.1で実行した。
+
+| ファイル | 中身 |
+|---|---|
+| `trace_imports.py` | 入口のモジュールから `OAI.*` の `import` をたどり、必要なファイルの一覧（`deps.txt`）と外部ライブラリ名（`external.txt`）を出す。`python3 trace_imports.py <openai/math>/lean OAI.LinearAlgebra.FiniteFourier.Main` |
+| `lakefile.lean`、`lean-toolchain` | 取り出したファイルをビルドしたプロジェクトの設定。依存は元の `lakefile.lean` と同じコミット・同じ順で宣言した |
+| `Axioms.lean` | 3定理の `#print axioms`。`lake env lean Axioms.lean` |
+| `CompareChallenge.lean` | チャレンジ側と証明側を別々の環境に読み込み、チャレンジで宣言された定数の種類・宇宙パラメータ・型・定義の中身・帰納型の構成子を比べる。定理は型だけ。`lake env lean --run CompareChallenge.lean <チャレンジ> <証明> <定理名...>` |
+
+手順の概要。
+
+1. `trace_imports.py` で依存を取り出し、`OAI/` と `ComparatorChallenges/ExactFourier.lean` を新しいプロジェクトへコピーする（8,115ファイル、1,010,494行）
+2. `lake update` のあと、元のリポジトリの `lean/patches/` から `PrimeNumberTheoremAnd`、`StrongPNT`、`fixed-point-theorems`、`lemmata` の `*-lean4341.patch` を各パッケージで `git apply` する（元の `lakefile.lean` は自動で当てるが、このプロジェクトでは手で当てた）
+3. `lake build OAI.LinearAlgebra.FiniteFourier.Main ComparatorChallenges.ExactFourier`
+4. `Axioms.lean`、`CompareChallenge.lean` を実行する
+5. 比較の検出力の確認として、`sed 's|(1 : ℝ) / (2 : ℕ)|(1 : ℝ) / (3 : ℕ)|g'` でチャレンジの写し `ExactFourierMut.lean` を作り、同じ比較をする
+6. `lake env leanchecker --fresh OAI.LinearAlgebra.FiniteFourier.Main`
+
+`results/` の中身。
+
+| ファイル | 中身 |
+|---|---|
+| `deps.txt`、`external.txt` | 依存するモジュールの一覧と外部ライブラリ名 |
+| `build-summary.txt` | ビルドの警告、完了行、時間と最大メモリ（`/usr/bin/time -l`） |
+| `slowest-modules.txt` | モジュールごとのビルド時間の上位20件 |
+| `axioms.txt` | `#print axioms` の出力 |
+| `compare.txt` | 元のチャレンジと書き換えた写しでの比較の出力 |
+| `leanchecker-summary.txt` | `leanchecker --fresh` の時間・最大メモリ・終了コード |
+
+| 項目 | 結果 |
+|---|---|
+| ビルド | 成功。15,427秒、最大メモリ約27.7GB |
+| 公理 | 3定理とも `propext`、`Classical.choice`、`Quot.sound` |
+| 主張の比較 | カーネルの定数241個すべて一致（コンパイラーだけが使う補助名63個は除外） |
+| 書き換えた写し | `FourierComplexityTheorem`、`BatchedFourierComplexityTheorem` の2件が不一致 |
+| `leanchecker --fresh` | エラーなし。14,549秒、最大メモリ約36.1GB |

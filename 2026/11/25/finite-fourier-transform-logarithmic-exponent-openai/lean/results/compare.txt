@@ -1,0 +1,6 @@
+== ComparatorChallenges.ExactFourier vs OAI.LinearAlgebra.FiniteFourier.Main
+challenge kernel constants: 241, matched: 241, mismatched: 0 (compiler-only names skipped: 63)
+== ComparatorChallenges.ExactFourierMut (both (1 : ℝ) / (2 : ℕ) -> (1 : ℝ) / (3 : ℕ)) vs OAI.LinearAlgebra.FiniteFourier.Main
+MISMATCH OAI.LinearAlgebra.FiniteFourier.BatchedFourierComplexityTheorem: value differs
+MISMATCH OAI.LinearAlgebra.FiniteFourier.FourierComplexityTheorem: value differs
+challenge kernel constants: 241, matched: 239, mismatched: 2 (compiler-only names skipped: 63)
