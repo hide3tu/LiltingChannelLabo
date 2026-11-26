@@ -1,0 +1,111 @@
+== d=2  n_d=17 skew=True inrange=True lemmas={'2': True}
+ log10 ||Maug||=60.485  log10 k0={'1': 0.0, '2': 28.7231682486616}  log10 T0=63.024  log10 kappa=-65.508 ctime=756006
+ event: runs=20000000 tau=4.000e+14 ties=0 time=44.2s  rps cps=[216, True] s1 starts ok=True
+ two-player: T=200000 ties=0 i==j=True match=True gapmatch=True time=0.5s
+ gap table (T, gap, gap*T^(1/(d+1))):
+    [1, '2.000000e+00', '2.000000e+00']
+    [178, '1.123596e-02', '6.320479e-02']
+    [17783, '1.124670e-04', '2.935576e-03']
+    [1778279, '1.124683e-06', '1.362584e-04']
+    [237137371, '8.433930e-09', '5.220314e-06']
+    [23713737057, '8.433930e-11', '2.423055e-07']
+    [2371373705662, '8.433930e-13', '1.124683e-08']
+    [316227766016838, '6.324555e-15', '4.308869e-10']
+ slopes: [['1e2-1e4', -1.0], ['1e4-1e6', -1.0], ['1e6-1e8', -1.0], ['1e8-1e10', -1.0], ['1e10-1e12', -1.0], ['1e12-1e14', -1.0], ['1e14-1e16', -1.0]]
+ min over samples log10(gap / (kappa T^-1/(d+1))) = 56.14
+ formula gap>=bound all: True  L5 ineq: True  L26: {'2': True}
+   K/k0=1.0e+00 log10T=63.02 log10gap=-62.72 log10(gap*T^a)=-41.715
+   K/k0=1.3e+00 log10T=91.35 log10gap=-91.05 log10(gap*T^a)=-60.597
+   K/k0=4.0e+00 log10T=93.07 log10gap=-92.77 log10(gap*T^a)=-61.742
+   K/k0=3.1e+01 log10T=95.74 log10gap=-95.28 log10(gap*T^a)=-63.370
+   K/k0=3.0e+02 log10T=98.71 log10gap=-96.78 log10(gap*T^a)=-63.875
+   K/k0=3.0e+03 log10T=101.70 log10gap=-97.79 log10(gap*T^a)=-63.885
+   K/k0=3.0e+04 log10T=104.70 log10gap=-98.79 log10(gap*T^a)=-63.886
+   K/k0=3.0e+05 log10T=107.70 log10gap=-99.79 log10(gap*T^a)=-63.886
+   K/k0=3.0e+06 log10T=110.70 log10gap=-100.79 log10(gap*T^a)=-63.886
+   K/k0=3.0e+07 log10T=113.70 log10gap=-101.79 log10(gap*T^a)=-63.886
+   K/k0=3.0e+08 log10T=116.70 log10gap=-102.79 log10(gap*T^a)=-63.886
+   K/k0=3.0e+08 log10T=116.70 log10gap=-102.79 log10(gap*T^a)=-63.886
+ formula slopes (log10T, slope): [[107.7, -0.3333], [109.27, -0.3333], [110.7, -0.3333], [112.27, -0.3333], [113.7, -0.3333], [115.27, -0.3333]]
+  win end-of-PhaseA chain, k=k0+0 runs 24 ties 0 cps True [(2, True, True)]
+  win end-of-PhaseA chain, k=k0+1 runs 24 ties 0 cps True [(2, True, True)]
+  win end-of-PhaseA chain, k=k0+10^28.72 runs 24 ties 0 cps True [(2, True, True)]
+  win end-of-PhaseA chain, k=k0+10^29.72 runs 24 ties 0 cps True [(2, True, True)]
+  win end-of-PhaseA chain, k=k0+10^34.72 runs 24 ties 0 cps True [(2, True, True)]
+ phaseA samples {'n': 400, 'mismatches': 0, 'ties': 0} total_s 45.3
+== d=3  n_d=34 skew=True inrange=True lemmas={'2': True, '3': True}
+ log10 ||Maug||=400.270  log10 k0={'1': 0.0, '2': 28.7231682486616, '3': 120.5090213505239}  log10 T0=371.376  log10 kappa=-410.147 ctime=42336336006
+ event: runs=10000000 tau=1.000e+14 ties=0 time=81.1s  rps cps=[215, True] s1 starts ok=True
+ two-player: T=200000 ties=0 i==j=True match=True gapmatch=True time=2.3s
+ gap table (T, gap, gap*T^(1/(d+1))):
+    [1, '2.000000e+00', '2.000000e+00']
+    [133, '1.503759e-02', '5.106711e-02']
+    [13335, '1.499813e-04', '1.611704e-03']
+    [1333521, '1.499789e-06', '5.096595e-05']
+    [100000000, '2.000000e-08', '2.000000e-06']
+    [10000000000, '2.000000e-10', '6.324555e-08']
+    [1000000000000, '2.000000e-12', '2.000000e-09']
+    [100000000000000, '2.000000e-14', '6.324555e-11']
+ slopes: [['1e2-1e4', -1.0], ['1e4-1e6', -1.0], ['1e6-1e8', -1.0], ['1e8-1e10', -1.0], ['1e10-1e12', -1.0], ['1e12-1e14', -1.0]]
+ min over samples log10(gap / (kappa T^-1/(d+1))) = 399.95
+ formula gap>=bound all: True  L5 ineq: True  L26: {'2': True, '3': True}
+   K/k0=1.0e+00 log10T=371.38 log10gap=-371.07 log10(gap*T^a)=-278.231
+   K/k0=4.0e+00 log10T=493.69 log10gap=-493.39 log10(gap*T^a)=-369.966
+   K/k0=3.0e+02 log10T=501.20 log10gap=-500.90 log10(gap*T^a)=-375.597
+   K/k0=3.0e+04 log10T=509.19 log10gap=-508.89 log10(gap*T^a)=-381.592
+   K/k0=3.0e+06 log10T=517.19 log10gap=-516.89 log10(gap*T^a)=-387.592
+   K/k0=3.0e+08 log10T=525.19 log10gap=-524.89 log10(gap*T^a)=-393.592
+   K/k0=3.0e+10 log10T=533.19 log10gap=-532.89 log10(gap*T^a)=-399.592
+   K/k0=3.0e+12 log10T=541.19 log10gap=-540.89 log10(gap*T^a)=-405.589
+   K/k0=3.0e+14 log10T=549.19 log10gap=-544.98 log10(gap*T^a)=-407.682
+   K/k0=3.0e+16 log10T=557.19 log10gap=-546.98 log10(gap*T^a)=-407.682
+   K/k0=3.0e+18 log10T=565.19 log10gap=-548.98 log10(gap*T^a)=-407.682
+   K/k0=3.0e+19 log10T=569.19 log10gap=-549.98 log10(gap*T^a)=-407.682
+ formula slopes (log10T, slope): [[557.19, -0.25], [559.28, -0.25], [561.19, -0.25], [563.28, -0.25], [565.19, -0.25], [567.28, -0.25]]
+  win end-of-PhaseA chain, k=k0+0 runs 42 ties 0 cps True [(2, True, True), (3, True, True)]
+  win end-of-PhaseA chain, k=k0+1 runs 42 ties 0 cps True [(2, True, True), (3, True, True)]
+  win end-of-PhaseA chain, k=k0+10^120.51 runs 42 ties 0 cps True [(2, True, True), (3, True, True)]
+  win end-of-PhaseA chain, k=k0+10^121.51 runs 42 ties 0 cps True [(2, True, True), (3, True, True)]
+  win end-of-PhaseA chain, k=k0+10^126.51 runs 42 ties 0 cps True [(2, True, True), (3, True, True)]
+  win inner L2 Phase-B window, K=10^28.723 runs 24 ties 0 cps True [(2, True, True)]
+  win inner L2 Phase-B window, K=10^28.723 runs 24 ties 0 cps True [(2, True, True)]
+  win inner L2 Phase-B window, K=10^120.509 runs 24 ties 0 cps True [(2, True, True)]
+ phaseA samples {'n': 400, 'mismatches': 0, 'ties': 0} total_s 84.5
+== d=4  n_d=55 skew=True inrange=True lemmas={'2': True, '3': True, '4': True}
+ log10 ||Maug||=3376.535  log10 k0={'1': 0.0, '2': 28.7231682486616, '3': 120.5090213505239, '4': 771.3674404840909}  log10 T0=3099.561  log10 kappa=-3391.737 ctime=2963543520420006
+ event: runs=3000000 tau=9.000e+12 ties=0 time=183.1s  rps cps=[213, True] s1 starts ok=True
+ two-player: T=200000 ties=0 i==j=True match=True gapmatch=True time=17.9s
+ gap table (T, gap, gap*T^(1/(d+1))):
+    [1, '2.000000e+00', '2.000000e+00']
+    [100, '2.000000e-02', '5.023773e-02']
+    [5623, '3.556820e-04', '2.000118e-03']
+    [421697, '4.742742e-06', '6.324549e-05']
+    [23713737, '8.433930e-08', '2.517851e-06']
+    [1778279410, '1.124683e-09', '7.962143e-08']
+    [100000000000, '2.000000e-11', '3.169786e-09']
+    [7498942093325, '2.667043e-13', '1.002374e-10']
+ slopes: [['1e2-1e4', -1.0], ['1e4-1e6', -1.0], ['1e6-1e8', -1.0], ['1e8-1e10', -1.0], ['1e10-1e12', -1.0], ['1e12-1e14', -1.0]]
+ min over samples log10(gap / (kappa T^-1/(d+1))) = 3381.74
+ formula gap>=bound all: True  L5 ineq: True  L26: {'2': True, '3': True, '4': True}
+   K/k0=1.0e+00 log10T=3099.56 log10gap=-3099.26 log10(gap*T^a)=-2479.348
+   K/k0=3.0e+06 log10T=3902.62 log10gap=-3902.31 log10(gap*T^a)=-3121.791
+   K/k0=3.0e+14 log10T=3942.62 log10gap=-3942.31 log10(gap*T^a)=-3153.791
+   K/k0=3.0e+22 log10T=3982.62 log10gap=-3982.31 log10(gap*T^a)=-3185.791
+   K/k0=3.0e+30 log10T=4022.62 log10gap=-4022.31 log10(gap*T^a)=-3217.791
+   K/k0=3.0e+38 log10T=4062.62 log10gap=-4062.31 log10(gap*T^a)=-3249.791
+   K/k0=3.0e+46 log10T=4102.62 log10gap=-4102.31 log10(gap*T^a)=-3281.791
+   K/k0=3.0e+54 log10T=4142.62 log10gap=-4142.31 log10(gap*T^a)=-3313.791
+   K/k0=3.0e+62 log10T=4182.62 log10gap=-4182.31 log10(gap*T^a)=-3345.791
+   K/k0=3.0e+70 log10T=4222.62 log10gap=-4222.31 log10(gap*T^a)=-3377.791
+   K/k0=3.0e+78 log10T=4262.62 log10gap=-4240.85 log10(gap*T^a)=-3388.328
+   K/k0=3.0e+79 log10T=4267.62 log10gap=-4241.85 log10(gap*T^a)=-3388.328
+ formula slopes (log10T, slope): [[4252.62, -0.2], [4255.23, -0.2], [4257.62, -0.2], [4260.23, -0.2], [4262.62, -0.2], [4265.23, -0.2]]
+  win end-of-PhaseA chain, k=k0+0 runs 64 ties 0 cps True [(2, True, True), (3, True, True), (4, True, True)]
+  win end-of-PhaseA chain, k=k0+1 runs 64 ties 0 cps True [(2, True, True), (3, True, True), (4, True, True)]
+  win end-of-PhaseA chain, k=k0+10^771.37 runs 64 ties 0 cps True [(2, True, True), (3, True, True), (4, True, True)]
+  win end-of-PhaseA chain, k=k0+10^772.37 runs 64 ties 0 cps True [(2, True, True), (3, True, True), (4, True, True)]
+  win end-of-PhaseA chain, k=k0+10^777.37 runs 64 ties 0 cps True [(2, True, True), (3, True, True), (4, True, True)]
+  win inner L3 Phase-B window, K=10^120.509 runs 42 ties 0 cps True [(2, True, True), (3, True, True)]
+  win inner L3 Phase-B window, K=10^120.509 runs 42 ties 0 cps True [(2, True, True), (3, True, True)]
+  win inner L3 Phase-B window, K=10^771.367 runs 42 ties 0 cps True [(2, True, True), (3, True, True)]
+ phaseA samples {'n': 150, 'mismatches': 0, 'ties': 0} total_s 214.4

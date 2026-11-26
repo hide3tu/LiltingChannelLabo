@@ -9,6 +9,7 @@ Companion code for experiments and benchmarks published on [lilting channel](htt
 
 | 日付 | 実験 | 記事 |
 |---|---|---|
+| 2026-11-26 | [Cogenticの架空プレイ論文の構成A_dを組んで回す（ドラフト）](2026/11/26/cogentic-gemini-research-papers-integer-factorization/) | [JA](https://www.lilting.ch/articles/cogentic-gemini-research-papers-integer-factorization) |
 | 2026-11-25 | [有限フーリエ変換の対数指数1/2の論文の予測式を検算（ドラフト）](2026/11/25/finite-fourier-transform-logarithmic-exponent-openai/) | [JA](https://www.lilting.ch/articles/finite-fourier-transform-logarithmic-exponent-openai) |
 | 2026-10-12 | [DSHをQwenとDeepSeekのAPIにつないだコード修正実験](2026/10/12/deepseek-harness-dsh/) | [JA](https://www.lilting.ch/articles/deepseek-harness-dsh) / [EN](https://www.lilting.ch/en/articles/deepseek-harness-dsh) |
 | 2026-10-05 | [WordPress MCP AdapterからQwenに記事を要約させる](2026/10/05/wordpress-mcp-adapter/) | [JA](https://www.lilting.ch/articles/wordpress-mcp-adapter) / [EN](https://www.lilting.ch/en/articles/wordpress-mcp-adapter) |
