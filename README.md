@@ -9,6 +9,7 @@ Companion code for experiments and benchmarks published on [lilting channel](htt
 
 | 日付 | 実験 | 記事 |
 |---|---|---|
+| 2026-11-29 | [jcode.pl 2.13.1.7をPerl 5.40で動かしてEncodeと突き合わせる（ドラフト）](2026/11/29/jcode-pl-2-13-1-7-perl-5-40-test/) | [JA](https://www.lilting.ch/articles/jcode-pl-2-13-1-7-perl-5-40-test) |
 | 2026-11-26 | [Cogenticの架空プレイ論文の構成A_dを組んで回す（ドラフト）](2026/11/26/cogentic-gemini-research-papers-integer-factorization/) | [JA](https://www.lilting.ch/articles/cogentic-gemini-research-papers-integer-factorization) |
 | 2026-11-25 | [有限フーリエ変換の対数指数1/2の論文の予測式を検算（ドラフト）](2026/11/25/finite-fourier-transform-logarithmic-exponent-openai/) | [JA](https://www.lilting.ch/articles/finite-fourier-transform-logarithmic-exponent-openai) |
 | 2026-10-12 | [DSHをQwenとDeepSeekのAPIにつないだコード修正実験](2026/10/12/deepseek-harness-dsh/) | [JA](https://www.lilting.ch/articles/deepseek-harness-dsh) / [EN](https://www.lilting.ch/en/articles/deepseek-harness-dsh) |
