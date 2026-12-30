@@ -9,6 +9,7 @@ Companion code for experiments and benchmarks published on [lilting channel](htt
 
 | 日付 | 実験 | 記事 |
 |---|---|---|
+| 2026-12-30 | [NatuPyの19点と簡易メッシュを動かして見るビューア（ドラフト）](2026/12/30/natupy-breast-sway-fem-reduced-order-model/) | [ローカルプレビュー](http://localhost:4321/articles/natupy-breast-sway-fem-reduced-order-model) |
 | 2026-12-29 | [ジャンクのSurface GoにDebian 13とlabwcを入れて管理端末にした（ドラフト）](2026/12/29/surface-go-lte-debian-labwc-agent-terminal/) | [ローカルプレビュー](http://localhost:4321/articles/surface-go-lte-debian-labwc-agent-terminal) |
 | 2026-12-04 | [Qwen4-35B-A3BをEVO-X2とM1 Max 64GBで動かす（ドラフト）](2026/12/04/qwen4-35b-a3b-evo-x2-m1max-test/) | [JA](https://www.lilting.ch/articles/qwen4-35b-a3b-evo-x2-m1max-test) |
 | 2026-11-29 | [jcode.pl 2.13.1.7をPerl 5.40で動かしてEncodeと突き合わせる（ドラフト）](2026/11/29/jcode-pl-2-13-1-7-perl-5-40-test/) | [JA](https://www.lilting.ch/articles/jcode-pl-2-13-1-7-perl-5-40-test) |
