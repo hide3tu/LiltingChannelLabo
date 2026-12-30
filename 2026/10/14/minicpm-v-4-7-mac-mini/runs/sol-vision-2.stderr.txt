@@ -1,0 +1,19 @@
+Reading prompt from stdin...
+       14.08 real         0.38 user         0.38 sys
+           161398784  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               32541  page reclaims
+                4406  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 222  messages sent
+                7037  messages received
+                  21  signals received
+                2356  voluntary context switches
+               16268  involuntary context switches
+            55226591  instructions retired
+            30511654  cycles elapsed
+             1835344  peak memory footprint

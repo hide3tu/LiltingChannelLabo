@@ -1,0 +1,1061 @@
+0.00.094.706 I srv    load_model: loading model '~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf'
+0.00.785.045 I srv    load_model: [mtmd] estimated worst-case memory usage of mmproj is 1067.65 MiB
+0.00.972.318 E llama_init_from_model: failed to initialize the context: dflash requires ctx_other to be set (this warning is normal during memory fitting)
+0.00.989.957 E srv    load_model: [spec] failed to measure draft model memory: failed to create llama_context from model
+0.00.989.967 I common_init_result: fitting params to device memory ...
+0.00.989.967 I common_init_result: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+[moe-ssd] init pack=on pack_layers=40/40 bank=640 shared=on experts=256 io_threads=4 stride0=1351680 preadv=on park_window=on
+[moe-ssd] lookahead-prefetch: on depth=8 reserved=[624,640)
+[moe-ssd] decode-cache: 预读与缓存共用一个 LRU 窗口（窗口 40 slot，K=8）
+[moe-ssd] decode-cache: 按层宽度 off（均匀）（前几层 0:40 1:40 2:40 3:40 4:40 5:40 ）
+[moe-ssd] decode-cache: 窗口覆盖批宽 1..4（投机验证也走窗口）
+[moe-ssd] decode-cache: 预读保留，改为写进目标层窗口（depth=8）
+[moe-ssd] decode-cache: on cache=32 + prefetch=8 slots/layer × 40 层 = 1280 slots (1650 MiB，与 640-slot 的 prefill 共享 bank 同处一块 base)
+[moe-ssd] decode-cache: 40 层绑定 decode 张量（每层 40 = cache 32 + prefetch 8 slot，pack ok）
+[moe-ssd] init pack=on pack_layers=40/40 bank=640 shared=on experts=256 io_threads=4 stride0=1351680 preadv=on park_window=on
+[moe-ssd] lookahead-prefetch: on depth=8 reserved=[624,640)
+[moe-ssd] decode-cache: 预读与缓存共用一个 LRU 窗口（窗口 40 slot，K=8）
+[moe-ssd] decode-cache: 按层宽度 off（均匀）（前几层 0:40 1:40 2:40 3:40 4:40 5:40 ）
+[moe-ssd] decode-cache: 窗口覆盖批宽 1..4（投机验证也走窗口）
+[moe-ssd] decode-cache: 预读保留，改为写进目标层窗口（depth=8）
+[moe-ssd] decode-cache: on cache=32 + prefetch=8 slots/layer × 40 层 = 1280 slots (1650 MiB，与 640-slot 的 prefill 共享 bank 同处一块 base)
+[moe-ssd] decode-cache: 40 层绑定 decode 张量（每层 40 = cache 32 + prefetch 8 slot，pack ok）
+0.01.744.340 W llama_context: n_ctx_seq (8192) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+0.01.813.937 I srv    load_model: loading draft model '~/.cache/lilting-experiments/minicpm-v47-dspark/dspark-local-f16.gguf'
+0.02.492.342 W llama_context: n_ctx_seq (8192) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+0.03.412.354 I srv    load_model: loaded multimodal model, '~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/mmproj-model-f16.gguf'
+0.03.412.380 I srv    load_model: initializing slots, n_slots = 1
+[moe-ssd] layer l=0 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=9.5ms pread_sum=34.0ms pread_max=2.8ms bytes=19.3MiB par=3.58
+[moe-ssd] layer l=1 tok=2 used=8 unique=16 miss=16 hit=0 pack=1 nth=4 pread_wall=12.1ms pread_sum=45.2ms pread_max=3.6ms bytes=20.6MiB par=3.73
+[moe-ssd] layer l=19 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=7.9ms pread_sum=28.6ms pread_max=2.8ms bytes=19.3MiB par=3.62
+[moe-ssd] layer l=39 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=9.9ms pread_sum=35.7ms pread_max=3.1ms bytes=19.3MiB par=3.59
+[moe-ssd] prefill #1 tok=2 used=8 layers=40 unique/l=14 miss=580 hit=0 pack=40/40 nth=4 pread_wall=377ms pread_sum=1356ms bytes=748MiB par=3.60 io=1984MiB/s readall=748MiB calls=580 realio=1984MiB/s span=1 pmgmt=376.7ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=579 avg_run=1.0 max_run=2 zerocopy=100%
+0.03.970.794 I common_context_can_seq_rm: the context supports bounded partial sequence removal
+0.03.997.216 I common_speculative_impl_draft_dflash: adding speculative implementation 'draft-dspark'
+0.03.997.217 I common_speculative_impl_draft_dflash: - n_max=3, n_min=0, p_min=0.00
+0.03.997.218 I common_speculative_impl_draft_dflash: - block_size=15, mask_token_id=248076, n_extract=5
+0.04.010.270 I srv    load_model: speculative decoding context initialized
+0.04.010.272 I slot   load_model: id  0 | task -1 | new slot, n_ctx = 8192
+0.04.017.991 I srv    load_model: prompt cache is disabled - use `--cache-ram N` to enable it
+0.04.017.993 I srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+0.04.017.993 I srv    load_model: context checkpoints disabled
+0.04.021.505 W srv          init: --cache-idle-slots requires --kv-unified, disabling
+0.04.052.057 I init: chat template, example_format: '<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+'
+0.04.058.045 I srv          init: init: chat template, thinking = 0
+0.04.059.009 I srv  update_slots: all slots are idle
+0.04.142.980 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+0.04.143.010 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+[moe-ssd] layer l=0 tok=7 used=8 unique=48 miss=48 hit=0 pack=1 nth=4 pread_wall=28.3ms pread_sum=109.5ms pread_max=3.0ms bytes=61.9MiB par=3.87
+[moe-ssd] layer l=1 tok=7 used=8 unique=43 miss=43 hit=0 pack=1 nth=4 pread_wall=25.1ms pread_sum=95.6ms pread_max=2.8ms bytes=55.4MiB par=3.82
+[moe-ssd] layer l=19 tok=7 used=8 unique=27 miss=27 hit=0 pack=1 nth=4 pread_wall=13.0ms pread_sum=49.1ms pread_max=2.3ms bytes=34.8MiB par=3.77
+[moe-ssd] layer l=39 tok=7 used=8 unique=31 miss=31 hit=0 pack=1 nth=4 pread_wall=20.1ms pread_sum=76.7ms pread_max=2.9ms bytes=40.0MiB par=3.82
+[moe-ssd] prefill #2 tok=7 used=8 layers=40 unique/l=30 miss=1197 hit=0 pack=40/40 nth=4 pread_wall=680ms pread_sum=2567ms bytes=1543MiB par=3.77 io=2268MiB/s readall=1543MiB calls=1197 realio=2268MiB/s span=1 pmgmt=713.4ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=1192 avg_run=1.0 max_run=2 zerocopy=100%
+0.05.221.675 I srv  process_chun: processing image...
+0.05.492.723 W find_slot: non-consecutive token position 7 after 6 for sequence 0 with 60 new tokens
+0.05.492.749 W find_slot: non-consecutive token position 7 after 6 for sequence 0 with 60 new tokens
+[moe-ssd] prefill #3 tok=60 used=8 layers=40 unique/l=81 miss=3248 hit=0 pack=40/40 nth=4 pread_wall=2041ms pread_sum=8004ms bytes=4187MiB par=3.92 io=2051MiB/s readall=4187MiB calls=3248 realio=2051MiB/s span=1 pmgmt=2060.6ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=3238 avg_run=1.0 max_run=3 zerocopy=100%
+0.08.128.179 I srv  process_chun: image processed in 2906 ms
+0.08.128.183 I srv  process_chun: processing image...
+0.08.607.194 I srv  process_chun: image processed in 479 ms
+[moe-ssd] prefill #4 tok=2 used=8 layers=40 unique/l=12 miss=481 hit=0 pack=40/40 nth=4 pread_wall=283ms pread_sum=1001ms bytes=620MiB par=3.54 io=2189MiB/s readall=620MiB calls=481 realio=2189MiB/s span=1 pmgmt=352.2ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=479 avg_run=1.0 max_run=2 zerocopy=100%
+0.09.011.399 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =     69, progress = 0.16, t =   4.87 s / 14.17 tokens per second
+0.09.011.416 I srv  process_chun: processing image...
+0.09.245.921 W find_slot: non-consecutive token position 10 after 9 for sequence 0 with 60 new tokens
+0.09.245.949 W find_slot: non-consecutive token position 10 after 9 for sequence 0 with 60 new tokens
+[moe-ssd] prefill #5 tok=60 used=8 layers=40 unique/l=81 miss=3240 hit=0 pack=40/40 nth=4 pread_wall=1982ms pread_sum=7779ms bytes=4177MiB par=3.92 io=2107MiB/s readall=4177MiB calls=3240 realio=2107MiB/s span=1 pmgmt=1942.5ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=3227 avg_run=1.0 max_run=2 zerocopy=100%
+0.11.794.929 I srv  process_chun: image processed in 2783 ms
+0.11.794.933 I srv  process_chun: processing image...
+0.12.004.295 I srv  process_chun: image processed in 210 ms
+[moe-ssd] prefill #6 tok=2 used=8 layers=40 unique/l=15 miss=599 hit=0 pack=40/40 nth=4 pread_wall=356ms pread_sum=1299ms bytes=772MiB par=3.64 io=2167MiB/s readall=772MiB calls=599 realio=2167MiB/s span=1 pmgmt=407.0ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=599 avg_run=1.0 max_run=1 zerocopy=100%
+0.12.444.483 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =    131, progress = 0.30, t =   8.30 s / 15.78 tokens per second
+0.12.444.499 I srv  process_chun: processing image...
+0.12.641.467 W find_slot: non-consecutive token position 13 after 12 for sequence 0 with 60 new tokens
+0.12.641.490 W find_slot: non-consecutive token position 13 after 12 for sequence 0 with 60 new tokens
+[moe-ssd] prefill #7 tok=60 used=8 layers=40 unique/l=87 miss=3483 hit=0 pack=40/40 nth=4 pread_wall=2157ms pread_sum=8486ms bytes=4490MiB par=3.93 io=2082MiB/s readall=4490MiB calls=3483 realio=2082MiB/s span=1 pmgmt=2115.5ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=3473 avg_run=1.0 max_run=2 zerocopy=100%
+0.15.366.231 I srv  process_chun: image processed in 2921 ms
+0.15.366.235 I srv  process_chun: processing image...
+0.15.566.374 I srv  process_chun: image processed in 200 ms
+[moe-ssd] prefill #8 tok=3 used=8 layers=40 unique/l=19 miss=768 hit=0 pack=40/40 nth=4 pread_wall=494ms pread_sum=1836ms bytes=990MiB par=3.72 io=2006MiB/s readall=990MiB calls=768 realio=2006MiB/s span=1 pmgmt=540.7ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=766 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] total[prefill]: miss=13596 bytes=17526.1 MiB pread=32328ms
+0.16.237.282 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =    194, progress = 0.44, t =  12.09 s / 16.04 tokens per second
+0.16.237.298 I srv  process_chun: processing image...
+0.16.445.609 W find_slot: non-consecutive token position 17 after 16 for sequence 0 with 60 new tokens
+0.16.445.638 W find_slot: non-consecutive token position 17 after 16 for sequence 0 with 60 new tokens
+0.19.395.216 I srv  process_chun: image processed in 3156 ms
+0.19.395.220 I srv  process_chun: processing image...
+0.19.596.493 I srv  process_chun: image processed in 201 ms
+0.20.029.193 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =    256, progress = 0.58, t =  15.89 s / 16.11 tokens per second
+0.20.029.226 I srv  process_chun: processing image...
+0.20.226.480 W find_slot: non-consecutive token position 20 after 19 for sequence 0 with 60 new tokens
+0.20.226.520 W find_slot: non-consecutive token position 20 after 19 for sequence 0 with 60 new tokens
+0.23.031.679 I srv  process_chun: image processed in 3002 ms
+0.23.031.684 I srv  process_chun: processing image...
+0.23.252.984 I srv  process_chun: image processed in 222 ms
+0.26.881.966 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 145
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 441
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.26.881.968 E decode: failed to initialize batch
+0.26.881.969 E llama_decode: failed to decode, ret = -1
+0.26.881.970 W draft: llama_decode returned -1
+[moe-ssd] layer l=0 tok=1 used=8 unique=8 miss=8 hit=0 pack=1 nth=4 pread_wall=6.1ms pread_sum=22.6ms pread_max=3.0ms bytes=10.3MiB par=3.69
+[moe-ssd] layer l=1 tok=1 used=8 unique=8 miss=7 hit=1 pack=1 nth=4 pread_wall=4.2ms pread_sum=14.2ms pread_max=3.5ms bytes=9.0MiB par=3.40
+[moe-ssd] layer l=19 tok=1 used=8 unique=8 miss=6 hit=2 pack=1 nth=4 pread_wall=2.7ms pread_sum=8.0ms pread_max=2.0ms bytes=7.7MiB par=2.93
+[moe-ssd] layer l=39 tok=1 used=8 unique=8 miss=6 hit=2 pack=1 nth=4 pread_wall=3.6ms pread_sum=11.6ms pread_max=3.0ms bytes=7.7MiB par=3.20
+[moe-ssd] decode #1 tok=1 used=8 layers=40 unique/l=8 miss=270 hit=50 pack=40/40 nth=4 pread_wall=158ms pread_sum=515ms bytes=348MiB par=3.26 io=2205MiB/s readall=15915MiB calls=12346 realio=100813MiB/s span=1 pmgmt=7841.2ms pfskip=18 pfwait=0/0.0ms pfread=163 pfpub=163 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=269 avg_run=1.0 max_run=2 zerocopy=100%
+0.27.162.906 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 146
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 442
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.27.162.908 E decode: failed to initialize batch
+0.27.162.908 E llama_decode: failed to decode, ret = -1
+0.27.162.909 W draft: llama_decode returned -1
+[moe-ssd] layer l=0 tok=1 used=8 unique=8 miss=7 hit=1 pack=1 nth=4 pread_wall=4.6ms pread_sum=14.9ms pread_max=2.9ms bytes=9.0MiB par=3.24
+[moe-ssd] layer l=1 tok=1 used=8 unique=8 miss=6 hit=2 pack=1 nth=4 pread_wall=5.5ms pread_sum=18.6ms pread_max=4.3ms bytes=7.7MiB par=3.37
+[moe-ssd] layer l=19 tok=1 used=8 unique=8 miss=3 hit=5 pack=1 nth=3 pread_wall=1.5ms pread_sum=2.2ms pread_max=1.4ms bytes=3.9MiB par=1.51
+[moe-ssd] layer l=39 tok=1 used=8 unique=8 miss=4 hit=4 pack=1 nth=4 pread_wall=1.9ms pread_sum=4.8ms pread_max=1.9ms bytes=5.2MiB par=2.51
+[moe-ssd] decode #2 tok=1 used=8 layers=40 unique/l=8 miss=101 hit=219 pack=40/40 nth=4 pread_wall=69ms pread_sum=187ms bytes=130MiB par=2.73 io=1895MiB/s readall=258MiB calls=200 realio=3752MiB/s span=1 pmgmt=70.7ms pfskip=11 pfwait=0/0.0ms pfread=103 pfpub=103 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=168 usedpf=0 runs=101 avg_run=1.0 max_run=1 zerocopy=100%
+0.27.333.866 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 147
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 443
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.27.333.869 E decode: failed to initialize batch
+0.27.333.873 E llama_decode: failed to decode, ret = -1
+0.27.333.874 W draft: llama_decode returned -1
+[moe-ssd] decode #3 tok=1 used=8 layers=40 unique/l=8 miss=75 hit=245 pack=40/40 nth=4 pread_wall=54ms pread_sum=126ms bytes=97MiB par=2.35 io=1806MiB/s readall=195MiB calls=151 realio=3636MiB/s span=1 pmgmt=53.5ms pfskip=10 pfwait=0/0.0ms pfread=78 pfpub=78 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=378 usedpf=0 runs=75 avg_run=1.0 max_run=1 zerocopy=100%
+0.27.491.056 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 148
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 444
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.27.491.058 E decode: failed to initialize batch
+0.27.491.058 E llama_decode: failed to decode, ret = -1
+0.27.491.059 W draft: llama_decode returned -1
+[moe-ssd] decode #4 tok=1 used=8 layers=40 unique/l=8 miss=52 hit=268 pack=40/40 nth=4 pread_wall=38ms pread_sum=90ms bytes=67MiB par=2.38 io=1774MiB/s readall=155MiB calls=120 realio=4093MiB/s span=1 pmgmt=39.8ms pfskip=8 pfwait=0/0.0ms pfread=68 pfpub=68 pfhit=0 pfpredict=0 pevsave=2 pevforced=0 pfcached=607 usedpf=4 runs=52 avg_run=1.0 max_run=1 zerocopy=100%
+0.27.628.303 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 149
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 445
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.27.628.305 E decode: failed to initialize batch
+0.27.628.305 E llama_decode: failed to decode, ret = -1
+0.27.628.305 W draft: llama_decode returned -1
+[moe-ssd] decode #5 tok=1 used=8 layers=40 unique/l=8 miss=110 hit=210 pack=40/40 nth=4 pread_wall=84ms pread_sum=215ms bytes=142MiB par=2.56 io=1683MiB/s readall=266MiB calls=206 realio=3151MiB/s span=1 pmgmt=83.7ms pfskip=13 pfwait=0/0.0ms pfread=94 pfpub=94 pfhit=0 pfpredict=0 pevsave=7 pevforced=0 pfcached=770 usedpf=7 runs=110 avg_run=1.0 max_run=1 zerocopy=100%
+0.27.814.984 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 150
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 446
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.27.814.986 E decode: failed to initialize batch
+0.27.814.986 E llama_decode: failed to decode, ret = -1
+0.27.814.986 W draft: llama_decode returned -1
+[moe-ssd] decode #6 tok=1 used=8 layers=40 unique/l=8 miss=58 hit=262 pack=40/40 nth=4 pread_wall=46ms pread_sum=119ms bytes=75MiB par=2.57 io=1611MiB/s readall=152MiB calls=118 realio=3277MiB/s span=1 pmgmt=46.7ms pfskip=4 pfwait=0/0.0ms pfread=64 pfpub=64 pfhit=0 pfpredict=0 pevsave=17 pevforced=0 pfcached=1010 usedpf=28 runs=58 avg_run=1.0 max_run=1 zerocopy=100%
+0.27.969.516 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 151
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 447
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.27.969.521 E decode: failed to initialize batch
+0.27.969.521 E llama_decode: failed to decode, ret = -1
+0.27.969.524 W draft: llama_decode returned -1
+[moe-ssd] decode #7 tok=1 used=8 layers=40 unique/l=8 miss=48 hit=272 pack=40/40 nth=4 pread_wall=41ms pread_sum=93ms bytes=62MiB par=2.25 io=1503MiB/s readall=135MiB calls=105 realio=3289MiB/s span=1 pmgmt=42.4ms pfskip=2 pfwait=0/0.0ms pfread=55 pfpub=55 pfhit=0 pfpredict=0 pevsave=34 pevforced=0 pfcached=1258 usedpf=46 runs=48 avg_run=1.0 max_run=1 zerocopy=100%
+0.28.107.170 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 152
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 448
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.28.107.172 E decode: failed to initialize batch
+0.28.107.172 E llama_decode: failed to decode, ret = -1
+0.28.107.173 W draft: llama_decode returned -1
+[moe-ssd] decode #8 tok=1 used=8 layers=40 unique/l=8 miss=37 hit=283 pack=40/40 nth=4 pread_wall=27ms pread_sum=52ms bytes=48MiB par=1.97 io=1797MiB/s readall=80MiB calls=62 realio=3010MiB/s span=1 pmgmt=28.5ms pfskip=3 pfwait=0/0.0ms pfread=27 pfpub=27 pfhit=0 pfpredict=0 pevsave=48 pevforced=0 pfcached=1539 usedpf=60 runs=37 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] total[decode]: miss=26904 bytes=34680.9 MiB pread=64946ms
+0.28.228.182 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 153
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 449
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.28.228.184 E decode: failed to initialize batch
+0.28.228.185 E llama_decode: failed to decode, ret = -1
+0.28.228.185 W draft: llama_decode returned -1
+0.28.374.742 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 154
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 450
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.28.374.745 E decode: failed to initialize batch
+0.28.374.746 E llama_decode: failed to decode, ret = -1
+0.28.374.746 W draft: llama_decode returned -1
+0.28.492.245 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 155
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 451
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.28.492.248 E decode: failed to initialize batch
+0.28.492.248 E llama_decode: failed to decode, ret = -1
+0.28.492.248 W draft: llama_decode returned -1
+0.28.618.742 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 156
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 452
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.28.618.744 E decode: failed to initialize batch
+0.28.618.745 E llama_decode: failed to decode, ret = -1
+0.28.618.745 W draft: llama_decode returned -1
+0.28.780.190 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 157
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 453
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.28.780.193 E decode: failed to initialize batch
+0.28.780.194 E llama_decode: failed to decode, ret = -1
+0.28.780.195 W draft: llama_decode returned -1
+0.28.926.013 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 158
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 454
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.28.926.016 E decode: failed to initialize batch
+0.28.926.017 E llama_decode: failed to decode, ret = -1
+0.28.926.017 W draft: llama_decode returned -1
+0.29.079.106 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 159
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 455
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.29.079.109 E decode: failed to initialize batch
+0.29.079.110 E llama_decode: failed to decode, ret = -1
+0.29.079.111 W draft: llama_decode returned -1
+0.29.236.286 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 160
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 456
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.29.236.291 E decode: failed to initialize batch
+0.29.236.292 E llama_decode: failed to decode, ret = -1
+0.29.236.292 W draft: llama_decode returned -1
+[moe-ssd] total[decode]: miss=27657 bytes=35651.6 MiB pread=66032ms
+0.29.391.854 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 161
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 457
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.29.391.860 E decode: failed to initialize batch
+0.29.391.861 E llama_decode: failed to decode, ret = -1
+0.29.391.861 W draft: llama_decode returned -1
+0.29.578.560 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 162
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 458
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.29.578.563 E decode: failed to initialize batch
+0.29.578.563 E llama_decode: failed to decode, ret = -1
+0.29.578.564 W draft: llama_decode returned -1
+0.29.741.897 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 163
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 459
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.29.741.900 E decode: failed to initialize batch
+0.29.741.904 E llama_decode: failed to decode, ret = -1
+0.29.741.906 W draft: llama_decode returned -1
+0.29.895.877 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 164
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 460
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.29.895.879 E decode: failed to initialize batch
+0.29.895.880 E llama_decode: failed to decode, ret = -1
+0.29.895.880 W draft: llama_decode returned -1
+0.30.033.318 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 165
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 461
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.30.033.320 E decode: failed to initialize batch
+0.30.033.321 E llama_decode: failed to decode, ret = -1
+0.30.033.321 W draft: llama_decode returned -1
+0.30.198.514 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 166
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 462
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.30.198.515 E decode: failed to initialize batch
+0.30.198.516 E llama_decode: failed to decode, ret = -1
+0.30.198.516 W draft: llama_decode returned -1
+0.30.354.607 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 167
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 463
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.30.354.609 E decode: failed to initialize batch
+0.30.354.609 E llama_decode: failed to decode, ret = -1
+0.30.354.609 W draft: llama_decode returned -1
+0.30.539.234 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 168
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 464
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.30.539.236 E decode: failed to initialize batch
+0.30.539.237 E llama_decode: failed to decode, ret = -1
+0.30.539.237 W draft: llama_decode returned -1
+[moe-ssd] total[decode]: miss=28851 bytes=37190.7 MiB pread=68254ms
+0.30.703.137 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 169
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 465
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.30.703.138 E decode: failed to initialize batch
+0.30.703.139 E llama_decode: failed to decode, ret = -1
+0.30.703.139 W draft: llama_decode returned -1
+0.30.849.873 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 170
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 466
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.30.849.875 E decode: failed to initialize batch
+0.30.849.875 E llama_decode: failed to decode, ret = -1
+0.30.849.876 W draft: llama_decode returned -1
+0.31.010.216 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 171
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 467
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.31.010.217 E decode: failed to initialize batch
+0.31.010.218 E llama_decode: failed to decode, ret = -1
+0.31.010.218 W draft: llama_decode returned -1
+0.31.138.095 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 172
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 468
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.31.138.098 E decode: failed to initialize batch
+0.31.138.098 E llama_decode: failed to decode, ret = -1
+0.31.138.099 W draft: llama_decode returned -1
+0.31.280.517 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 173
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 469
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.31.280.519 E decode: failed to initialize batch
+0.31.280.519 E llama_decode: failed to decode, ret = -1
+0.31.280.520 W draft: llama_decode returned -1
+0.31.417.127 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 174
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 470
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.31.417.129 E decode: failed to initialize batch
+0.31.417.130 E llama_decode: failed to decode, ret = -1
+0.31.417.130 W draft: llama_decode returned -1
+0.31.562.604 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 175
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 471
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.31.562.606 E decode: failed to initialize batch
+0.31.562.606 E llama_decode: failed to decode, ret = -1
+0.31.562.606 W draft: llama_decode returned -1
+0.31.718.999 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 176
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 472
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.31.719.001 E decode: failed to initialize batch
+0.31.719.001 E llama_decode: failed to decode, ret = -1
+0.31.719.002 W draft: llama_decode returned -1
+[moe-ssd] decode #32 tok=1 used=8 layers=40 unique/l=8 miss=115 hit=205 pack=40/40 nth=4 pread_wall=74ms pread_sum=212ms bytes=148MiB par=2.84 io=1991MiB/s readall=3945MiB calls=3060 realio=52968MiB/s span=24 pmgmt=1065.3ms pfskip=119 pfwait=0/0.0ms pfread=1592 pfpub=1592 pfhit=0 pfpredict=0 pevsave=1313 pevforced=0 pfcached=7081 usedpf=1133 runs=115 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] total[decode]: miss=29964 bytes=38625.5 MiB pread=70225ms
+0.31.896.073 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 177
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 473
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.31.896.074 E decode: failed to initialize batch
+0.31.896.075 E llama_decode: failed to decode, ret = -1
+0.31.896.075 W draft: llama_decode returned -1
+0.32.061.758 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 178
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 474
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.32.061.760 E decode: failed to initialize batch
+0.32.061.760 E llama_decode: failed to decode, ret = -1
+0.32.061.761 W draft: llama_decode returned -1
+0.32.203.571 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 179
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 475
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.32.203.573 E decode: failed to initialize batch
+0.32.203.573 E llama_decode: failed to decode, ret = -1
+0.32.203.574 W draft: llama_decode returned -1
+0.32.349.399 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 180
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 476
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.32.349.401 E decode: failed to initialize batch
+0.32.349.401 E llama_decode: failed to decode, ret = -1
+0.32.349.402 W draft: llama_decode returned -1
+0.32.510.625 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 181
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 477
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.32.510.626 E decode: failed to initialize batch
+0.32.510.627 E llama_decode: failed to decode, ret = -1
+0.32.510.628 W draft: llama_decode returned -1
+0.32.658.943 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 182
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 478
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.32.658.946 E decode: failed to initialize batch
+0.32.658.947 E llama_decode: failed to decode, ret = -1
+0.32.658.947 W draft: llama_decode returned -1
+0.32.801.092 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 183
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 479
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.32.801.094 E decode: failed to initialize batch
+0.32.801.094 E llama_decode: failed to decode, ret = -1
+0.32.801.095 W draft: llama_decode returned -1
+0.32.948.787 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 184
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 480
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.32.948.789 E decode: failed to initialize batch
+0.32.948.789 E llama_decode: failed to decode, ret = -1
+0.32.948.790 W draft: llama_decode returned -1
+[moe-ssd] total[decode]: miss=31188 bytes=40203.3 MiB pread=72518ms
+0.33.149.410 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 185
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 481
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.33.149.411 E decode: failed to initialize batch
+0.33.149.412 E llama_decode: failed to decode, ret = -1
+0.33.149.412 W draft: llama_decode returned -1
+0.33.306.904 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 186
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 482
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.33.306.906 E decode: failed to initialize batch
+0.33.306.907 E llama_decode: failed to decode, ret = -1
+0.33.306.907 W draft: llama_decode returned -1
+0.33.459.540 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 187
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 483
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.33.459.542 E decode: failed to initialize batch
+0.33.459.542 E llama_decode: failed to decode, ret = -1
+0.33.459.542 W draft: llama_decode returned -1
+0.33.597.859 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 188
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 484
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.33.597.861 E decode: failed to initialize batch
+0.33.597.862 E llama_decode: failed to decode, ret = -1
+0.33.597.862 W draft: llama_decode returned -1
+0.33.746.700 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 189
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 485
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.33.746.703 E decode: failed to initialize batch
+0.33.746.703 E llama_decode: failed to decode, ret = -1
+0.33.746.703 W draft: llama_decode returned -1
+0.33.898.294 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 190
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 486
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.33.898.296 E decode: failed to initialize batch
+0.33.898.296 E llama_decode: failed to decode, ret = -1
+0.33.898.297 W draft: llama_decode returned -1
+0.34.055.028 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 191
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 487
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.34.055.030 E decode: failed to initialize batch
+0.34.055.030 E llama_decode: failed to decode, ret = -1
+0.34.055.030 W draft: llama_decode returned -1
+0.34.197.173 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 192
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 488
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.34.197.175 E decode: failed to initialize batch
+0.34.197.175 E llama_decode: failed to decode, ret = -1
+0.34.197.176 W draft: llama_decode returned -1
+[moe-ssd] total[decode]: miss=32247 bytes=41568.4 MiB pread=74332ms
+0.34.328.446 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 193
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 489
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.34.328.448 E decode: failed to initialize batch
+0.34.328.448 E llama_decode: failed to decode, ret = -1
+0.34.328.449 W draft: llama_decode returned -1
+0.34.454.591 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 194
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 490
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.34.454.594 E decode: failed to initialize batch
+0.34.454.594 E llama_decode: failed to decode, ret = -1
+0.34.454.594 W draft: llama_decode returned -1
+0.34.639.277 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 195
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 491
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.34.639.279 E decode: failed to initialize batch
+0.34.639.283 E llama_decode: failed to decode, ret = -1
+0.34.639.284 W draft: llama_decode returned -1
+0.34.824.211 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 196
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 492
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.34.824.213 E decode: failed to initialize batch
+0.34.824.213 E llama_decode: failed to decode, ret = -1
+0.34.824.214 W draft: llama_decode returned -1
+0.35.008.908 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 197
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 493
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.35.008.910 E decode: failed to initialize batch
+0.35.008.911 E llama_decode: failed to decode, ret = -1
+0.35.008.911 W draft: llama_decode returned -1
+0.35.179.779 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 198
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 494
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.35.179.781 E decode: failed to initialize batch
+0.35.179.781 E llama_decode: failed to decode, ret = -1
+0.35.179.782 W draft: llama_decode returned -1
+0.35.349.047 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 199
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 495
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.35.349.050 E decode: failed to initialize batch
+0.35.349.050 E llama_decode: failed to decode, ret = -1
+0.35.349.051 W draft: llama_decode returned -1
+0.35.532.099 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 200
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 496
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.35.532.101 E decode: failed to initialize batch
+0.35.532.101 E llama_decode: failed to decode, ret = -1
+0.35.532.101 W draft: llama_decode returned -1
+[moe-ssd] total[decode]: miss=33635 bytes=43357.6 MiB pread=77030ms
+0.35.708.360 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 201
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 497
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.35.708.362 E decode: failed to initialize batch
+0.35.708.362 E llama_decode: failed to decode, ret = -1
+0.35.708.362 W draft: llama_decode returned -1
+0.35.934.877 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 202
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 498
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.35.934.879 E decode: failed to initialize batch
+0.35.934.880 E llama_decode: failed to decode, ret = -1
+0.35.934.880 W draft: llama_decode returned -1
+0.36.127.573 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 203
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 499
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.36.127.575 E decode: failed to initialize batch
+0.36.127.575 E llama_decode: failed to decode, ret = -1
+0.36.127.576 W draft: llama_decode returned -1
+0.36.326.004 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 204
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 500
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.36.326.006 E decode: failed to initialize batch
+0.36.326.006 E llama_decode: failed to decode, ret = -1
+0.36.326.006 W draft: llama_decode returned -1
+0.36.513.995 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 205
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 501
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.36.513.997 E decode: failed to initialize batch
+0.36.513.998 E llama_decode: failed to decode, ret = -1
+0.36.513.998 W draft: llama_decode returned -1
+0.36.682.604 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 206
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 502
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.36.682.607 E decode: failed to initialize batch
+0.36.682.607 E llama_decode: failed to decode, ret = -1
+0.36.682.607 W draft: llama_decode returned -1
+0.36.890.860 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 207
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 503
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.36.890.862 E decode: failed to initialize batch
+0.36.890.862 E llama_decode: failed to decode, ret = -1
+0.36.890.863 W draft: llama_decode returned -1
+0.37.057.583 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 208
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 504
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.37.057.585 E decode: failed to initialize batch
+0.37.057.585 E llama_decode: failed to decode, ret = -1
+0.37.057.586 W draft: llama_decode returned -1
+[moe-ssd] decode #64 tok=1 used=8 layers=40 unique/l=8 miss=73 hit=247 pack=40/40 nth=4 pread_wall=52ms pread_sum=123ms bytes=94MiB par=2.37 io=1810MiB/s readall=6877MiB calls=5335 realio=132303MiB/s span=32 pmgmt=2052.2ms pfskip=295 pfwait=0/0.0ms pfread=2438 pfpub=2438 pfhit=0 pfpredict=0 pevsave=4111 pevforced=0 pfcached=13563 usedpf=3079 runs=73 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] total[decode]: miss=35299 bytes=45502.6 MiB pread=80431ms
+0.37.212.765 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 209
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 505
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.37.212.767 E decode: failed to initialize batch
+0.37.212.767 E llama_decode: failed to decode, ret = -1
+0.37.212.768 W draft: llama_decode returned -1
+0.37.372.674 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 210
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 506
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.37.372.676 E decode: failed to initialize batch
+0.37.372.677 E llama_decode: failed to decode, ret = -1
+0.37.372.677 W draft: llama_decode returned -1
+0.37.552.925 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 211
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 507
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.37.552.926 E decode: failed to initialize batch
+0.37.552.931 E llama_decode: failed to decode, ret = -1
+0.37.552.935 W draft: llama_decode returned -1
+0.37.764.252 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 212
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 508
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.37.764.254 E decode: failed to initialize batch
+0.37.764.255 E llama_decode: failed to decode, ret = -1
+0.37.764.255 W draft: llama_decode returned -1
+0.37.961.576 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 213
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 509
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.37.961.577 E decode: failed to initialize batch
+0.37.961.578 E llama_decode: failed to decode, ret = -1
+0.37.961.578 W draft: llama_decode returned -1
+0.38.150.580 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 214
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 510
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.38.150.582 E decode: failed to initialize batch
+0.38.150.582 E llama_decode: failed to decode, ret = -1
+0.38.150.583 W draft: llama_decode returned -1
+0.38.338.724 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 215
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 511
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.38.338.725 E decode: failed to initialize batch
+0.38.338.725 E llama_decode: failed to decode, ret = -1
+0.38.338.726 W draft: llama_decode returned -1
+0.38.516.937 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 216
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 512
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.38.516.939 E decode: failed to initialize batch
+0.38.516.939 E llama_decode: failed to decode, ret = -1
+0.38.516.940 W draft: llama_decode returned -1
+[moe-ssd] total[decode]: miss=36884 bytes=47545.8 MiB pread=83643ms
+0.38.682.057 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 217
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 513
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.38.682.061 E decode: failed to initialize batch
+0.38.682.061 E llama_decode: failed to decode, ret = -1
+0.38.682.061 W draft: llama_decode returned -1
+0.38.833.009 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 218
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 514
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.38.833.011 E decode: failed to initialize batch
+0.38.833.011 E llama_decode: failed to decode, ret = -1
+0.38.833.012 W draft: llama_decode returned -1
+0.38.996.357 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 219
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 515
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.38.996.359 E decode: failed to initialize batch
+0.38.996.360 E llama_decode: failed to decode, ret = -1
+0.38.996.360 W draft: llama_decode returned -1
+0.39.199.028 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 220
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 516
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.39.199.030 E decode: failed to initialize batch
+0.39.199.031 E llama_decode: failed to decode, ret = -1
+0.39.199.031 W draft: llama_decode returned -1
+0.39.370.523 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 221
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 517
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.39.370.526 E decode: failed to initialize batch
+0.39.370.526 E llama_decode: failed to decode, ret = -1
+0.39.370.526 W draft: llama_decode returned -1
+0.39.579.552 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 222
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 518
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.39.579.554 E decode: failed to initialize batch
+0.39.579.554 E llama_decode: failed to decode, ret = -1
+0.39.579.555 W draft: llama_decode returned -1
+0.39.765.620 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 223
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 519
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.39.765.622 E decode: failed to initialize batch
+0.39.765.623 E llama_decode: failed to decode, ret = -1
+0.39.765.623 W draft: llama_decode returned -1
+0.39.960.662 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 224
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 520
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.39.960.663 E decode: failed to initialize batch
+0.39.960.663 E llama_decode: failed to decode, ret = -1
+0.39.960.664 W draft: llama_decode returned -1
+[moe-ssd] total[decode]: miss=38528 bytes=49665.0 MiB pread=86973ms
+0.40.160.806 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 225
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 521
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.40.160.808 E decode: failed to initialize batch
+0.40.160.809 E llama_decode: failed to decode, ret = -1
+0.40.160.810 W draft: llama_decode returned -1
+0.40.343.812 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 226
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 522
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.40.343.814 E decode: failed to initialize batch
+0.40.343.815 E llama_decode: failed to decode, ret = -1
+0.40.343.815 W draft: llama_decode returned -1
+0.40.525.980 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 227
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 523
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.40.525.982 E decode: failed to initialize batch
+0.40.525.986 E llama_decode: failed to decode, ret = -1
+0.40.525.987 W draft: llama_decode returned -1
+0.40.734.912 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 228
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 524
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.40.734.914 E decode: failed to initialize batch
+0.40.734.915 E llama_decode: failed to decode, ret = -1
+0.40.734.915 W draft: llama_decode returned -1
+0.40.953.866 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 229
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 525
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.40.953.868 E decode: failed to initialize batch
+0.40.953.869 E llama_decode: failed to decode, ret = -1
+0.40.953.869 W draft: llama_decode returned -1
+0.41.147.109 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 230
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 526
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.41.147.110 E decode: failed to initialize batch
+0.41.147.110 E llama_decode: failed to decode, ret = -1
+0.41.147.111 W draft: llama_decode returned -1
+0.41.320.177 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 231
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 527
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.41.320.180 E decode: failed to initialize batch
+0.41.320.181 E llama_decode: failed to decode, ret = -1
+0.41.320.181 W draft: llama_decode returned -1
+0.41.496.489 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 232
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 528
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.41.496.492 E decode: failed to initialize batch
+0.41.496.492 E llama_decode: failed to decode, ret = -1
+0.41.496.493 W draft: llama_decode returned -1
+[moe-ssd] total[decode]: miss=40237 bytes=51868.0 MiB pread=90547ms
+0.41.698.808 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 233
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 529
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.41.698.810 E decode: failed to initialize batch
+0.41.698.810 E llama_decode: failed to decode, ret = -1
+0.41.698.810 W draft: llama_decode returned -1
+0.41.859.981 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 234
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 530
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.41.859.983 E decode: failed to initialize batch
+0.41.859.984 E llama_decode: failed to decode, ret = -1
+0.41.859.984 W draft: llama_decode returned -1
+0.42.058.478 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 235
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 531
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.42.058.480 E decode: failed to initialize batch
+0.42.058.480 E llama_decode: failed to decode, ret = -1
+0.42.058.480 W draft: llama_decode returned -1
+0.42.208.414 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 236
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 532
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.42.208.416 E decode: failed to initialize batch
+0.42.208.416 E llama_decode: failed to decode, ret = -1
+0.42.208.416 W draft: llama_decode returned -1
+0.42.364.348 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 237
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 533
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.42.364.349 E decode: failed to initialize batch
+0.42.364.349 E llama_decode: failed to decode, ret = -1
+0.42.364.350 W draft: llama_decode returned -1
+0.42.573.515 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 238
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 534
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.42.573.517 E decode: failed to initialize batch
+0.42.573.517 E llama_decode: failed to decode, ret = -1
+0.42.573.518 W draft: llama_decode returned -1
+0.42.768.983 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 239
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 535
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.42.768.986 E decode: failed to initialize batch
+0.42.768.986 E llama_decode: failed to decode, ret = -1
+0.42.768.986 W draft: llama_decode returned -1
+0.42.949.081 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 240
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 536
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.42.949.083 E decode: failed to initialize batch
+0.42.949.083 E llama_decode: failed to decode, ret = -1
+0.42.949.083 W draft: llama_decode returned -1
+[moe-ssd] decode #96 tok=1 used=8 layers=40 unique/l=8 miss=132 hit=188 pack=40/40 nth=4 pread_wall=89ms pread_sum=265ms bytes=170MiB par=2.98 io=1910MiB/s readall=8304MiB calls=6442 realio=93206MiB/s span=32 pmgmt=2630.5ms pfskip=393 pfwait=0/0.0ms pfread=2822 pfpub=2822 pfhit=0 pfpredict=0 pevsave=7602 pevforced=0 pfcached=19196 usedpf=5036 runs=132 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] total[decode]: miss=41741 bytes=53806.8 MiB pread=93604ms
+0.43.143.269 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 241
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 537
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.43.143.271 E decode: failed to initialize batch
+0.43.143.271 E llama_decode: failed to decode, ret = -1
+0.43.143.271 W draft: llama_decode returned -1
+0.43.329.722 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 242
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 538
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.43.329.724 E decode: failed to initialize batch
+0.43.329.724 E llama_decode: failed to decode, ret = -1
+0.43.329.727 W draft: llama_decode returned -1
+0.43.545.182 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 243
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 539
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.43.545.184 E decode: failed to initialize batch
+0.43.545.185 E llama_decode: failed to decode, ret = -1
+0.43.545.185 W draft: llama_decode returned -1
+0.43.737.181 I slot print_timing: id  0 | task 0 | n_decoded =    100, tg =   5.93 t/s
+0.43.737.203 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 244
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 540
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.43.737.203 E decode: failed to initialize batch
+0.43.737.204 E llama_decode: failed to decode, ret = -1
+0.43.737.204 W draft: llama_decode returned -1
+0.43.951.321 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 245
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 541
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.43.951.323 E decode: failed to initialize batch
+0.43.951.323 E llama_decode: failed to decode, ret = -1
+0.43.951.324 W draft: llama_decode returned -1
+0.44.097.761 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 246
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 542
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.44.097.763 E decode: failed to initialize batch
+0.44.097.764 E llama_decode: failed to decode, ret = -1
+0.44.097.764 W draft: llama_decode returned -1
+0.44.303.156 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 247
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 543
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.44.303.158 E decode: failed to initialize batch
+0.44.303.159 E llama_decode: failed to decode, ret = -1
+0.44.303.159 W draft: llama_decode returned -1
+0.44.491.435 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 248
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 544
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.44.491.437 E decode: failed to initialize batch
+0.44.491.437 E llama_decode: failed to decode, ret = -1
+0.44.491.438 W draft: llama_decode returned -1
+[moe-ssd] total[decode]: miss=43397 bytes=55941.4 MiB pread=97074ms
+0.44.676.216 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 249
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 545
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.44.676.219 E decode: failed to initialize batch
+0.44.676.219 E llama_decode: failed to decode, ret = -1
+0.44.676.219 W draft: llama_decode returned -1
+0.44.898.234 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 250
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 546
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.44.898.236 E decode: failed to initialize batch
+0.44.898.236 E llama_decode: failed to decode, ret = -1
+0.44.898.237 W draft: llama_decode returned -1
+0.45.053.621 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 251
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 547
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.45.053.623 E decode: failed to initialize batch
+0.45.053.623 E llama_decode: failed to decode, ret = -1
+0.45.053.624 W draft: llama_decode returned -1
+0.45.221.425 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 252
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 548
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.45.221.426 E decode: failed to initialize batch
+0.45.221.426 E llama_decode: failed to decode, ret = -1
+0.45.221.427 W draft: llama_decode returned -1
+0.45.389.584 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 253
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 549
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.45.389.585 E decode: failed to initialize batch
+0.45.389.586 E llama_decode: failed to decode, ret = -1
+0.45.389.587 W draft: llama_decode returned -1
+0.45.578.793 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 254
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 550
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.45.578.794 E decode: failed to initialize batch
+0.45.578.795 E llama_decode: failed to decode, ret = -1
+0.45.578.795 W draft: llama_decode returned -1
+0.45.806.506 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 255
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 551
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.45.806.508 E decode: failed to initialize batch
+0.45.806.509 E llama_decode: failed to decode, ret = -1
+0.45.806.509 W draft: llama_decode returned -1
+0.46.020.224 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 256
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 552
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.46.020.227 E decode: failed to initialize batch
+0.46.020.228 E llama_decode: failed to decode, ret = -1
+0.46.020.228 W draft: llama_decode returned -1
+[moe-ssd] total[decode]: miss=45107 bytes=58145.7 MiB pread=100572ms
+0.46.210.582 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 257
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 553
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.46.210.584 E decode: failed to initialize batch
+0.46.210.584 E llama_decode: failed to decode, ret = -1
+0.46.210.585 W draft: llama_decode returned -1
+0.46.400.759 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 258
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 554
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.46.400.760 E decode: failed to initialize batch
+0.46.400.761 E llama_decode: failed to decode, ret = -1
+0.46.400.763 W draft: llama_decode returned -1
+0.46.584.467 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 259
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 555
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.46.584.474 E decode: failed to initialize batch
+0.46.584.475 E llama_decode: failed to decode, ret = -1
+0.46.584.475 W draft: llama_decode returned -1
+0.46.739.202 I slot print_timing: id  0 | task 0 | n_decoded =    116, tg =   5.84 t/s
+0.46.739.224 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 260
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 556
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.46.739.224 E decode: failed to initialize batch
+0.46.739.225 E llama_decode: failed to decode, ret = -1
+0.46.739.225 W draft: llama_decode returned -1
+0.46.911.890 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 261
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 557
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.46.911.892 E decode: failed to initialize batch
+0.46.911.892 E llama_decode: failed to decode, ret = -1
+0.46.911.892 W draft: llama_decode returned -1
+0.47.085.824 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 262
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 558
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.47.085.825 E decode: failed to initialize batch
+0.47.085.826 E llama_decode: failed to decode, ret = -1
+0.47.085.826 W draft: llama_decode returned -1
+0.47.281.981 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 263
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 559
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.47.281.984 E decode: failed to initialize batch
+0.47.281.984 E llama_decode: failed to decode, ret = -1
+0.47.281.984 W draft: llama_decode returned -1
+0.47.492.063 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 264
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 560
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.47.492.065 E decode: failed to initialize batch
+0.47.492.065 E llama_decode: failed to decode, ret = -1
+0.47.492.066 W draft: llama_decode returned -1
+[moe-ssd] total[decode]: miss=46772 bytes=60292.0 MiB pread=103916ms
+0.47.729.728 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 265
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 561
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.47.729.730 E decode: failed to initialize batch
+0.47.729.730 E llama_decode: failed to decode, ret = -1
+0.47.729.730 W draft: llama_decode returned -1
+0.47.937.058 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 266
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 562
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.47.937.060 E decode: failed to initialize batch
+0.47.937.061 E llama_decode: failed to decode, ret = -1
+0.47.937.061 W draft: llama_decode returned -1
+0.48.149.070 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 267
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 563
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.48.149.071 E decode: failed to initialize batch
+0.48.149.072 E llama_decode: failed to decode, ret = -1
+0.48.149.072 W draft: llama_decode returned -1
+0.48.361.186 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 268
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 564
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.48.361.187 E decode: failed to initialize batch
+0.48.361.188 E llama_decode: failed to decode, ret = -1
+0.48.361.189 W draft: llama_decode returned -1
+0.48.542.192 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 269
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 565
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.48.542.194 E decode: failed to initialize batch
+0.48.542.194 E llama_decode: failed to decode, ret = -1
+0.48.542.195 W draft: llama_decode returned -1
+0.48.736.570 E init: the tokens of sequence 0 in the input batch have inconsistent sequence positions:
+ - the last position stored in the memory module of the context (i.e. the KV cache) for sequence 0 is X = 270
+ - the tokens for sequence 0 in the input batch have a starting position of Y = 566
+ it is required that the sequence positions remain consecutive: Y = X + 1
+0.48.736.571 E decode: failed to initialize batch
+0.48.736.572 E llama_decode: failed to decode, ret = -1
+0.48.736.573 W draft: llama_decode returned -1
+0.49.117.277 I slot print_timing: id  0 | task 0 | prompt eval time =   22733.20 ms /   441 tokens (   51.55 ms per token,    19.40 tokens per second)
+0.49.117.285 I slot print_timing: id  0 | task 0 |        eval time =   22241.04 ms /   128 tokens (  173.76 ms per token,     5.76 tokens per second)
+0.49.117.287 I slot print_timing: id  0 | task 0 |       total time =   44974.24 ms /   569 tokens
+0.49.117.288 I slot print_timing: id  0 | task 0 |    graphs reused =        125
+0.49.118.528 I statistics     draft-dspark: #calls(b,g,a) =    1    126      0, #gen drafts =      0, #acc drafts =     0, #gen tokens =      0, #acc tokens =     0, dur(b,g,a) = 0.001, 6.861, 0.000 ms
+0.49.118.790 I slot      release: id  0 | task 0 | stop processing: n_tokens = 568, truncated = 0
+[ggml-metal] park: 2887.50 MiB metal=released allocated now 4166.20 MiB
+[moe-ssd] park expert memory: 1 metal buffer(s)
+0.49.120.359 I srv  update_slots: all slots are idle
+0.49.123.773 W ~llama_context:        CPU compute buffer size of   4.8828 MiB, does not match expectation of   3.0029 MiB
+[moe-ssd] lookahead-prefetch: armed=3292 hits=0 (0.0% of predictions)
+[moe-ssd] miss position (score order, avg over 5080 steps): 0:0.18 1:0.21 2:0.25 3:0.29 4:0.33 5:0.38 6:0.40 7:0.45 
+[moe-ssd] miss/layer (avg over 127 steps): 0:6.18 1:4.54 2:4.20 3:4.79 4:3.98 5:1.99 6:1.81 7:1.97 8:2.01 9:2.09 10:2.74 11:3.72 12:2.67 13:2.29 14:1.83 15:2.53 16:2.24 17:1.62 18:2.09 19:1.98 20:2.02 21:1.63 22:2.52 23:2.94 24:2.65 25:2.20 26:2.18 27:3.37 28:2.25 29:1.61 30:1.80 31:1.51 32:1.76 33:1.57 34:1.35 35:2.52 36:1.96 37:1.65 38:1.72 39:3.42 
+[moe-ssd] total[final]: miss=48326 bytes=62295.2 MiB pread=107199ms
+[moe-ssd] merge-scan: experts=38216 runs=38088 avg_run=1.00 max_run=3 zerocopy=99.8% scatter_experts=70 syscalls=99.7% of current (avg read = 1.00 experts)
+       49.58 real         1.95 user        10.98 sys
+          6524092416  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              573597  page reclaims
+               57064  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               31046  voluntary context switches
+              311716  involuntary context switches
+         70866529464  instructions retired
+         48790899902  cycles elapsed
+          4522006216  peak memory footprint

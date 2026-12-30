@@ -1,0 +1,29 @@
+{
+  "backend": "deepseek",
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+  "task": "text",
+  "trial": 2,
+  "started_at_jst": "2026-10-13T22:07:34.328225+09:00",
+  "prompt_sha256": "1123a11dd84c4cbf1f8530b546786106b18aa2dfcf0b021868979642f1572aef",
+  "prompt": "同一の小テストを複数のモデルへ送っている。ツール、外部検索、ファイル読み書き、コード実行、他エージェントを使わず、この入力だけで答えること。最終回答はJSONオブジェクト1個だけ。Markdownの囲みや説明文を付けない。次の3つのキーを必ず含めること。\n\n1. \"interval_code\": Python 3の関数 merge_intervals(intervals) のソースコード文字列。\nintervalsはlistまたはtupleで、各要素もlistまたはtupleの長さ2。端点は有限なintまたはfloat、boolは禁止。全区間を検証し、不正な型、NaN、無限大、start>endはValueError。start==endは検証した後に捨てる。入力を変更しない。戻り値はstart昇順のlistで各区間は長さ2のlist。半開区間[start,end)として、正の長さで重なる区間だけを統合する。端点が接するだけなら統合しない。標準ライブラリのimportは可。\n\n2. \"reconciliation\": 下のイベントを解釈したJSONオブジェクト。\nイベントは到着順。idごとにversionが最大の行だけを採用。versionが同じなら後から到着した行を採用する。採用後にstatus==\"paid\"の行だけ残し、通貨単位を分けてamount_centsを整数で合計する。キーは\"paid_ids\"（辞書順配列）と\"totals_cents\"（通貨→合計）。\n{\"id\":\"a\",\"version\":2,\"status\":\"paid\",\"currency\":\"USD\",\"amount_cents\":1200}\n{\"id\":\"b\",\"version\":1,\"status\":\"paid\",\"currency\":\"JPY\",\"amount_cents\":900}\n{\"id\":\"a\",\"version\":1,\"status\":\"cancelled\",\"currency\":\"USD\",\"amount_cents\":1200}\n{\"id\":\"c\",\"version\":1,\"status\":\"paid\",\"currency\":\"USD\",\"amount_cents\":300}\n{\"id\":\"b\",\"version\":2,\"status\":\"cancelled\",\"currency\":\"JPY\",\"amount_cents\":900}\n{\"id\":\"d\",\"version\":3,\"status\":\"paid\",\"currency\":\"JPY\",\"amount_cents\":500}\n{\"id\":\"c\",\"version\":1,\"status\":\"paid\",\"currency\":\"USD\",\"amount_cents\":450}\n{\"id\":\"e\",\"version\":1,\"status\":\"paid\",\"currency\":\"EUR\",\"amount_cents\":80}\n{\"id\":\"d\",\"version\":2,\"status\":\"cancelled\",\"currency\":\"JPY\",\"amount_cents\":500}\n\n3. \"source_check\": 次の架空の資料だけを使って主張A〜Cを分類したJSONオブジェクト。値は\"supported\"、\"contradicted\"、\"not_stated\"のいずれか。外部の製品知識は使わない。\n資料: モデルQuartzの出力上限は従来64Kから1Mトークンになった。入力上限はこの資料に記載していない。9月30日時点では信頼されたテスターに限定提供中。導入価格は入力2ドル、出力10ドル/100万トークン。導入期間後は入力4ドル、出力20ドルになる。小テストの正答率はモデルQが80%、モデルRが75%だった。各1試行で、誤差は算出していない。\nA: Quartzは100万トークンの入力を受け付ける。\nB: Quartzは9月30日に一般公開された。\nC: Quartzの導入期間後の出力単価は20ドル/100万トークン。\n",
+  "request_parameters": {
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "max_tokens": 3072,
+    "temperature": 0.2,
+    "stream": false,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "http_status": 200,
+  "answer": "{\"interval_code\":\"def merge_intervals(intervals):\\n    import math\\n\\n    if not isinstance(intervals, (list, tuple)):\\n        raise ValueError(\\\"intervals must be a list or tuple\\\")\\n\\n    cleaned = []\\n    for interval in intervals:\\n        if not isinstance(interval, (list, tuple)) or len(interval) != 2:\\n            raise ValueError(\\\"each interval must be a list or tuple of length 2\\\")\\n        start, end = interval\\n        for value in (start, end):\\n            if isinstance(value, bool) or not isinstance(value, (int, float)):\\n                raise ValueError(\\\"endpoints must be int or float\\\")\\n            if isinstance(value, float) and (math.isnan(value) or math.isinf(value)):\\n                raise ValueError(\\\"endpoints must be finite\\\")\\n        if start > end:\\n            raise ValueError(\\\"start must not be greater than end\\\")\\n        if start == end:\\n            continue\\n        cleaned.append([start, end])\\n\\n    cleaned.sort(key=lambda x: (x[0], x[1]))\\n    merged = []\\n    for start, end in cleaned:\\n        if not merged or start >= merged[-1][1]:\\n            merged.append([start, end])\\n        else:\\n            if end > merged[-1][1]:\\n                merged[-1][1] = end\\n    return merged\\n\",\"reconciliation\":{\"paid_ids\":[\"a\",\"c\",\"d\",\"e\"],\"totals_cents\":{\"USD\":1650,\"JPY\":500,\"EUR\":80}},\"source_check\":{\"A\":\"not_stated\",\"B\":\"contradicted\",\"C\":\"supported\"}}",
+  "usage": {
+    "prompt_tokens": 797,
+    "completion_tokens": 381,
+    "total_tokens": 1178
+  },
+  "response_model": "deepseek-ai/DeepSeek-V4.1-Flash",
+  "finish_reason": "stop",
+  "exit_code": 0,
+  "elapsed_s": 4.429
+}

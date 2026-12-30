@@ -1,0 +1,19 @@
+{"message":"Stopped dev server (pid 10141).","label":"SKIP_FORMAT","level":"info"}
+        2.68 real         0.29 user         0.10 sys
+           176177152  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               12672  page reclaims
+                 659  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 994  voluntary context switches
+                1537  involuntary context switches
+           130327610  instructions retired
+            75302508  cycles elapsed
+            12763616  peak memory footprint

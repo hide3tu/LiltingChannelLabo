@@ -1,0 +1,37 @@
+{
+  "rows": [
+    {
+      "id": "A-07",
+      "status": "支払済",
+      "count": 6,
+      "unit_price": 1025
+    },
+    {
+      "id": "C-07",
+      "status": "支払済",
+      "count": 6,
+      "unit_price": 1600
+    },
+    {
+      "id": "D-07",
+      "status": "支払済",
+      "count": 8,
+      "unit_price": 1350
+    },
+    {
+      "id": "E-07",
+      "status": "取消",
+      "count": 1,
+      "unit_price": 1000
+    },
+    {
+      "id": "B-07",
+      "status": "支払済",
+      "count": 9,
+      "unit_price": 1950
+    }
+  ],
+  "paid_total": 44100,
+  "largest_paid_id": "B-07",
+  "unknown_invoice_date": null
+}

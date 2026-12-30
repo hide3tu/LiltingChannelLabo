@@ -1,0 +1,21 @@
+{
+  "interval_code": "import math\n\n\ndef merge_intervals(intervals):\n    if not isinstance(intervals, (list, tuple)):\n        raise ValueError('intervals must be a list or tuple')\n    cleaned = []\n    for item in intervals:\n        if not isinstance(item, (list, tuple)) or len(item) != 2:\n            raise ValueError('each interval must be a list or tuple of length 2')\n        start, end = item[0], item[1]\n        for v in (start, end):\n            if isinstance(v, bool) or not isinstance(v, (int, float)):\n                raise ValueError('endpoints must be int or float')\n            if isinstance(v, float) and not math.isfinite(v):\n                raise ValueError('endpoints must be finite')\n        if start > end:\n            raise ValueError('start must not exceed end')\n        if start < end:\n            cleaned.append((start, end))\n    cleaned.sort(key=lambda x: x[0])\n    merged = []\n    for start, end in cleaned:\n        if merged and start < merged[-1][1]:\n            if end > merged[-1][1]:\n                merged[-1][1] = end\n        else:\n            merged.append([start, end])\n    return merged\n",
+  "reconciliation": {
+    "paid_ids": [
+      "a",
+      "c",
+      "d",
+      "e"
+    ],
+    "totals_cents": {
+      "USD": 1650,
+      "JPY": 500,
+      "EUR": 80
+    }
+  },
+  "source_check": {
+    "A": "not_stated",
+    "B": "contradicted",
+    "C": "supported"
+  }
+}

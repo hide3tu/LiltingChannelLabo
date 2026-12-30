@@ -1,0 +1,326 @@
+{
+  "groups": [
+    {
+      "mode": "off",
+      "n": 3,
+      "elapsed_mean_s": 45.17466666666667,
+      "elapsed_sample_sd_s": 1.3459473739092962,
+      "generation_tps_mean": 7.356665322052707,
+      "generation_tps_sample_sd": 0.22905102833412805,
+      "generation_tps_min": 7.095064209026851,
+      "generation_tps_max": 7.52120038358122,
+      "rss_min_bytes": 4398383104,
+      "rss_max_bytes": 4457398272
+    },
+    {
+      "mode": "on",
+      "n": 3,
+      "elapsed_mean_s": 43.235,
+      "elapsed_sample_sd_s": 1.047657863999502,
+      "generation_tps_mean": 8.053855128436796,
+      "generation_tps_sample_sd": 0.13638965078950094,
+      "generation_tps_min": 7.897733640802944,
+      "generation_tps_max": 8.149851804532997,
+      "rss_min_bytes": 5520392192,
+      "rss_max_bytes": 5531418624
+    }
+  ],
+  "individual": [
+    {
+      "mode": "off",
+      "trial": 1,
+      "elapsed_s": 46.723,
+      "maximum_rss_bytes": 4415078400,
+      "eval_ms": 38336.51,
+      "generated_tokens": 272,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 7700,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "answer_sha256": "47a9ace3fef8d163175eb9d0d9394f76ef9766cc597260613afaa1e5008e8894",
+      "generation_tps": 7.095064209026851
+    },
+    {
+      "mode": "off",
+      "trial": 2,
+      "elapsed_s": 44.284,
+      "maximum_rss_bytes": 4457398272,
+      "eval_ms": 36164.44,
+      "generated_tokens": 272,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 7700,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "answer_sha256": "47a9ace3fef8d163175eb9d0d9394f76ef9766cc597260613afaa1e5008e8894",
+      "generation_tps": 7.52120038358122
+    },
+    {
+      "mode": "off",
+      "trial": 3,
+      "elapsed_s": 44.517,
+      "maximum_rss_bytes": 4398383104,
+      "eval_ms": 36491.79,
+      "generated_tokens": 272,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 7700,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "answer_sha256": "47a9ace3fef8d163175eb9d0d9394f76ef9766cc597260613afaa1e5008e8894",
+      "generation_tps": 7.45373137355005
+    },
+    {
+      "mode": "on",
+      "trial": 1,
+      "elapsed_s": 44.293,
+      "maximum_rss_bytes": 5527322624,
+      "eval_ms": 34440.26,
+      "generated_tokens": 272,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 7700,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "answer_sha256": "47a9ace3fef8d163175eb9d0d9394f76ef9766cc597260613afaa1e5008e8894",
+      "generation_tps": 7.897733640802944,
+      "draft_accepted": 201,
+      "draft_generated": 216
+    },
+    {
+      "mode": "on",
+      "trial": 2,
+      "elapsed_s": 42.198,
+      "maximum_rss_bytes": 5531418624,
+      "eval_ms": 33374.84,
+      "generated_tokens": 272,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 7700,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "answer_sha256": "47a9ace3fef8d163175eb9d0d9394f76ef9766cc597260613afaa1e5008e8894",
+      "generation_tps": 8.149851804532997,
+      "draft_accepted": 201,
+      "draft_generated": 216
+    },
+    {
+      "mode": "on",
+      "trial": 3,
+      "elapsed_s": 43.214,
+      "maximum_rss_bytes": 5520392192,
+      "eval_ms": 33522.39,
+      "generated_tokens": 272,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 7700,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "answer_sha256": "47a9ace3fef8d163175eb9d0d9394f76ef9766cc597260613afaa1e5008e8894",
+      "generation_tps": 8.113979939974447,
+      "draft_accepted": 201,
+      "draft_generated": 216
+    }
+  ],
+  "all_answers_identical": true,
+  "speed_ratio": 1.0947698142926467,
+  "walltime_ratio": 0.9570629556388536,
+  "excluded_pilots": [
+    "dspark-on-image-w32-n3-0-pilot",
+    "dspark-on-image-w32-n3-0-pilot2",
+    "dspark-on-text-w32-n3-0-text-pilot"
+  ]
+}

@@ -1,0 +1,34 @@
+$ node scripts/generate-tag-map.mjs && node scripts/generate-og-images.mjs
+tag-map.json generated: ja=790 tags, en=781 tags
+[og-images] sources: 117, generated: 460, from cache: 8, pruned: 0
+$ astro build
+[astro] Unable to load your Astro config
+
+Cannot find module 'astro/config' imported from '$WORK/projects/blog-astro-excluded/astro.config.mjs'
+  Location:
+    $WORK/store/v11/links/@/vite/8.1.2/b7f8138ccdabf610c7b7ff831515c0312b485f663cc17a131523166e317c09b7/node_modules/vite/dist/node/chunks/node.js:33103:32
+  Stack trace:
+    at fetchModule (file://$WORK/store/v11/links/@/vite/8.1.2/b7f8138ccdabf610c7b7ff831515c0312b485f663cc17a131523166e317c09b7/node_modules/vite/dist/node/chunks/node.js:33103:32)
+    at fetchModule (file://$WORK/store/v11/links/@/vite/8.1.2/b7f8138ccdabf610c7b7ff831515c0312b485f663cc17a131523166e317c09b7/node_modules/vite/dist/node/chunks/node.js:34238:17)
+    at EventEmitter.listenerForInvokeHandler (file://$WORK/store/v11/links/@/vite/8.1.2/b7f8138ccdabf610c7b7ff831515c0312b485f663cc17a131523166e317c09b7/node_modules/vite/dist/node/chunks/node.js:25883:19)
+    at Object.send (file://$WORK/store/v11/links/@/vite/8.1.2/b7f8138ccdabf610c7b7ff831515c0312b485f663cc17a131523166e317c09b7/node_modules/vite/dist/node/chunks/node.js:11188:37)
+    at Object.invoke (file://$WORK/store/v11/links/@/vite/8.1.2/b7f8138ccdabf610c7b7ff831515c0312b485f663cc17a131523166e317c09b7/node_modules/vite/dist/node/module-runner.js:655:31)
+[ELIFECYCLE] Command failed with exit code 1.
+       33.91 real        36.76 user         1.54 sys
+           460750848  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               63223  page reclaims
+                 461  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2655  voluntary context switches
+              285567  involuntary context switches
+           102425605  instructions retired
+            37765498  cycles elapsed
+            12698080  peak memory footprint

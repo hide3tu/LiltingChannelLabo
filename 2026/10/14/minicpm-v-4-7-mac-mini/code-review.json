@@ -1,0 +1,17 @@
+{
+  "deepseek-text-3.generated.py": "8bbcd69fe726d085d44a1c86fd4693ddabfde51d58b77f869b2b8266cd0f91db",
+  "qwen-text-1.generated.py": "5f83a8068a3a48600d976334cc7d6df56510ad6b25847bd5cb11172ef0bcbbc7",
+  "sol-text-1.generated.py": "f6dbbc81f7b3516154993b24ad7e3cdd4d185a8f804b93f717159105555986af",
+  "deepseek-text-2.generated.py": "4d73783ae842914ae41fe66c963c08db7f80579ba4b0a357113f7a79824c3434",
+  "opus-text-1.generated.py": "0218c3f22376f0c16bd100640019a385d3f41c2b284e48f0f96efed089c01867",
+  "opus-text-2.generated.py": "8e4bce38758f7fd105e81c1970c5b6dfdbd151f0e298d4f0662bc509b43ed945",
+  "opus-text-3.generated.py": "b024048ce1089b6fcbda30c966aecb59ccc667edf790e1c1b1157b77bf528818",
+  "qwen-text-2.generated.py": "10b499f9eb5bd97be98ac3ae7c94623bed035bd179c0d12cff405a1594a59f80",
+  "sol-text-3.generated.py": "3ed3d08f533a9ef57d1013d68b4f661bea479ec6cc4d132f4f8355b956e97ec1",
+  "minicpm-text-2.generated.py": "3cf63fece4cdafd251de69238b5203f54326541a132b9897e4f500ea971fadfa",
+  "deepseek-text-1.generated.py": "20feb3065b88a1bf2cc21de6236694c65f6aa7f9968b1bba856f74d89da78141",
+  "qwen-text-3.generated.py": "b0a676f868e7782de8bbcf51eb559dd0656ca464ff3772e89f1183bad120dcee",
+  "sol-text-2.generated.py": "596b7f027d6aa5b7e8e4e0f5178bb18dd0dd305e00dc0a0005317d1f5a9a4e81",
+  "minicpm-text-3.generated.py": "6eba276b03c932389a139cc2793786993de1c41c91840451a22888df78c0f63e",
+  "minicpm-text-4.generated.py": "b360c13b6d3db4816bfb3e8327bfa8c3b55039e1f7bb5a1ae9cb98b21ff164c4"
+}

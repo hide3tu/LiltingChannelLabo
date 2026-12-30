@@ -1,0 +1,19 @@
+{"node":"26.10.0","esm":"ok","commonjs":"ok","jsonImport":"ok","resolved":"$WORK/projects/simple-isolated/node_modules/.pnpm/picocolors@1.1.1/node_modules/picocolors/package.json","exists":true,"filesystem":{"status":"ok","name":"picocolors"}}
+        0.02 real         0.02 user         0.00 sys
+            60637184  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                3855  page reclaims
+                  82  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                  64  involuntary context switches
+           341033944  instructions retired
+           108133025  cycles elapsed
+            16664880  peak memory footprint

@@ -1,0 +1,72 @@
+
+Loading model... 
+
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-0b74404
+model      : MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf
+modalities : text, vision
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+  /image <file>       add an image file
+
+Loaded media from '/Volumes/HD-LDF-A/Development/Projects/LiltingChannelLabo/2026/10/13/minicpm-v-4-7-mac-mini/additional/inputs/v01/table.png'
+
+> 画像の表だけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のi ... (truncated)
+
+[Start thinking]
+```json
+{
+  "rows": [
+    {
+      "id": "E-01",
+      "status": "取消",
+      "count": 2,
+      "unit_price": 175
+    },
+    {
+      "id": "C-01",
+      "status": "取消",
+      "count": 2,
+      "unit_price": 1450
+    },
+    {
+      "id": "D-01",
+      "status": "未払い",
+      "count": 1,
+      "unit_price": 875
+    },
+    {
+      "id": "A-01",
+      "status": "支払済",
+      "count": 8,
+      "unit_price": 725
+    },
+    {
+      "id": "B-01",
+      "status": "支払済",
+      "count": 6,
+      "unit_price": 1625
+    }
+  ],
+  "paid_total": 15050,
+  "largest_paid_id": "B-01",
+  "unknown_invoice_date": null
+}
+```
+
+[ Prompt: 23.2 t/s | Generation: 6.6 t/s ]
+
+Exiting...

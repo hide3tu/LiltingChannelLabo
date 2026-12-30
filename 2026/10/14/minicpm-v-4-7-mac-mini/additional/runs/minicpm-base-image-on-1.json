@@ -1,0 +1,126 @@
+{
+  "backend": "minicpm",
+  "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+  "task": "additional",
+  "case": "base",
+  "format": "image",
+  "thinking": "on",
+  "trial": 1,
+  "label": "",
+  "started_at_jst": "2026-10-13T22:45:23.320097+09:00",
+  "prompt": "画像の表だけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。unknown_invoice_dateには、画像に日付がなければnullを入れてください。\n",
+  "prompt_sha256": "ab00436ebe1b439b5c0b3142a577d02635ac238d79eb6e291ea7a2eda3a5f3ac",
+  "image_sha256": "754cd9bc9a9cd465ce3f77b7012e47a84a081e34bdf83d2d9ddd60e845c81ebd",
+  "runtime": {
+    "context": 8192,
+    "max_tokens": 3072,
+    "temperature": 0.2,
+    "seed": 42,
+    "slots": 640,
+    "window": 16,
+    "prefetch_depth": 8,
+    "dspark_requested": false,
+    "draft_max": null,
+    "env": {
+      "LLAMA_MOE_DECODE_WINDOW": "16",
+      "LLAMA_MOE_LOOKAHEAD_PREFETCH": "1",
+      "LLAMA_MOE_LOOKAHEAD_PREFETCH_DEPTH": "8"
+    }
+  },
+  "elapsed_s": 179.446,
+  "exit_code": 0,
+  "peak_rss_sampled_bytes": 4567760896,
+  "command": [
+    "/Volumes/HD-LDF-A/Development/Projects/Astro/LiltingChannelWeb/.minicpm-work/llama.cpp-omni/build/bin/llama-cli",
+    "-m",
+    "~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf",
+    "--moe-experts",
+    "~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/experts",
+    "--moe-slot-bank",
+    "640",
+    "-ngl",
+    "99",
+    "-c",
+    "8192",
+    "-n",
+    "3072",
+    "-b",
+    "128",
+    "-ub",
+    "128",
+    "--temp",
+    "0.2",
+    "--seed",
+    "42",
+    "--no-warmup",
+    "--single-turn",
+    "--simple-io",
+    "--no-display-prompt",
+    "--color",
+    "off",
+    "--reasoning",
+    "on",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "-p",
+    "画像の表だけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。unknown_invoice_dateには、画像に日付がなければnullを入れてください。\n",
+    "--mmproj",
+    "~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/mmproj-model-f16.gguf",
+    "--image",
+    "/Volumes/HD-LDF-A/Development/Projects/LiltingChannelLabo/2026/10/13/minicpm-v-4-7-mac-mini/additional/inputs/base/table.png"
+  ],
+  "stdout_file": "minicpm-base-image-on-1.stdout.txt",
+  "stderr_file": "minicpm-base-image-on-1.stderr.txt",
+  "answer": "\nLoading model... \n\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b1-0b74404\nmodel      : MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf\nmodalities : text, vision\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n  /image <file>       add an image file\n\nLoaded media from '/Volumes/HD-LDF-A/Development/Projects/LiltingChannelLabo/2026/10/13/minicpm-v-4-7-mac-mini/additional/inputs/base/table.png'\n\n> 画像の表だけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のi ... (truncated)\n\n[Start thinking]\nSo, let me analyze the table in the image. First, I need to extract all the rows with their ID, status, count, and unit price.\n\nThe table has the following rows:\n\n1. ID: A-17, Status: 支払済 (paid), Count: 3, Unit Price: 1,200\n2. ID: B-08, Status: 取消 (cancelled), Count: 2, Unit Price: 980\n3. ID: C-23, Status: 支払済 (paid), Count: 7, Unit Price: 450\n4. ID: D-04, Status: 未払い (unpaid), Count: 5, Unit Price: 620\n5. ID: E-11, Status: 支払済 (paid), Count: 4, Unit Price: 875\n\nNow, the task says to consider only the \"支払済\" (paid) orders for the total. So I need to calculate the total for paid rows.\n\nFirst, list the paid rows:\n\nA-17: 3 * 1200 = 3600\n\nC-23: 7 * 450 = 3150\n\nE-11: 4 * 875 = 3500\n\nNow sum these up: 3600 + 3150 + 3500 = let's calculate. 3600 + 3150 is 6750, plus 3500 is 10250. So paid_total is 10250.\n\nNext, find the largest paid_id. For each paid row, calculate count × unit_price:\n\nA-17: 3*1200=3600\n\nC-23: 7*450=3150\n\nE-11: 4*875=3500\n\nThe largest among 3600, 3150, 3500 is 3600, which is A-17. So largest_paid_id is A-17.\n\nUnknown_invoice_date: the image doesn't have any date information, so that's null.\n\nNow, structure the JSON. The rows should be all the data rows from the table, each with id, status, count, unit_price.\n\nSo rows array:\n\n[\n  {\"id\": \"A-17\", \"status\": \"支払済\", \"count\": 3, \"unit_price\": 1200},\n  {\"id\": \"B-08\", \"status\": \"取消\", \"count\": 2, \"unit_price\": 980},\n  {\"id\": \"C-23\", \"status\": \"支払済\", \"count\": 7, \"unit_price\": 450},\n  {\"id\": \"D-04\", \"status\": \"未払い\", \"count\": 5, \"unit_price\": 620},\n  {\"id\": \"E-11\", \"status\": \"支払済\", \"count\": 4, \"unit_price\": 875}\n]\n\npaid_total is 10250, largest_paid_id is A-17, unknown_invoice_date is null.\n\n[End thinking]\n\n{\n  \"rows\": [\n    {\n      \"id\": \"A-17\",\n      \"status\": \"支払済\",\n      \"count\": 3,\n      \"unit_price\": 1200\n    },\n    {\n      \"id\": \"B-08\",\n      \"status\": \"取消\",\n      \"count\": 2,\n      \"unit_price\": 980\n    },\n    {\n      \"id\": \"C-23\",\n      \"status\": \"支払済\",\n      \"count\": 7,\n      \"unit_price\": 450\n    },\n    {\n      \"id\": \"D-04\",\n      \"status\": \"未払い\",\n      \"count\": 5,\n      \"unit_price\": 620\n    },\n    {\n      \"id\": \"E-11\",\n      \"status\": \"支払済\",\n      \"count\": 4,\n      \"unit_price\": 875\n    }\n  ],\n  \"paid_total\": 10250,\n  \"largest_paid_id\": \"A-17\",\n  \"unknown_invoice_date\": null\n}\n\n[ Prompt: 23.3 t/s | Generation: 6.4 t/s ]\n\nExiting...\n",
+  "maximum_rss_bytes": 4567908352,
+  "peak_footprint_bytes": 3158200448,
+  "timing_lines": [
+    "[ Prompt: 23.3 t/s | Generation: 6.4 t/s ]"
+  ],
+  "answer_json": {
+    "rows": [
+      {
+        "id": "A-17",
+        "status": "支払済",
+        "count": 3,
+        "unit_price": 1200
+      },
+      {
+        "id": "B-08",
+        "status": "取消",
+        "count": 2,
+        "unit_price": 980
+      },
+      {
+        "id": "C-23",
+        "status": "支払済",
+        "count": 7,
+        "unit_price": 450
+      },
+      {
+        "id": "D-04",
+        "status": "未払い",
+        "count": 5,
+        "unit_price": 620
+      },
+      {
+        "id": "E-11",
+        "status": "支払済",
+        "count": 4,
+        "unit_price": 875
+      }
+    ],
+    "paid_total": 10250,
+    "largest_paid_id": "A-17",
+    "unknown_invoice_date": null
+  },
+  "checks": {
+    "transcription": true,
+    "paid_total": true,
+    "largest_paid_id": true,
+    "unknown_invoice_date": true
+  },
+  "all_correct": true
+}

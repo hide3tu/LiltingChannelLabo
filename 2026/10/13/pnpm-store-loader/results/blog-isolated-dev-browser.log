@@ -1,0 +1,19 @@
+{"url":"http://127.0.0.1:4461/articles/pnpm-store-loader","title":"pnpm Store Loaderで依存をストアから直接読む仕組みと導入条件 | lilting channel","h1":"[DRAFT] pnpm Store Loaderで依存をストアから直接読む仕組みと導入条件","description":"pnpm 12.10で追加されたStore Loaderは、依存パッケージをストアから直接読み込む実験機能。Node.js 22とpnpm 10で動く手元のAstro環境を照らし合わせ、試用に必要な更新とネイティブ依存の制約を確認した。","tableCount":2,"status":200,"errors":[]}
+        8.81 real         1.84 user         0.89 sys
+           388202496  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              111486  page reclaims
+                9340  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                3995  messages sent
+                1334  messages received
+                   7  signals received
+                2564  voluntary context switches
+               39987  involuntary context switches
+          2926881572  instructions retired
+          1228301148  cycles elapsed
+           134891136  peak memory footprint

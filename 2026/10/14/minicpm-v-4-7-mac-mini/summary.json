@@ -1,0 +1,243 @@
+{
+  "excluded_pilot": {
+    "file": "runs/minicpm-text-1.json",
+    "reason": "CLI prompt truncation produced invalid UTF-8; capture failed after model completion. Raw logs preserved, three new trials taken without changing the model/task."
+  },
+  "groups": [
+    {
+      "task": "text",
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "n": 3,
+      "trials": [
+        2,
+        3,
+        4
+      ],
+      "elapsed_mean_s": 93.23566666666666,
+      "elapsed_sample_sd_s": 2.1693068785520735,
+      "elapsed_all_s": [
+        90.996,
+        95.327,
+        93.384
+      ],
+      "execution_errors": [],
+      "code_passes": [
+        23,
+        23,
+        23
+      ],
+      "code_total_per_trial": 24,
+      "reconciliation_correct": 3,
+      "source_correct": 9,
+      "source_total": 9,
+      "maximum_rss_min_bytes": 3521871872,
+      "maximum_rss_max_bytes": 3526672384,
+      "timing_lines": [
+        [
+          "[ Prompt: 34.4 t/s | Generation: 8.0 t/s ]"
+        ],
+        [
+          "[ Prompt: 32.4 t/s | Generation: 7.6 t/s ]"
+        ],
+        [
+          "[ Prompt: 34.1 t/s | Generation: 7.7 t/s ]"
+        ]
+      ]
+    },
+    {
+      "task": "text",
+      "backend": "qwen",
+      "model": "Qwen-Ambassador/Qwen3.8-Max",
+      "n": 3,
+      "trials": [
+        1,
+        2,
+        3
+      ],
+      "elapsed_mean_s": 7.756666666666667,
+      "elapsed_sample_sd_s": 0.18311289777984874,
+      "elapsed_all_s": [
+        7.817,
+        7.902,
+        7.551
+      ],
+      "execution_errors": [],
+      "code_passes": [
+        23,
+        23,
+        23
+      ],
+      "code_total_per_trial": 24,
+      "reconciliation_correct": 3,
+      "source_correct": 9,
+      "source_total": 9
+    },
+    {
+      "task": "text",
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "n": 3,
+      "trials": [
+        1,
+        2,
+        3
+      ],
+      "elapsed_mean_s": 19.214333333333332,
+      "elapsed_sample_sd_s": 2.9039148288703873,
+      "elapsed_all_s": [
+        21.059,
+        15.867,
+        20.717
+      ],
+      "execution_errors": [],
+      "code_passes": [
+        24,
+        24,
+        24
+      ],
+      "code_total_per_trial": 24,
+      "reconciliation_correct": 3,
+      "source_correct": 9,
+      "source_total": 9
+    },
+    {
+      "task": "text",
+      "backend": "opus",
+      "model": "claude-opus-5-5",
+      "n": 3,
+      "trials": [
+        1,
+        2,
+        3
+      ],
+      "elapsed_mean_s": 18.816,
+      "elapsed_sample_sd_s": 0.7422041498132435,
+      "elapsed_all_s": [
+        19.075,
+        19.394,
+        17.979
+      ],
+      "execution_errors": [],
+      "code_passes": [
+        24,
+        24,
+        24
+      ],
+      "code_total_per_trial": 24,
+      "reconciliation_correct": 3,
+      "source_correct": 9,
+      "source_total": 9
+    },
+    {
+      "task": "text",
+      "backend": "deepseek",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "n": 3,
+      "trials": [
+        1,
+        2,
+        3
+      ],
+      "elapsed_mean_s": 4.134666666666667,
+      "elapsed_sample_sd_s": 0.38198734708538906,
+      "elapsed_all_s": [
+        3.703,
+        4.429,
+        4.272
+      ],
+      "execution_errors": [],
+      "code_passes": [
+        24,
+        24,
+        24
+      ],
+      "code_total_per_trial": 24,
+      "reconciliation_correct": 3,
+      "source_correct": 9,
+      "source_total": 9
+    },
+    {
+      "task": "vision",
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "n": 3,
+      "trials": [
+        1,
+        2,
+        3
+      ],
+      "elapsed_mean_s": 68.08666666666667,
+      "elapsed_sample_sd_s": 1.20862994060768,
+      "elapsed_all_s": [
+        68.147,
+        66.849,
+        69.264
+      ],
+      "execution_errors": [],
+      "transcription_correct": 3,
+      "paid_total_correct": 0,
+      "largest_paid_id_correct": 3,
+      "unknown_date_correct": 3,
+      "maximum_rss_min_bytes": 4595597312,
+      "maximum_rss_max_bytes": 4605181952,
+      "timing_lines": [
+        [
+          "[ Prompt: 22.2 t/s | Generation: 6.0 t/s ]"
+        ],
+        [
+          "[ Prompt: 23.2 t/s | Generation: 6.0 t/s ]"
+        ],
+        [
+          "[ Prompt: 22.8 t/s | Generation: 5.8 t/s ]"
+        ]
+      ]
+    },
+    {
+      "task": "vision",
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "n": 3,
+      "trials": [
+        1,
+        2,
+        3
+      ],
+      "elapsed_mean_s": 12.776666666666666,
+      "elapsed_sample_sd_s": 1.3648744753028876,
+      "elapsed_all_s": [
+        11.475,
+        14.197,
+        12.658
+      ],
+      "execution_errors": [],
+      "transcription_correct": 3,
+      "paid_total_correct": 3,
+      "largest_paid_id_correct": 3,
+      "unknown_date_correct": 3
+    },
+    {
+      "task": "vision",
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "n": 3,
+      "trials": [
+        1,
+        2,
+        3
+      ],
+      "elapsed_mean_s": 7.567,
+      "elapsed_sample_sd_s": 0.8032066981792417,
+      "elapsed_all_s": [
+        6.812,
+        8.411,
+        7.478
+      ],
+      "execution_errors": [],
+      "transcription_correct": 3,
+      "paid_total_correct": 0,
+      "largest_paid_id_correct": 2,
+      "unknown_date_correct": 3
+    }
+  ]
+}

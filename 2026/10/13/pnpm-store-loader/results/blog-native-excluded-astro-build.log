@@ -1,0 +1,32 @@
+Error: ENOENT: no such file or directory, open '$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/a53c00510112f9b0a59625554de537dfa1c5191572acdb55bd10eb7b6dcbec2b/package.json'
+    at Object.openSync (node:fs:561:18)
+    at readFileSync (node:fs:445:35)
+    at file://$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/a53c00510112f9b0a59625554de537dfa1c5191572acdb55bd10eb7b6dcbec2b/dist/node/chunks/logger.js:117:32
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async node:internal/modules/esm/loader:643:26
+    at async runCommand (file://$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/5cf2c6c9e306c00688d04536f5b0bdc90c0c3c0ed431f649640a643535a39d69/dist/cli/index.js:172:22)
+    at async cli (file://$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/5cf2c6c9e306c00688d04536f5b0bdc90c0c3c0ed431f649640a643535a39d69/dist/cli/index.js:220:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/a53c00510112f9b0a59625554de537dfa1c5191572acdb55bd10eb7b6dcbec2b/package.json'
+}
+        5.31 real         0.22 user         0.03 sys
+           128450560  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10308  page reclaims
+                  95  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 322  voluntary context switches
+                 899  involuntary context switches
+            98727865  instructions retired
+            42831536  cycles elapsed
+            12665312  peak memory footprint

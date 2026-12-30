@@ -1,0 +1,9 @@
+task,backend,n,elapsed_mean_s,elapsed_sample_sd_s,code_passes,reconciliation_correct,source_correct,transcription_correct,paid_total_correct,largest_paid_id_correct,unknown_date_correct,maximum_rss_min_bytes,maximum_rss_max_bytes
+text,minicpm,3,93.23566666666666,2.1693068785520735,"[23, 23, 23]",3,9,,,,,3521871872,3526672384
+text,qwen,3,7.756666666666667,0.18311289777984874,"[23, 23, 23]",3,9,,,,,,
+text,sol,3,19.214333333333332,2.9039148288703873,"[24, 24, 24]",3,9,,,,,,
+text,opus,3,18.816,0.7422041498132435,"[24, 24, 24]",3,9,,,,,,
+text,deepseek,3,4.134666666666667,0.38198734708538906,"[24, 24, 24]",3,9,,,,,,
+vision,minicpm,3,68.08666666666667,1.20862994060768,,,,3,0,3,3,4595597312,4605181952
+vision,sol,3,12.776666666666666,1.3648744753028876,,,,3,3,3,3,,
+vision,qwen-vl,3,7.567,0.8032066981792417,,,,3,0,2,3,,

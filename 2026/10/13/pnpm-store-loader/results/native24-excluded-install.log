@@ -1,0 +1,29 @@
+Progress: resolved 0, reused 1, downloaded 0, added 0
+[WARN] 1 deprecated subdependencies found: prebuild-install@7.1.3
+Packages are cloned from the content-addressable store to the virtual store.
+  Content-addressable store is at: $WORK/store/v11
+  Virtual store is at:             ../../store/v11/links
+Progress: resolved 44, reused 44, downloaded 0, added 2, done
+.../node_modules/sharp install$ node install/check.js || npm run build
+.../node_modules/sharp install: Done
+Packages: +2
+++
+Done in 742ms using pnpm v12.11.2
+        0.75 real         0.07 user         0.10 sys
+            60604416  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                9744  page reclaims
+                 105  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  98  voluntary context switches
+                3798  involuntary context switches
+           686770779  instructions retired
+           387829173  cycles elapsed
+            21283512  peak memory footprint

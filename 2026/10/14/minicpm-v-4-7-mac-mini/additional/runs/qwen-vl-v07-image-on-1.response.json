@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-6ce4407b-cbee-9b12-b032-dfd97e7189bd",
+  "object": "chat.completion",
+  "created": 1791899461,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "system_fingerprint": "",
+  "choices": [
+    {
+      "index": 0,
+      "delta": {
+        "role": null,
+        "content": "",
+        "tool_calls": null,
+        "function_calls": null,
+        "reasoning_content": ""
+      },
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\n  \"rows\": [\n    {\n      \"id\": \"A-07\",\n      \"status\": \"支払済\",\n      \"count\": 6,\n      \"unit_price\": 1025\n    },\n    {\n      \"id\": \"C-07\",\n      \"status\": \"支払済\",\n      \"count\": 6,\n      \"unit_price\": 1600\n    },\n    {\n      \"id\": \"D-07\",\n      \"status\": \"支払済\",\n      \"count\": 8,\n      \"unit_price\": 1350\n    },\n    {\n      \"id\": \"E-07\",\n      \"status\": \"取消\",\n      \"count\": 1,\n      \"unit_price\": 1000\n    },\n    {\n      \"id\": \"B-07\",\n      \"status\": \"支払済\",\n      \"count\": 9,\n      \"unit_price\": 1950\n    }\n  ],\n  \"paid_total\": 44100,\n  \"largest_paid_id\": \"B-07\",\n  \"unknown_invoice_date\": null\n}\n```",
+        "tool_calls": null,
+        "function_calls": null,
+        "reasoning_content": "Based on the visual content of the image, I need to extract the table data and perform specific calculations.\n\n**1. Table Extraction:**\nThe table has four columns: ID, 状態 (Status), 個数 (Count), 単価 (Unit Price).\nThere are 5 rows of data.\n\n*   **Row 1:** ID: A-07, Status: 支払済 (Paid), Count: 6, Unit Price: 1,025\n*   **Row 2:** ID: C-07, Status: 支払済 (Paid), Count: 6, Unit Price: 1,600\n*   **Row 3:** ID: D-07, Status: 支払済 (Paid), Count: 8, Unit Price: 1,350\n*   **Row 4:** ID: E-07, Status: 取消 (Cancelled), Count: 1, Unit Price: 1,000\n*   **Row 5:** ID: B-07, Status: 支払済 (Paid), Count: 9, Unit Price: 1,950\n\n**2. Constructing `rows`:**\nI will create a list of objects for each row with keys `id`, `status`, `count`, `unit_price`.\n\n*   Row 1: `{ \"id\": \"A-07\", \"status\": \"支払済\", \"count\": 6, \"unit_price\": 1025 }`\n*   Row 2: `{ \"id\": \"C-07\", \"status\": \"支払済\", \"count\": 6, \"unit_price\": 1600 }`\n*   Row 3: `{ \"id\": \"D-07\", \"status\": \"支払済\", \"count\": 8, \"unit_price\": 1350 }`\n*   Row 4: `{ \"id\": \"E-07\", \"status\": \"取消\", \"count\": 1, \"unit_price\": 1000 }`\n*   Row 5: `{ \"id\": \"B-07\", \"status\": \"支払済\", \"count\": 9, \"unit_price\": 1950 }`\n\n**3. Calculating `paid_total`:**\nI need to sum `count * unit_price` for rows where status is \"支払済\".\n\n*   Row 1 (A-07): 6 * 1,025 = 6,150\n*   Row 2 (C-07): 6 * 1,600 = 9,600\n*   Row 3 (D-07): 8 * 1,350 = 10,800\n*   Row 5 (B-07): 9 * 1,950 = 17,550\n\nTotal Sum: 6,150 + 9,600 + 10,800 + 17,550\nCalculation:\n6,150 + 9,600 = 15,750\n15,750 + 10,800 = 26,550\n26,550 + 17,550 = 44,100\n\nSo, `paid_total` is 44100.\n\n**4. Finding `largest_paid_id`:**\nI need to find the ID of the paid row with the highest total amount (`count * unit_price`).\n\n*   A-07: 6,150\n*   C-07: 9,600\n*   D-07: 10,800\n*   B-07: 17,550\n\nThe largest value is 17,550, which corresponds to ID **B-07**.\n\n**5. Checking `unknown_invoice_date`:**\nThe prompt asks for `null` if there is no date in the image. Looking at the image, there is no invoice date visible. The text says \"注文の明細\" (Order Details) and \"実験用の架空データ\" (Experimental dummy data). There are no dates like \"2023/01/01\". So, this should be `null`.\n\n**Final JSON Construction:**\n```json\n{\n  \"rows\": [\n    { \"id\": \"A-07\", \"status\": \"支払済\", \"count\": 6, \"unit_price\": 1025 },\n    { \"id\": \"C-07\", \"status\": \"支払済\", \"count\": 6, \"unit_price\": 1600 },\n    { \"id\": \"D-07\", \"status\": \"支払済\", \"count\": 8, \"unit_price\": 1350 },\n    { \"id\": \"E-07\", \"status\": \"取消\", \"count\": 1, \"unit_price\": 1000 },\n    { \"id\": \"B-07\", \"status\": \"支払済\", \"count\": 9, \"unit_price\": 1950 }\n  ],\n  \"paid_total\": 44100,\n  \"largest_paid_id\": \"B-07\",\n  \"unknown_invoice_date\": null\n}\n```"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 748,
+    "completion_tokens": 1472,
+    "total_tokens": 2220
+  }
+}

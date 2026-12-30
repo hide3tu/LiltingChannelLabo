@@ -1,0 +1,26 @@
+Progress: resolved 0, reused 1, downloaded 0, added 0
+[WARN] 1 deprecated subdependencies found: prebuild-install@7.1.3
+Error: ERR_PNPM_CAS_REQUIRES_MATERIALIZATION
+
+  × installing dependencies
+  ╰─▶ Package sharp needs materialization with the loaded linker. Add its name
+      to nodeLinker.excluded.
+
+        0.19 real         0.02 user         0.02 sys
+            40075264  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                4583  page reclaims
+                  17  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  43  voluntary context switches
+                1483  involuntary context switches
+           291636804  instructions retired
+           165263870  cycles elapsed
+            20005536  peak memory footprint

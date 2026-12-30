@@ -1,0 +1,56 @@
+[moe-ssd] init pack=on pack_layers=40/40 bank=640 shared=on experts=256 io_threads=4 stride0=1351680 preadv=on park_window=on
+[moe-ssd] lookahead-prefetch: on depth=8 reserved=[624,640)
+[moe-ssd] decode-cache: 预读与缓存共用一个 LRU 窗口（窗口 24 slot，K=8）
+[moe-ssd] decode-cache: 按层宽度 off（均匀）（前几层 0:24 1:24 2:24 3:24 4:24 5:24 ）
+[moe-ssd] decode-cache: 窗口覆盖批宽 1..1（只服务单 token decode）
+[moe-ssd] decode-cache: 预读保留，改为写进目标层窗口（depth=8）
+[moe-ssd] decode-cache: on cache=16 + prefetch=8 slots/layer × 40 层 = 640 slots (825 MiB，与 640-slot 的 prefill 共享 bank 同处一块 base)
+[moe-ssd] decode-cache: 40 层绑定 decode 张量（每层 24 = cache 16 + prefetch 8 slot，pack ok）
+[moe-ssd] init pack=on pack_layers=40/40 bank=640 shared=on experts=256 io_threads=4 stride0=1351680 preadv=on park_window=on
+[moe-ssd] lookahead-prefetch: on depth=8 reserved=[624,640)
+[moe-ssd] decode-cache: 预读与缓存共用一个 LRU 窗口（窗口 24 slot，K=8）
+[moe-ssd] decode-cache: 按层宽度 off（均匀）（前几层 0:24 1:24 2:24 3:24 4:24 5:24 ）
+[moe-ssd] decode-cache: 窗口覆盖批宽 1..1（只服务单 token decode）
+[moe-ssd] decode-cache: 预读保留，改为写进目标层窗口（depth=8）
+[moe-ssd] decode-cache: on cache=16 + prefetch=8 slots/layer × 40 层 = 640 slots (825 MiB，与 640-slot 的 prefill 共享 bank 同处一块 base)
+[moe-ssd] decode-cache: 40 层绑定 decode 张量（每层 24 = cache 16 + prefetch 8 slot，pack ok）
+[moe-ssd] layer l=0 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=21.9ms pread_sum=82.3ms pread_max=9.0ms bytes=19.3MiB par=3.75
+[moe-ssd] layer l=1 tok=2 used=8 unique=16 miss=16 hit=0 pack=1 nth=4 pread_wall=22.1ms pread_sum=81.7ms pread_max=7.7ms bytes=20.6MiB par=3.70
+[moe-ssd] layer l=19 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=14.8ms pread_sum=52.8ms pread_max=4.6ms bytes=19.3MiB par=3.56
+[moe-ssd] layer l=39 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=16.3ms pread_sum=60.7ms pread_max=7.5ms bytes=19.3MiB par=3.71
+[moe-ssd] prefill #1 tok=2 used=8 layers=40 unique/l=14 miss=580 hit=0 pack=40/40 nth=4 pread_wall=725ms pread_sum=2652ms bytes=748MiB par=3.66 io=1031MiB/s readall=748MiB calls=580 realio=1031MiB/s span=1 pmgmt=709.3ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=579 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] layer l=0 tok=26 used=8 unique=100 miss=100 hit=0 pack=1 nth=4 pread_wall=56.8ms pread_sum=223.0ms pread_max=2.7ms bytes=128.9MiB par=3.93
+[moe-ssd] layer l=1 tok=26 used=8 unique=97 miss=97 hit=0 pack=1 nth=4 pread_wall=55.2ms pread_sum=217.0ms pread_max=3.7ms bytes=125.0MiB par=3.93
+[moe-ssd] layer l=19 tok=26 used=8 unique=49 miss=49 hit=0 pack=1 nth=4 pread_wall=40.0ms pread_sum=155.8ms pread_max=7.0ms bytes=63.2MiB par=3.90
+[moe-ssd] layer l=39 tok=26 used=8 unique=43 miss=43 hit=0 pack=1 nth=4 pread_wall=26.5ms pread_sum=102.2ms pread_max=3.0ms bytes=55.4MiB par=3.85
+[moe-ssd] prefill #2 tok=26 used=8 layers=40 unique/l=60 miss=2388 hit=0 pack=40/40 nth=4 pread_wall=1584ms pread_sum=6162ms bytes=3078MiB par=3.89 io=1943MiB/s readall=3078MiB calls=2388 realio=1943MiB/s span=1 pmgmt=1583.5ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=2375 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] layer l=0 tok=1 used=8 unique=8 miss=8 hit=0 pack=1 nth=4 pread_wall=5.6ms pread_sum=18.5ms pread_max=3.1ms bytes=10.3MiB par=3.32
+[moe-ssd] layer l=1 tok=1 used=8 unique=8 miss=3 hit=5 pack=1 nth=3 pread_wall=2.4ms pread_sum=6.3ms pread_max=2.3ms bytes=3.9MiB par=2.68
+[moe-ssd] layer l=19 tok=1 used=8 unique=8 miss=2 hit=6 pack=1 nth=2 pread_wall=0.4ms pread_sum=0.5ms pread_max=0.3ms bytes=2.6MiB par=1.36
+[moe-ssd] layer l=39 tok=1 used=8 unique=8 miss=4 hit=4 pack=1 nth=4 pread_wall=0.9ms pread_sum=1.5ms pread_max=0.9ms bytes=5.2MiB par=1.62
+[moe-ssd] decode #1 tok=1 used=8 layers=40 unique/l=8 miss=184 hit=136 pack=40/40 nth=4 pread_wall=73ms pread_sum=215ms bytes=237MiB par=2.96 io=3260MiB/s readall=500MiB calls=388 realio=6874MiB/s span=1 pmgmt=113.2ms pfskip=12 pfwait=0/0.0ms pfread=216 pfpub=216 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=183 avg_run=1.0 max_run=2 zerocopy=100%
+[ggml-metal] park: 2062.50 MiB metal=released allocated now 1817.22 MiB
+[moe-ssd] park expert memory: 1 metal buffer(s)
+[moe-ssd] lookahead-prefetch: armed=27 hits=0 (0.0% of predictions)
+[moe-ssd] miss position (score order, avg over 40 steps): 0:0.45 1:0.45 2:0.45 3:0.53 4:0.55 5:0.62 6:0.70 7:0.85 
+[moe-ssd] miss/layer (avg over 1 steps): 0:8.00 1:3.00 2:7.00 3:8.00 4:8.00 5:8.00 6:8.00 7:8.00 8:8.00 9:8.00 10:6.00 11:8.00 14:2.00 15:3.00 16:8.00 17:2.00 19:2.00 20:8.00 21:3.00 22:8.00 23:8.00 24:8.00 25:1.00 26:8.00 27:2.00 28:8.00 30:1.00 31:4.00 32:8.00 33:1.00 34:1.00 35:2.00 36:1.00 37:2.00 38:1.00 39:4.00 
+[moe-ssd] total[final]: miss=3356 bytes=4326.1 MiB pread=9202ms
+[moe-ssd] merge-scan: experts=3152 runs=3137 avg_run=1.00 max_run=2 zerocopy=100.0% scatter_experts=0 syscalls=99.5% of current (avg read = 1.00 experts)
+        6.31 real         0.47 user         0.89 sys
+          2456567808  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               74422  page reclaims
+               99732  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3354  voluntary context switches
+               19579  involuntary context switches
+         12270116886  instructions retired
+          5596991845  cycles elapsed
+           939002880  peak memory footprint

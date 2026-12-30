@@ -1,0 +1,19 @@
+{"node":"24.18.0","astroConfig":"function","sqliteAnswer":42}
+        1.38 real         0.23 user         0.05 sys
+           151568384  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               11190  page reclaims
+                  90  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  49  voluntary context switches
+                1211  involuntary context switches
+           101119711  instructions retired
+            40240330  cycles elapsed
+            12632544  peak memory footprint

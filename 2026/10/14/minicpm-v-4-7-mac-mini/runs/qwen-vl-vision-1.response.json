@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-d5fe6293-62b6-98a4-ab76-bdc7c1ff697f",
+  "object": "chat.completion",
+  "created": 1791896936,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "system_fingerprint": "",
+  "choices": [
+    {
+      "index": 0,
+      "delta": {
+        "role": null,
+        "content": "",
+        "tool_calls": null,
+        "function_calls": null,
+        "reasoning_content": ""
+      },
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\n  \"rows\": [\n    {\n      \"id\": \"A-17\",\n      \"status\": \"支払済\",\n      \"count\": 3,\n      \"unit_price\": 1200\n    },\n    {\n      \"id\": \"B-08\",\n      \"status\": \"取消\",\n      \"count\": 2,\n      \"unit_price\": 980\n    },\n    {\n      \"id\": \"C-23\",\n      \"status\": \"支払済\",\n      \"count\": 7,\n      \"unit_price\": 450\n    },\n    {\n      \"id\": \"D-04\",\n      \"status\": \"未払い\",\n      \"count\": 5,\n      \"unit_price\": 620\n    },\n    {\n      \"id\": \"E-11\",\n      \"status\": \"支払済\",\n      \"count\": 4,\n      \"unit_price\": 875\n    }\n  ],\n  \"paid_total\": 8500,\n  \"largest_paid_id\": \"A-17\",\n  \"unknown_invoice_date\": null\n}\n```",
+        "tool_calls": null,
+        "function_calls": null,
+        "reasoning_content": ""
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 750,
+    "completion_tokens": 272,
+    "total_tokens": 1022
+  }
+}

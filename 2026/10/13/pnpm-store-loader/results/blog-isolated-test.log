@@ -1,0 +1,33 @@
+$ vitest run
+
+ RUN  v4.0.18 $WORK/projects/blog-isolated
+
+ ✓ tests/draft-generator.test.ts (1 test) 1ms
+ ✓ tests/selection.test.ts (16 tests) 2ms
+ ✓ tests/lock.test.ts (11 tests) 28ms
+ ✓ tests/cli-dry-run.test.ts (13 tests) 4ms
+ ✓ tests/security-routing.test.ts (10 tests) 8ms
+
+ Test Files  5 passed (5)
+      Tests  51 passed (51)
+   Start at  15:35:04
+   Duration  329ms (transform 374ms, setup 0ms, import 563ms, tests 44ms, environment 0ms)
+
+        2.10 real         0.76 user         0.17 sys
+           137216000  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               35745  page reclaims
+                1010  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 191  messages sent
+                 186  messages received
+                 164  signals received
+                 300  voluntary context switches
+                4942  involuntary context switches
+           102419888  instructions retired
+            39971531  cycles elapsed
+            12829152  peak memory footprint

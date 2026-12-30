@@ -1,0 +1,53 @@
+{
+  "backend": "sol",
+  "model": "gpt-6.1-sol",
+  "task": "vision",
+  "trial": 2,
+  "started_at_jst": "2026-10-13T22:09:21.944652+09:00",
+  "prompt_sha256": "ab00436ebe1b439b5c0b3142a577d02635ac238d79eb6e291ea7a2eda3a5f3ac",
+  "prompt": "画像の表だけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。unknown_invoice_dateには、画像に日付がなければnullを入れてください。\n",
+  "image_sha256": "754cd9bc9a9cd465ce3f77b7012e47a84a081e34bdf83d2d9ddd60e845c81ebd",
+  "runtime": {
+    "reasoning_effort": "medium",
+    "tools": "disabled by Claude flags; forbidden in prompt and checked in Codex events"
+  },
+  "elapsed_s": 14.197,
+  "exit_code": 0,
+  "peak_rss_sampled_bytes": 160661504,
+  "command": [
+    "codex",
+    "exec",
+    "--ignore-user-config",
+    "--skip-git-repo-check",
+    "--ephemeral",
+    "--sandbox",
+    "read-only",
+    "--model",
+    "gpt-6.1-sol",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--json",
+    "--image",
+    "/Volumes/HD-LDF-A/Development/Projects/LiltingChannelLabo/2026/10/13/minicpm-v-4-7-mac-mini/vision-table.png",
+    "-"
+  ],
+  "stdout_file": "sol-vision-2.stdout.txt",
+  "stderr_file": "sol-vision-2.stderr.txt",
+  "answer": "{\"rows\":[{\"id\":\"A-17\",\"status\":\"支払済\",\"count\":3,\"unit_price\":1200},{\"id\":\"B-08\",\"status\":\"取消\",\"count\":2,\"unit_price\":980},{\"id\":\"C-23\",\"status\":\"支払済\",\"count\":7,\"unit_price\":450},{\"id\":\"D-04\",\"status\":\"未払い\",\"count\":5,\"unit_price\":620},{\"id\":\"E-11\",\"status\":\"支払済\",\"count\":4,\"unit_price\":875}],\"paid_total\":10250,\"largest_paid_id\":\"A-17\",\"unknown_invoice_date\":null}",
+  "tool_events": [],
+  "usage_events": [
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 15479,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 158,
+        "reasoning_output_tokens": 24
+      }
+    }
+  ],
+  "maximum_rss_bytes": 161398784,
+  "peak_footprint_bytes": 1835344,
+  "timing_lines": []
+}

@@ -1,0 +1,2213 @@
+[
+  {
+    "backend": "deepseek",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "task": "text",
+    "trial": 1,
+    "elapsed_s": 3.703,
+    "exit_code": 0,
+    "maximum_rss_bytes": null,
+    "peak_footprint_bytes": null,
+    "response_model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "finish_reason": "stop",
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "deepseek",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "task": "text",
+    "trial": 2,
+    "elapsed_s": 4.429,
+    "exit_code": 0,
+    "maximum_rss_bytes": null,
+    "peak_footprint_bytes": null,
+    "response_model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "finish_reason": "stop",
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "deepseek",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "task": "text",
+    "trial": 3,
+    "elapsed_s": 4.272,
+    "exit_code": 0,
+    "maximum_rss_bytes": null,
+    "peak_footprint_bytes": null,
+    "response_model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "finish_reason": "stop",
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "minicpm",
+    "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+    "task": "text",
+    "trial": 1,
+    "elapsed_s": 96.863,
+    "exit_code": 1,
+    "maximum_rss_bytes": null,
+    "peak_footprint_bytes": null,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": false,
+    "error": "ValueError: No complete answer object",
+    "execution_error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe3 in position 1356: invalid continuation byte"
+  },
+  {
+    "backend": "minicpm",
+    "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+    "task": "text",
+    "trial": 2,
+    "elapsed_s": 90.996,
+    "exit_code": 0,
+    "maximum_rss_bytes": 3526672384,
+    "peak_footprint_bytes": 2025540824,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 23,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": false,
+        "error": "OverflowError"
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "minicpm",
+    "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+    "task": "text",
+    "trial": 3,
+    "elapsed_s": 95.327,
+    "exit_code": 0,
+    "maximum_rss_bytes": 3521871872,
+    "peak_footprint_bytes": 2025475312,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 23,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": false,
+        "error": "OverflowError"
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "minicpm",
+    "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+    "task": "text",
+    "trial": 4,
+    "elapsed_s": 93.384,
+    "exit_code": 0,
+    "maximum_rss_bytes": 3524755456,
+    "peak_footprint_bytes": 2025753840,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 23,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": false,
+        "error": "OverflowError"
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "minicpm",
+    "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+    "task": "vision",
+    "trial": 1,
+    "elapsed_s": 68.147,
+    "exit_code": 0,
+    "maximum_rss_bytes": 4605181952,
+    "peak_footprint_bytes": 3158806632,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "vision_pass": 23,
+    "vision_total": 24,
+    "vision_details": {
+      "row_0_id": true,
+      "row_0_status": true,
+      "row_0_count": true,
+      "row_0_unit_price": true,
+      "row_1_id": true,
+      "row_1_status": true,
+      "row_1_count": true,
+      "row_1_unit_price": true,
+      "row_2_id": true,
+      "row_2_status": true,
+      "row_2_count": true,
+      "row_2_unit_price": true,
+      "row_3_id": true,
+      "row_3_status": true,
+      "row_3_count": true,
+      "row_3_unit_price": true,
+      "row_4_id": true,
+      "row_4_status": true,
+      "row_4_count": true,
+      "row_4_unit_price": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "row_count": true
+    }
+  },
+  {
+    "backend": "minicpm",
+    "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+    "task": "vision",
+    "trial": 2,
+    "elapsed_s": 66.849,
+    "exit_code": 0,
+    "maximum_rss_bytes": 4599267328,
+    "peak_footprint_bytes": 3134967936,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "vision_pass": 23,
+    "vision_total": 24,
+    "vision_details": {
+      "row_0_id": true,
+      "row_0_status": true,
+      "row_0_count": true,
+      "row_0_unit_price": true,
+      "row_1_id": true,
+      "row_1_status": true,
+      "row_1_count": true,
+      "row_1_unit_price": true,
+      "row_2_id": true,
+      "row_2_status": true,
+      "row_2_count": true,
+      "row_2_unit_price": true,
+      "row_3_id": true,
+      "row_3_status": true,
+      "row_3_count": true,
+      "row_3_unit_price": true,
+      "row_4_id": true,
+      "row_4_status": true,
+      "row_4_count": true,
+      "row_4_unit_price": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "row_count": true
+    }
+  },
+  {
+    "backend": "minicpm",
+    "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+    "task": "vision",
+    "trial": 3,
+    "elapsed_s": 69.264,
+    "exit_code": 0,
+    "maximum_rss_bytes": 4595597312,
+    "peak_footprint_bytes": 3136852072,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "vision_pass": 23,
+    "vision_total": 24,
+    "vision_details": {
+      "row_0_id": true,
+      "row_0_status": true,
+      "row_0_count": true,
+      "row_0_unit_price": true,
+      "row_1_id": true,
+      "row_1_status": true,
+      "row_1_count": true,
+      "row_1_unit_price": true,
+      "row_2_id": true,
+      "row_2_status": true,
+      "row_2_count": true,
+      "row_2_unit_price": true,
+      "row_3_id": true,
+      "row_3_status": true,
+      "row_3_count": true,
+      "row_3_unit_price": true,
+      "row_4_id": true,
+      "row_4_status": true,
+      "row_4_count": true,
+      "row_4_unit_price": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "row_count": true
+    }
+  },
+  {
+    "backend": "opus",
+    "model": "claude-opus-5-5",
+    "task": "text",
+    "trial": 1,
+    "elapsed_s": 19.075,
+    "exit_code": 0,
+    "maximum_rss_bytes": 212647936,
+    "peak_footprint_bytes": 123896840,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "opus",
+    "model": "claude-opus-5-5",
+    "task": "text",
+    "trial": 2,
+    "elapsed_s": 19.394,
+    "exit_code": 0,
+    "maximum_rss_bytes": 260685824,
+    "peak_footprint_bytes": 158893136,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "opus",
+    "model": "claude-opus-5-5",
+    "task": "text",
+    "trial": 3,
+    "elapsed_s": 17.979,
+    "exit_code": 0,
+    "maximum_rss_bytes": 219152384,
+    "peak_footprint_bytes": 130221088,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "qwen",
+    "model": "Qwen-Ambassador/Qwen3.8-Max",
+    "task": "text",
+    "trial": 1,
+    "elapsed_s": 7.817,
+    "exit_code": 0,
+    "maximum_rss_bytes": null,
+    "peak_footprint_bytes": null,
+    "response_model": "Qwen-Ambassador/Qwen3.8-Max",
+    "finish_reason": "stop",
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 23,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": false,
+        "error": "OverflowError"
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "qwen",
+    "model": "Qwen-Ambassador/Qwen3.8-Max",
+    "task": "text",
+    "trial": 2,
+    "elapsed_s": 7.902,
+    "exit_code": 0,
+    "maximum_rss_bytes": null,
+    "peak_footprint_bytes": null,
+    "response_model": "Qwen-Ambassador/Qwen3.8-Max",
+    "finish_reason": "stop",
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 23,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": false,
+        "error": "OverflowError"
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "qwen",
+    "model": "Qwen-Ambassador/Qwen3.8-Max",
+    "task": "text",
+    "trial": 3,
+    "elapsed_s": 7.551,
+    "exit_code": 0,
+    "maximum_rss_bytes": null,
+    "peak_footprint_bytes": null,
+    "response_model": "Qwen-Ambassador/Qwen3.8-Max",
+    "finish_reason": "stop",
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 23,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": false,
+        "error": "OverflowError"
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "backend": "qwen-vl",
+    "model": "Qwen/Qwen3.5-35B-A3B",
+    "task": "vision",
+    "trial": 1,
+    "elapsed_s": 6.812,
+    "exit_code": 0,
+    "maximum_rss_bytes": null,
+    "peak_footprint_bytes": null,
+    "response_model": "Qwen/Qwen3.5-35B-A3B",
+    "finish_reason": "stop",
+    "answer_json_complete": true,
+    "vision_pass": 23,
+    "vision_total": 24,
+    "vision_details": {
+      "row_0_id": true,
+      "row_0_status": true,
+      "row_0_count": true,
+      "row_0_unit_price": true,
+      "row_1_id": true,
+      "row_1_status": true,
+      "row_1_count": true,
+      "row_1_unit_price": true,
+      "row_2_id": true,
+      "row_2_status": true,
+      "row_2_count": true,
+      "row_2_unit_price": true,
+      "row_3_id": true,
+      "row_3_status": true,
+      "row_3_count": true,
+      "row_3_unit_price": true,
+      "row_4_id": true,
+      "row_4_status": true,
+      "row_4_count": true,
+      "row_4_unit_price": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "row_count": true
+    }
+  },
+  {
+    "backend": "qwen-vl",
+    "model": "Qwen/Qwen3.5-35B-A3B",
+    "task": "vision",
+    "trial": 2,
+    "elapsed_s": 8.411,
+    "exit_code": 0,
+    "maximum_rss_bytes": null,
+    "peak_footprint_bytes": null,
+    "response_model": "Qwen/Qwen3.5-35B-A3B",
+    "finish_reason": "stop",
+    "answer_json_complete": true,
+    "vision_pass": 22,
+    "vision_total": 24,
+    "vision_details": {
+      "row_0_id": true,
+      "row_0_status": true,
+      "row_0_count": true,
+      "row_0_unit_price": true,
+      "row_1_id": true,
+      "row_1_status": true,
+      "row_1_count": true,
+      "row_1_unit_price": true,
+      "row_2_id": true,
+      "row_2_status": true,
+      "row_2_count": true,
+      "row_2_unit_price": true,
+      "row_3_id": true,
+      "row_3_status": true,
+      "row_3_count": true,
+      "row_3_unit_price": true,
+      "row_4_id": true,
+      "row_4_status": true,
+      "row_4_count": true,
+      "row_4_unit_price": true,
+      "paid_total": false,
+      "largest_paid_id": false,
+      "unknown_invoice_date": true,
+      "row_count": true
+    }
+  },
+  {
+    "backend": "qwen-vl",
+    "model": "Qwen/Qwen3.5-35B-A3B",
+    "task": "vision",
+    "trial": 3,
+    "elapsed_s": 7.478,
+    "exit_code": 0,
+    "maximum_rss_bytes": null,
+    "peak_footprint_bytes": null,
+    "response_model": "Qwen/Qwen3.5-35B-A3B",
+    "finish_reason": "stop",
+    "answer_json_complete": true,
+    "vision_pass": 23,
+    "vision_total": 24,
+    "vision_details": {
+      "row_0_id": true,
+      "row_0_status": true,
+      "row_0_count": true,
+      "row_0_unit_price": true,
+      "row_1_id": true,
+      "row_1_status": true,
+      "row_1_count": true,
+      "row_1_unit_price": true,
+      "row_2_id": true,
+      "row_2_status": true,
+      "row_2_count": true,
+      "row_2_unit_price": true,
+      "row_3_id": true,
+      "row_3_status": true,
+      "row_3_count": true,
+      "row_3_unit_price": true,
+      "row_4_id": true,
+      "row_4_status": true,
+      "row_4_count": true,
+      "row_4_unit_price": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "row_count": true
+    }
+  },
+  {
+    "backend": "sol",
+    "model": "gpt-6.1-sol",
+    "task": "text",
+    "trial": 1,
+    "elapsed_s": 21.059,
+    "exit_code": 0,
+    "maximum_rss_bytes": 188235776,
+    "peak_footprint_bytes": 1802576,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ],
+    "tool_event_count": 0
+  },
+  {
+    "backend": "sol",
+    "model": "gpt-6.1-sol",
+    "task": "text",
+    "trial": 2,
+    "elapsed_s": 15.867,
+    "exit_code": 0,
+    "maximum_rss_bytes": 196558848,
+    "peak_footprint_bytes": 1835344,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ],
+    "tool_event_count": 0
+  },
+  {
+    "backend": "sol",
+    "model": "gpt-6.1-sol",
+    "task": "text",
+    "trial": 3,
+    "elapsed_s": 20.717,
+    "exit_code": 0,
+    "maximum_rss_bytes": 225345536,
+    "peak_footprint_bytes": 1818960,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "reconciliation_pass": true,
+    "source_details": {
+      "A": true,
+      "B": true,
+      "C": true
+    },
+    "source_pass": 3,
+    "source_total": 3,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ],
+    "tool_event_count": 0
+  },
+  {
+    "backend": "sol",
+    "model": "gpt-6.1-sol",
+    "task": "vision",
+    "trial": 1,
+    "elapsed_s": 11.475,
+    "exit_code": 0,
+    "maximum_rss_bytes": 158482432,
+    "peak_footprint_bytes": 1835344,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "vision_pass": 24,
+    "vision_total": 24,
+    "vision_details": {
+      "row_0_id": true,
+      "row_0_status": true,
+      "row_0_count": true,
+      "row_0_unit_price": true,
+      "row_1_id": true,
+      "row_1_status": true,
+      "row_1_count": true,
+      "row_1_unit_price": true,
+      "row_2_id": true,
+      "row_2_status": true,
+      "row_2_count": true,
+      "row_2_unit_price": true,
+      "row_3_id": true,
+      "row_3_status": true,
+      "row_3_count": true,
+      "row_3_unit_price": true,
+      "row_4_id": true,
+      "row_4_status": true,
+      "row_4_count": true,
+      "row_4_unit_price": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "row_count": true
+    },
+    "tool_event_count": 0
+  },
+  {
+    "backend": "sol",
+    "model": "gpt-6.1-sol",
+    "task": "vision",
+    "trial": 2,
+    "elapsed_s": 14.197,
+    "exit_code": 0,
+    "maximum_rss_bytes": 161398784,
+    "peak_footprint_bytes": 1835344,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "vision_pass": 24,
+    "vision_total": 24,
+    "vision_details": {
+      "row_0_id": true,
+      "row_0_status": true,
+      "row_0_count": true,
+      "row_0_unit_price": true,
+      "row_1_id": true,
+      "row_1_status": true,
+      "row_1_count": true,
+      "row_1_unit_price": true,
+      "row_2_id": true,
+      "row_2_status": true,
+      "row_2_count": true,
+      "row_2_unit_price": true,
+      "row_3_id": true,
+      "row_3_status": true,
+      "row_3_count": true,
+      "row_3_unit_price": true,
+      "row_4_id": true,
+      "row_4_status": true,
+      "row_4_count": true,
+      "row_4_unit_price": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "row_count": true
+    },
+    "tool_event_count": 0
+  },
+  {
+    "backend": "sol",
+    "model": "gpt-6.1-sol",
+    "task": "vision",
+    "trial": 3,
+    "elapsed_s": 12.658,
+    "exit_code": 0,
+    "maximum_rss_bytes": 160169984,
+    "peak_footprint_bytes": 1835344,
+    "response_model": null,
+    "finish_reason": null,
+    "answer_json_complete": true,
+    "vision_pass": 24,
+    "vision_total": 24,
+    "vision_details": {
+      "row_0_id": true,
+      "row_0_status": true,
+      "row_0_count": true,
+      "row_0_unit_price": true,
+      "row_1_id": true,
+      "row_1_status": true,
+      "row_1_count": true,
+      "row_1_unit_price": true,
+      "row_2_id": true,
+      "row_2_status": true,
+      "row_2_count": true,
+      "row_2_unit_price": true,
+      "row_3_id": true,
+      "row_3_status": true,
+      "row_3_count": true,
+      "row_3_unit_price": true,
+      "row_4_id": true,
+      "row_4_status": true,
+      "row_4_count": true,
+      "row_4_unit_price": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "row_count": true
+    },
+    "tool_event_count": 0
+  }
+]

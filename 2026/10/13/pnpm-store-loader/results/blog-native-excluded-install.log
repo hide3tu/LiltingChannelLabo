@@ -1,0 +1,26 @@
+✓ Lockfile passes supply-chain policies (verified 6m ago)
+Lockfile is up to date, resolution step is skipped
+Error: ERR_PNPM_CAS_REQUIRES_MATERIALIZATION
+
+  × installing dependencies
+  ╰─▶ Package tesseract.js needs materialization with the loaded linker. Add
+      its name to nodeLinker.excluded.
+
+        0.10 real         0.08 user         0.07 sys
+            59719680  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6632  page reclaims
+                  47  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   4  voluntary context switches
+                1382  involuntary context switches
+          1093216929  instructions retired
+           516485945  cycles elapsed
+            41026136  peak memory footprint

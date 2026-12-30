@@ -1,0 +1,24 @@
+✓ Lockfile passes supply-chain policies (verified 5m ago)
+Lockfile is up to date, resolution step is skipped
+Already up to date
+.../sharp@0.34.5/node_modules/sharp install$ node install/check.js || npm run build
+.../sharp@0.34.5/node_modules/sharp install: Done
+Done in 3.2s using pnpm v12.11.2
+        3.64 real         0.13 user         0.22 sys
+            59277312  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                8573  page reclaims
+                3349  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 474  voluntary context switches
+                5901  involuntary context switches
+          1569224426  instructions retired
+           992574334  cycles elapsed
+            39125616  peak memory footprint

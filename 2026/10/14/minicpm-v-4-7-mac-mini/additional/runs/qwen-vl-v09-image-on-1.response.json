@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-1d43cf61-9e6a-99fe-bb7a-7e1ea56ee7b9",
+  "object": "chat.completion",
+  "created": 1791899529,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "system_fingerprint": "",
+  "choices": [
+    {
+      "index": 0,
+      "delta": {
+        "role": null,
+        "content": "",
+        "tool_calls": null,
+        "function_calls": null,
+        "reasoning_content": ""
+      },
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\n    \"rows\": [\n        {\n            \"id\": \"A-09\",\n            \"status\": \"支払済\",\n            \"count\": 2,\n            \"unit_price\": 1150\n        },\n        {\n            \"id\": \"C-09\",\n            \"status\": \"取消\",\n            \"count\": 5,\n            \"unit_price\": 1550\n        },\n        {\n            \"id\": \"D-09\",\n            \"status\": \"未払い\",\n            \"count\": 7,\n            \"unit_price\": 1300\n        },\n        {\n            \"id\": \"E-09\",\n            \"status\": \"取消\",\n            \"count\": 9,\n            \"unit_price\": 1525\n        },\n        {\n            \"id\": \"B-09\",\n            \"status\": \"支払済\",\n            \"count\": 9,\n            \"unit_price\": 375\n        }\n    ],\n    \"paid_total\": 5675,\n    \"largest_paid_id\": \"B-09\",\n    \"unknown_invoice_date\": null\n}\n```",
+        "tool_calls": null,
+        "function_calls": null,
+        "reasoning_content": "Based on the visual content of the image, I need to extract the table data and perform specific calculations.\n\n**1. Table Extraction:**\nThe table has four columns: ID, 状態 (Status), 個数 (Count), 単価 (Unit Price).\nThere are 5 rows of data.\n\n*   **Row 1:** ID: A-09, Status: 支払済 (Paid), Count: 2, Unit Price: 1,150\n*   **Row 2:** ID: C-09, Status: 取消 (Cancelled), Count: 5, Unit Price: 1,550\n*   **Row 3:** ID: D-09, Status: 未払い (Unpaid), Count: 7, Unit Price: 1,300\n*   **Row 4:** ID: E-09, Status: 取消 (Cancelled), Count: 9, Unit Price: 1,525\n*   **Row 5:** ID: B-09, Status: 支払済 (Paid), Count: 9, Unit Price: 375\n\n**2. Calculations:**\n\n*   **rows:** I will list all rows in order.\n    *   Row 1: {id: \"A-09\", status: \"支払済\", count: 2, unit_price: 1150}\n    *   Row 2: {id: \"C-09\", status: \"取消\", count: 5, unit_price: 1550}\n    *   Row 3: {id: \"D-09\", status: \"未払い\", count: 7, unit_price: 1300}\n    *   Row 4: {id: \"E-09\", status: \"取消\", count: 9, unit_price: 1525}\n    *   Row 5: {id: \"B-09\", status: \"支払済\", count: 9, unit_price: 375}\n\n*   **paid_total:** Sum of (count * unit_price) for rows where status is \"支払済\".\n    *   Row 1 (A-09): 2 * 1,150 = 2,300\n    *   Row 5 (B-09): 9 * 375 = 3,375\n    *   Total: 2,300 + 3,375 = 5,675\n\n*   **largest_paid_id:** The ID of the row with the highest (count * unit_price) among paid rows.\n    *   Row 1 value: 2,300\n    *   Row 5 value: 3,375\n    *   Max is 3,375, which corresponds to ID \"B-09\".\n\n*   **unknown_invoice_date:** There is no invoice date visible in the table or text provided. So, null.\n\n**3. Formatting Output:**\nConstruct the final JSON object."
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 748,
+    "completion_tokens": 953,
+    "total_tokens": 1701
+  }
+}

@@ -1,0 +1,36 @@
+以下のデータだけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。unknown_invoice_dateには、入力に日付がなければnullを入れてください。
+
+{
+  "rows": [
+    {
+      "id": "E-03",
+      "status": "取消",
+      "count": 1,
+      "unit_price": 575
+    },
+    {
+      "id": "C-03",
+      "status": "支払済",
+      "count": 8,
+      "unit_price": 1375
+    },
+    {
+      "id": "A-03",
+      "status": "支払済",
+      "count": 9,
+      "unit_price": 1625
+    },
+    {
+      "id": "B-03",
+      "status": "支払済",
+      "count": 8,
+      "unit_price": 1500
+    },
+    {
+      "id": "D-03",
+      "status": "支払済",
+      "count": 4,
+      "unit_price": 1100
+    }
+  ]
+}

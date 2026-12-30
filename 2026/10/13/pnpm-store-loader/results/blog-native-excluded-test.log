@@ -1,0 +1,56 @@
+$ vitest run
+▲ [WARNING] Cannot find base config file "astro/tsconfigs/strict" [tsconfig.json]
+
+    tsconfig.json:2:13:
+      2 │   "extends": "astro/tsconfigs/strict",
+        ╵              ~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+ RUN  v4.0.18 $WORK/projects/blog-native-excluded
+
+ ❯ tests/cli-dry-run.test.ts (0 test)
+ ❯ tests/selection.test.ts (0 test)
+ ❯ tests/lock.test.ts (0 test)
+ ❯ tests/security-routing.test.ts (0 test)
+ ❯ tests/draft-generator.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/cli-dry-run.test.ts [ tests/cli-dry-run.test.ts ]
+ FAIL  tests/draft-generator.test.ts [ tests/draft-generator.test.ts ]
+ FAIL  tests/lock.test.ts [ tests/lock.test.ts ]
+ FAIL  tests/security-routing.test.ts [ tests/security-routing.test.ts ]
+ FAIL  tests/selection.test.ts [ tests/selection.test.ts ]
+TSConfckParseError: parsing $WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/5cf2c6c9e306c00688d04536f5b0bdc90c0c3c0ed431f649640a643535a39d69/tsconfigs/strict.json failed: Error: ENOENT: no such file or directory, open '$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/5cf2c6c9e306c00688d04536f5b0bdc90c0c3c0ed431f649640a643535a39d69/tsconfigs/strict.json'
+  Plugin: vite:esbuild
+  File: $WORK/projects/blog-native-excluded/tests/selection.test.ts
+ ❯ ../../store/v11/links/@/vite/6.4.1/3522c07446b81b3cb323124b97a23bc35d3ba46036483948b98b7c2f8fdfac64/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:8591:10
+
+Caused by: Error: ENOENT: no such file or directory, open '$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/5cf2c6c9e306c00688d04536f5b0bdc90c0c3c0ed431f649640a643535a39d69/tsconfigs/strict.json'
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+
+ Test Files  5 failed (5)
+      Tests  no tests
+   Start at  15:36:35
+   Duration  184ms (transform 0ms, setup 0ms, import 0ms, tests 0ms, environment 0ms)
+
+[ELIFECYCLE] Test failed. See above for more details.
+        5.01 real         0.79 user         0.19 sys
+           133169152  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               39395  page reclaims
+                 582  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 111  messages sent
+                 102  messages received
+                   7  signals received
+                 156  voluntary context switches
+                3418  involuntary context switches
+           102338276  instructions retired
+            42576254  cycles elapsed
+            12763616  peak memory footprint

@@ -1,0 +1,19 @@
+{"node":"24.18.0","sharp":"0.34.5","width":8,"height":8,"sqliteAnswer":42}
+        2.89 real         0.04 user         0.02 sys
+            74792960  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6461  page reclaims
+                  80  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  15  voluntary context switches
+                 347  involuntary context switches
+           100851158  instructions retired
+            44645715  cycles elapsed
+            12698080  peak memory footprint

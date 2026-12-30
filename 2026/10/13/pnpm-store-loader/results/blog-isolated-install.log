@@ -1,0 +1,193 @@
+? Verifying lockfile against supply-chain policies (642 entries)...
+Packages are cloned from the content-addressable store to the virtual store.
+  Content-addressable store is at: $WORK/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Downloading @rolldown/binding-darwin-arm64@1.1.3: 0.00 B/7.49 MB
+Downloading @ffmpeg/core@0.12.10: 0.00 B/20.63 MB
+Downloading @patdx/kuromoji@1.0.4: 0.00 B/15.48 MB
+Downloading tesseract.js-core@6.1.2: 0.00 B/11.33 MB
+Downloading @pagefind/darwin-arm64@1.4.0: 0.00 B/57.33 MB
+Progress: resolved 484, reused 36, downloaded 95, added 101
+Progress: resolved 484, reused 36, downloaded 95, added 116
+[WARN] Tarball download average speed 1 KiB/s (size 3 KiB) is below 50 KiB/s: https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-2.0.1.tgz (GET)
+[WARN] Tarball download average speed 1 KiB/s (size 5 KiB) is below 50 KiB/s: https://registry.npmjs.org/async-sema/-/async-sema-3.1.1.tgz (GET)
+[WARN] Tarball download average speed 2 KiB/s (size 7 KiB) is below 50 KiB/s: https://registry.npmjs.org/remark-gfm/-/remark-gfm-4.0.1.tgz (GET)
+[WARN] Tarball download average speed 10 KiB/s (size 37 KiB) is below 50 KiB/s: https://registry.npmjs.org/node-mock-http/-/node-mock-http-1.0.4.tgz (GET)
+[WARN] Tarball download average speed 16 KiB/s (size 56 KiB) is below 50 KiB/s: https://registry.npmjs.org/crossws/-/crossws-0.3.5.tgz (GET)
+[WARN] Tarball download average speed 9 KiB/s (size 33 KiB) is below 50 KiB/s: https://registry.npmjs.org/utif2/-/utif2-4.1.0.tgz (GET)
+Downloading @patdx/kuromoji@1.0.4: 3.08 MB/15.48 MB
+Downloading @patdx/kuromoji@1.0.4: 4.24 MB/15.48 MB
+Downloading @patdx/kuromoji@1.0.4: 4.42 MB/15.48 MB
+Downloading @ffmpeg/core@0.12.10: 10.03 MB/20.63 MB
+Downloading tesseract.js-core@6.1.2: 10.62 MB/11.33 MB
+Progress: resolved 484, reused 36, downloaded 127, added 142
+Progress: resolved 484, reused 36, downloaded 127, added 164
+✓ Lockfile passes supply-chain policies (642 entries in 17.8s)
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 484, reused 36, downloaded 153, added 164
+Progress: resolved 484, reused 36, downloaded 159, added 167
+Progress: resolved 484, reused 36, downloaded 159, added 169
+Progress: resolved 484, reused 36, downloaded 159, added 180
+Progress: resolved 484, reused 36, downloaded 159, added 186
+Progress: resolved 484, reused 36, downloaded 159, added 191
+Progress: resolved 484, reused 36, downloaded 159, added 194
+Progress: resolved 484, reused 36, downloaded 159, added 196
+Downloading @pagefind/darwin-arm64@1.4.0: 19.83 MB/57.33 MB
+Progress: resolved 484, reused 36, downloaded 191, added 197
+Progress: resolved 484, reused 36, downloaded 191, added 198
+Progress: resolved 484, reused 36, downloaded 191, added 199
+Progress: resolved 484, reused 36, downloaded 191, added 207
+Progress: resolved 484, reused 36, downloaded 191, added 211
+Progress: resolved 484, reused 36, downloaded 191, added 218
+Progress: resolved 484, reused 36, downloaded 191, added 221
+Progress: resolved 484, reused 36, downloaded 191, added 224
+Progress: resolved 484, reused 36, downloaded 191, added 225
+Progress: resolved 484, reused 36, downloaded 191, added 226
+Downloading @pagefind/darwin-arm64@1.4.0: 20.99 MB/57.33 MB
+Downloading @pagefind/darwin-arm64@1.4.0: 23.07 MB/57.33 MB
+Downloading @pagefind/darwin-arm64@1.4.0: 25.27 MB/57.33 MB
+Progress: resolved 484, reused 36, downloaded 223, added 233
+Progress: resolved 484, reused 36, downloaded 223, added 237
+Progress: resolved 484, reused 36, downloaded 223, added 256
+Progress: resolved 484, reused 36, downloaded 231, added 260
+Downloading @pagefind/darwin-arm64@1.4.0: 31.49 MB/57.33 MB
+Downloading @pagefind/darwin-arm64@1.4.0: 36.75 MB/57.33 MB
+Downloading @pagefind/darwin-arm64@1.4.0: 37.90 MB/57.33 MB
+Progress: resolved 484, reused 36, downloaded 245, added 260
+Downloading @pagefind/darwin-arm64@1.4.0: 55.38 MB/57.33 MB
+Downloading @pagefind/darwin-arm64@1.4.0: 56.83 MB/57.33 MB
+Downloading @pagefind/darwin-arm64@1.4.0: 57.33 MB/57.33 MB, done
+Progress: resolved 484, reused 36, downloaded 255, added 261
+Progress: resolved 484, reused 36, downloaded 255, added 265
+Progress: resolved 484, reused 36, downloaded 255, added 269
+Progress: resolved 484, reused 36, downloaded 255, added 274
+Progress: resolved 484, reused 36, downloaded 255, added 279
+Progress: resolved 484, reused 36, downloaded 255, added 281
+Progress: resolved 484, reused 36, downloaded 255, added 285
+Progress: resolved 484, reused 36, downloaded 263, added 292
+Progress: resolved 484, reused 36, downloaded 274, added 292
+Progress: resolved 484, reused 36, downloaded 287, added 293
+Progress: resolved 484, reused 36, downloaded 287, added 307
+Progress: resolved 484, reused 36, downloaded 287, added 311
+Progress: resolved 484, reused 36, downloaded 287, added 317
+Progress: resolved 484, reused 36, downloaded 287, added 324
+Progress: resolved 484, reused 36, downloaded 308, added 324
+Progress: resolved 484, reused 36, downloaded 311, added 324
+Progress: resolved 484, reused 36, downloaded 319, added 325
+Progress: resolved 484, reused 36, downloaded 319, added 328
+Progress: resolved 484, reused 36, downloaded 319, added 331
+Progress: resolved 484, reused 36, downloaded 319, added 338
+Progress: resolved 484, reused 36, downloaded 319, added 343
+Progress: resolved 484, reused 36, downloaded 319, added 347
+Progress: resolved 484, reused 36, downloaded 319, added 348
+Progress: resolved 484, reused 36, downloaded 319, added 350
+Progress: resolved 484, reused 36, downloaded 319, added 352
+Progress: resolved 484, reused 36, downloaded 319, added 353
+Progress: resolved 484, reused 36, downloaded 319, added 354
+Progress: resolved 484, reused 36, downloaded 319, added 355
+Progress: resolved 484, reused 36, downloaded 319, added 356
+Progress: resolved 484, reused 36, downloaded 336, added 356
+Progress: resolved 484, reused 36, downloaded 342, added 356
+Progress: resolved 484, reused 36, downloaded 346, added 356
+Progress: resolved 484, reused 36, downloaded 351, added 357
+Progress: resolved 484, reused 36, downloaded 351, added 369
+Progress: resolved 484, reused 36, downloaded 351, added 387
+Progress: resolved 484, reused 36, downloaded 373, added 388
+Progress: resolved 484, reused 36, downloaded 383, added 388
+Progress: resolved 484, reused 36, downloaded 383, added 389
+Progress: resolved 484, reused 36, downloaded 383, added 397
+Progress: resolved 484, reused 36, downloaded 383, added 406
+Progress: resolved 484, reused 36, downloaded 405, added 420
+Progress: resolved 484, reused 36, downloaded 415, added 420
+Progress: resolved 484, reused 36, downloaded 415, added 422
+Progress: resolved 484, reused 36, downloaded 415, added 442
+Progress: resolved 484, reused 36, downloaded 415, added 450
+Progress: resolved 484, reused 36, downloaded 438, added 452
+Progress: resolved 484, reused 36, downloaded 447, added 459
+Progress: resolved 484, reused 36, downloaded 447, added 469
+Progress: resolved 484, reused 36, downloaded 447, added 475
+Progress: resolved 484, reused 36, downloaded 447, added 476
+Progress: resolved 484, reused 36, downloaded 447, added 478
+Progress: resolved 484, reused 36, downloaded 447, added 482
+Progress: resolved 484, reused 36, downloaded 447, added 483
+Packages: +484
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 484, reused 36, downloaded 447, added 484, done
+.../esbuild@0.28.1/node_modules/esbuild postinstall$ node install.js
+.../esbuild@0.25.12/node_modules/esbuild postinstall$ node install.js
+.../node_modules/better-sqlite3 install$ prebuild-install || node-gyp rebuild --release
+.../sharp@0.34.5/node_modules/sharp install$ node install/check.js || npm run build
+.../sharp@0.34.5/node_modules/sharp install: Done
+.../node_modules/better-sqlite3 install: (node:2350) [DEP0176] DeprecationWarning: fs.R_OK is deprecated, use fs.constants.R_OK instead
+.../node_modules/better-sqlite3 install: (Use `node --trace-deprecation ...` to show where the warning was created)
+.../esbuild@0.28.1/node_modules/esbuild postinstall: Done
+.../esbuild@0.25.12/node_modules/esbuild postinstall: Done
+.../node_modules/better-sqlite3 install: Done
+
+dependencies:
++ @astrojs/markdown-remark 7.2.1
++ @astrojs/partytown 2.1.7
++ @astrojs/rss 4.0.19
++ @astrojs/sitemap 3.7.3
++ @astrojs/vercel 11.0.0
++ @ffmpeg/core 0.12.10
++ @ffmpeg/ffmpeg 0.12.15
++ @ffmpeg/util 0.12.2
++ @pagefind/default-ui 1.4.0
++ @patdx/kuromoji 1.0.4
++ astro 7.1.3
++ better-sqlite3 12.6.2
++ clsx 2.1.1
++ encoding-japanese 2.2.0
++ heic2any 0.0.4
++ jsqr 1.4.0
++ jszip 3.10.1
++ libarchive.js 2.0.2
++ pagefind 1.4.0
++ qrcode 1.5.4
++ rehype-external-links 3.0.0
++ rehype-katex 7.0.1
++ rehype-raw 7.0.0
++ remark-math 6.0.0
++ sirv 3.0.2
++ tailwind-merge 2.6.0
++ tesseract.js 6.0.1
++ unist-util-visit 5.0.0
++ utif2 4.1.0
+
+devDependencies:
++ @tailwindcss/vite 4.3.2
++ @types/better-sqlite3 7.6.13
++ @types/hast 3.0.4
++ @types/node 22.19.3
++ sharp 0.34.5
++ tailwindcss 4.3.2
++ typescript 5.9.3
++ vitest 4.0.18
++ wawoff2 2.0.1
+
+Error: ERR_PNPM_IGNORED_BUILDS
+
+  × installing dependencies
+  ╰─▶ Ignored build scripts: tesseract.js@6.0.1
+  help: Run "pnpm approve-builds" to pick which dependencies should be allowed
+        to run scripts.
+
+      252.19 real         2.07 user         7.79 sys
+           370278400  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               57009  page reclaims
+                2875  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                2366  messages sent
+               28164  messages received
+                   2  signals received
+               14709  voluntary context switches
+              188902  involuntary context switches
+         51162660631  instructions retired
+         26970753089  cycles elapsed
+           238175312  peak memory footprint

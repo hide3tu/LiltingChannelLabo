@@ -1,0 +1,121 @@
+{
+  "backend": "minicpm",
+  "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+  "task": "additional",
+  "case": "base",
+  "format": "text",
+  "thinking": "on",
+  "trial": 1,
+  "label": "",
+  "started_at_jst": "2026-10-13T22:50:11.172250+09:00",
+  "prompt": "以下のデータだけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。unknown_invoice_dateには、入力に日付がなければnullを入れてください。\n\nID | 状態 | 個数 | 単価（円）\nA-17 | 支払済 | 3 | 1200\nB-08 | 取消 | 2 | 980\nC-23 | 支払済 | 7 | 450\nD-04 | 未払い | 5 | 620\nE-11 | 支払済 | 4 | 875\n",
+  "prompt_sha256": "8d1dd71870f26f5916603d71a4d5435fe711aaf21710924f682628bbd770aa74",
+  "runtime": {
+    "context": 8192,
+    "max_tokens": 3072,
+    "temperature": 0.2,
+    "seed": 42,
+    "slots": 640,
+    "window": 16,
+    "prefetch_depth": 8,
+    "dspark_requested": false,
+    "draft_max": null,
+    "env": {
+      "LLAMA_MOE_DECODE_WINDOW": "16",
+      "LLAMA_MOE_LOOKAHEAD_PREFETCH": "1",
+      "LLAMA_MOE_LOOKAHEAD_PREFETCH_DEPTH": "8"
+    }
+  },
+  "elapsed_s": 155.489,
+  "exit_code": 0,
+  "peak_rss_sampled_bytes": 3551313920,
+  "command": [
+    "/Volumes/HD-LDF-A/Development/Projects/Astro/LiltingChannelWeb/.minicpm-work/llama.cpp-omni/build/bin/llama-cli",
+    "-m",
+    "~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf",
+    "--moe-experts",
+    "~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/experts",
+    "--moe-slot-bank",
+    "640",
+    "-ngl",
+    "99",
+    "-c",
+    "8192",
+    "-n",
+    "3072",
+    "-b",
+    "128",
+    "-ub",
+    "128",
+    "--temp",
+    "0.2",
+    "--seed",
+    "42",
+    "--no-warmup",
+    "--single-turn",
+    "--simple-io",
+    "--no-display-prompt",
+    "--color",
+    "off",
+    "--reasoning",
+    "on",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "-p",
+    "以下のデータだけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。unknown_invoice_dateには、入力に日付がなければnullを入れてください。\n\nID | 状態 | 個数 | 単価（円）\nA-17 | 支払済 | 3 | 1200\nB-08 | 取消 | 2 | 980\nC-23 | 支払済 | 7 | 450\nD-04 | 未払い | 5 | 620\nE-11 | 支払済 | 4 | 875\n"
+  ],
+  "stdout_file": "minicpm-base-text-on-1.stdout.txt",
+  "stderr_file": "minicpm-base-text-on-1.stderr.txt",
+  "answer": "\nLoading model... \n\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b1-0b74404\nmodel      : MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n> 以下のデータだけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の� ... (truncated)\n\n[Start thinking]\n首先，用户提供了一段数据，要求只根据这些数据回答，不使用外部搜索或工具。最终回答必须是一个JSON对象，包含以下键：\n\n- rows：表的所有数据行，从上到下，用id、status、count、unit_price的键来转记。\n- paid_total：支付已付的行的count × unit_price的总和，以整数表示。\n- largest_paid_id：支付已付中count × unit_price最大的行的id。\n- unknown_invoice_date：如果输入中没有日期，则放入null。\n\n数据如下：\n\nID | 状态 | 个數 | 単価（円）\nA-17 | 支払済 | 3 | 1200\nB-08 | 取消 | 2 | 980\nC-23 | 支払済 | 7 | 450\nD-04 | 未払い | 5 | 620\nE-11 | 支払済 | 4 | 875\n\n我需要提取这些信息。\n\n首先，rows：所有数据行。从上到下，所以顺序是A-17, B-08, C-23, D-04, E-11。\n\n每个行有id、status、count、unit_price。所以rows应该是一个数组，每个元素是一个对象。\n\npaid_total：支付已付的行的count × unit_price的总和。支付已付的行是status为“支払済”的行。\n\n从数据中：\n\n- A-17: status=支払済, count=3, unit_price=1200 → 3 * 1200 = 3600\n- C-23: status=支払済, count=7, unit_price=450 → 7 * 450 = 3150\n- E-11: status=支払済, count=4, unit_price=875 → 4 * 875 = 3500\n\n总和：3600 + 3150 + 3500 = 10250\n\nlargest_paid_id：支付已付中count × unit_price最大的行的id。\n\n计算每个支付已付行的乘积：\n\n- A-17: 3600\n- C-23: 3150\n- E-11: 3500\n\n最大的是3600，对应id A-17。所以largest_paid_id应该是\"A-17\"。\n\nunknown_invoice_date：输入中没有日期，所以放入null。\n\n现在，构建JSON对象。\n\nrows：数组，每个对象有id, status, count, unit_price。\n\n注意：unit_price是整数，count也是整数。\n\n所以rows应该是：\n\n[\n  {\"id\": \"A-17\", \"status\": \"支払済\", \"count\": 3, \"unit_price\": 1200},\n  {\"id\": \"B-08\", \"status\": \"取消\", \"count\": 2, \"unit_price\": 980},\n  {\"id\": \"C-23\", \"status\": \"支払済\", \"count\": 7, \"unit_price\": 450},\n  {\"id\": \"D-04\", \"status\": \"未払い\", \"count\": 5, \"unit_price\": 620},\n  {\"id\": \"E-11\", \"status\": \"支払済\", \"count\": 4, \"unit_price\": 875}\n]\n\npaid_total: 10250\n\nlargest_paid_id: \"A-17\"\n\nunknown_invoice_date: null\n\n最终JSON对象。\n\n确保JSON格式正确。\n\n[End thinking]\n\n{\n  \"rows\": [\n    {\"id\": \"A-17\", \"status\": \"支払済\", \"count\": 3, \"unit_price\": 1200},\n    {\"id\": \"B-08\", \"status\": \"取消\", \"count\": 2, \"unit_price\": 980},\n    {\"id\": \"C-23\", \"status\": \"支払済\", \"count\": 7, \"unit_price\": 450},\n    {\"id\": \"D-04\", \"status\": \"未払い\", \"count\": 5, \"unit_price\": 620},\n    {\"id\": \"E-11\", \"status\": \"支払済\", \"count\": 4, \"unit_price\": 875}\n  ],\n  \"paid_total\": 10250,\n  \"largest_paid_id\": \"A-17\",\n  \"unknown_invoice_date\": null\n}\n\n[ Prompt: 35.5 t/s | Generation: 7.0 t/s ]\n\nExiting...\n",
+  "maximum_rss_bytes": 3551461376,
+  "peak_footprint_bytes": 1974029528,
+  "timing_lines": [
+    "[ Prompt: 35.5 t/s | Generation: 7.0 t/s ]"
+  ],
+  "answer_json": {
+    "rows": [
+      {
+        "id": "A-17",
+        "status": "支払済",
+        "count": 3,
+        "unit_price": 1200
+      },
+      {
+        "id": "B-08",
+        "status": "取消",
+        "count": 2,
+        "unit_price": 980
+      },
+      {
+        "id": "C-23",
+        "status": "支払済",
+        "count": 7,
+        "unit_price": 450
+      },
+      {
+        "id": "D-04",
+        "status": "未払い",
+        "count": 5,
+        "unit_price": 620
+      },
+      {
+        "id": "E-11",
+        "status": "支払済",
+        "count": 4,
+        "unit_price": 875
+      }
+    ],
+    "paid_total": 10250,
+    "largest_paid_id": "A-17",
+    "unknown_invoice_date": null
+  },
+  "checks": {
+    "transcription": true,
+    "paid_total": true,
+    "largest_paid_id": true,
+    "unknown_invoice_date": true
+  },
+  "all_correct": true
+}

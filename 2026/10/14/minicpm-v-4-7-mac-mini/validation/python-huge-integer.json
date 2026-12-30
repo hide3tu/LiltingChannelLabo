@@ -1,0 +1,18 @@
+{
+  "python": "3.14.4 (main, Apr  7 2026, 13:13:20) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "observations": {
+    "isnan": {
+      "error": "OverflowError",
+      "message": "int too large to convert to float"
+    },
+    "isinf": {
+      "error": "OverflowError",
+      "message": "int too large to convert to float"
+    },
+    "isfinite": {
+      "error": "OverflowError",
+      "message": "int too large to convert to float"
+    }
+  },
+  "guarded": false
+}

@@ -1,0 +1,50 @@
+
+Loading model... 
+
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-0b74404
+model      : MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf
+modalities : text, vision
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+  /image <file>       add an image file
+
+Loaded media from '/Volumes/HD-LDF-A/Development/Projects/Astro/LiltingChannelWeb/.minicpm-work/refract.png'
+
+> What causes this phenomenon?
+
+This phenomenon is caused by **refraction** — the bending of light as it passes from one medium to another with a different density.
+
+### Here’s what’s happening:
+
+- The pencil is partially submerged in water.
+- Light rays reflecting off the submerged part of the pencil travel from **water** (a denser medium) into **air** (a less dense medium) before reaching your eyes.
+- When light moves from water to air, it **speeds up and bends** at the interface between the two media.
+- Your brain interprets light rays as traveling in straight lines, so it “projects” the position of the submerged part of the pencil back along the bent rays — making it appear **shifted or broken** at the water’s surface.
+
+### Why does it look like the pencil is bent?
+
+Because the light rays change direction at the water-air boundary, the image of the underwater portion of the pencil appears displaced relative to the part above water. This creates the illusion that the pencil is bent or broken at the surface.
+
+---
+
+✅ **In short: Refraction of light at the water-air interface causes the apparent bending of the pencil.**
+
+This is a classic demonstration of optical refraction, often used in physics
+
+[ Prompt: 18.3 t/s | Generation: 8.3 t/s ]
+
+Exiting...

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "additional-thinking.md",
+    "url": "https://raw.githubusercontent.com/OpenBMB/llama.cpp-omni/0b74404c9b3dfe2c6b11aebe0dd58fc23f133ee2/docs/multimodal/minicpmv4.7.md",
+    "sha256": "28a669aac866a2c5b578f67adc2fb97a575b2dbebb3d643297b779ea1317e691"
+  },
+  {
+    "file": "additional-dspark-card.md",
+    "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark/raw/5facb75c251ffd524524a544c1f5fd97ba0d6c5c/README.md",
+    "sha256": "cd29de72d25d6a6d929a9d693dba2675a5499c79ef97ac7c43e5672aca129f5a"
+  },
+  {
+    "file": "additional-dspark-files.json",
+    "url": "https://huggingface.co/api/models/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark/tree/5facb75c251ffd524524a544c1f5fd97ba0d6c5c",
+    "sha256": "d8da79b4c74f897ba253d5c82602e6220e9850f58d2ca57c643b52c77fe82531"
+  },
+  {
+    "file": "additional-dflash.cpp",
+    "url": "https://raw.githubusercontent.com/OpenBMB/llama.cpp-omni/0b74404c9b3dfe2c6b11aebe0dd58fc23f133ee2/src/models/dflash.cpp",
+    "sha256": "d82309a117ea2a909fad9b303c7e19f86ee4c87df81a3de475615a5867232dcd"
+  },
+  {
+    "file": "additional-moe-model.cpp",
+    "url": "https://raw.githubusercontent.com/OpenBMB/llama.cpp-omni/0b74404c9b3dfe2c6b11aebe0dd58fc23f133ee2/src/models/qwen35moe.cpp",
+    "sha256": "6e4e1ffcb82a0703ca3ee1c3712b3a20d8decd277d9a7e7c415151f8679b38f3"
+  },
+  {
+    "file": "additional-speculative.cpp",
+    "url": "https://raw.githubusercontent.com/OpenBMB/llama.cpp-omni/0b74404c9b3dfe2c6b11aebe0dd58fc23f133ee2/common/speculative.cpp",
+    "sha256": "ca8465630722cabd8b817a0c3f8f424b9bad8103dfbf286c91d00cbd6ea69433"
+  }
+]

@@ -1,0 +1,114 @@
+0.00.089.768 I srv    load_model: loading model '~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf'
+0.00.769.245 I srv    load_model: [mtmd] estimated worst-case memory usage of mmproj is 1067.65 MiB
+0.00.955.832 E llama_init_from_model: failed to initialize the context: dflash requires ctx_other to be set (this warning is normal during memory fitting)
+0.00.976.193 E srv    load_model: [spec] failed to measure draft model memory: failed to create llama_context from model
+0.00.976.224 I common_init_result: fitting params to device memory ...
+0.00.976.225 I common_init_result: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+[moe-ssd] init pack=on pack_layers=40/40 bank=1280 shared=on experts=256 io_threads=4 stride0=1351680 preadv=on park_window=on
+[moe-ssd] lookahead-prefetch: on depth=8 reserved=[1264,1280)
+[moe-ssd] decode-cache: 预读与缓存共用一个 LRU 窗口（窗口 40 slot，K=8）
+[moe-ssd] decode-cache: 按层宽度 off（均匀）（前几层 0:40 1:40 2:40 3:40 4:40 5:40 ）
+[moe-ssd] decode-cache: 窗口覆盖批宽 1..4（投机验证也走窗口）
+[moe-ssd] decode-cache: 预读保留，改为写进目标层窗口（depth=8）
+[moe-ssd] decode-cache: on cache=32 + prefetch=8 slots/layer × 40 层 = 1280 slots (1650 MiB，与 1280-slot 的 prefill 共享 bank 同处一块 base)
+[moe-ssd] decode-cache: 40 层绑定 decode 张量（每层 40 = cache 32 + prefetch 8 slot，pack ok）
+[moe-ssd] init pack=on pack_layers=40/40 bank=1280 shared=on experts=256 io_threads=4 stride0=1351680 preadv=on park_window=on
+[moe-ssd] lookahead-prefetch: on depth=8 reserved=[1264,1280)
+[moe-ssd] decode-cache: 预读与缓存共用一个 LRU 窗口（窗口 40 slot，K=8）
+[moe-ssd] decode-cache: 按层宽度 off（均匀）（前几层 0:40 1:40 2:40 3:40 4:40 5:40 ）
+[moe-ssd] decode-cache: 窗口覆盖批宽 1..4（投机验证也走窗口）
+[moe-ssd] decode-cache: 预读保留，改为写进目标层窗口（depth=8）
+[moe-ssd] decode-cache: on cache=32 + prefetch=8 slots/layer × 40 层 = 1280 slots (1650 MiB，与 1280-slot 的 prefill 共享 bank 同处一块 base)
+[moe-ssd] decode-cache: 40 层绑定 decode 张量（每层 40 = cache 32 + prefetch 8 slot，pack ok）
+0.01.651.333 W llama_context: n_ctx_seq (8192) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+0.01.722.198 I srv    load_model: loading draft model '~/.cache/lilting-experiments/minicpm-v47-dspark/dspark-local-f16.gguf'
+0.02.398.159 W llama_context: n_ctx_seq (8192) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+0.03.867.598 I srv    load_model: loaded multimodal model, '~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/mmproj-model-f16.gguf'
+0.03.867.631 I srv    load_model: initializing slots, n_slots = 1
+[moe-ssd] layer l=0 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=11.8ms pread_sum=42.0ms pread_max=3.3ms bytes=19.3MiB par=3.55
+[moe-ssd] layer l=1 tok=2 used=8 unique=16 miss=16 hit=0 pack=1 nth=4 pread_wall=12.8ms pread_sum=46.5ms pread_max=3.4ms bytes=20.6MiB par=3.64
+[moe-ssd] layer l=19 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=8.8ms pread_sum=31.9ms pread_max=2.7ms bytes=19.3MiB par=3.62
+[moe-ssd] layer l=39 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=13.0ms pread_sum=47.3ms pread_max=3.9ms bytes=19.3MiB par=3.63
+[moe-ssd] prefill #1 tok=2 used=8 layers=40 unique/l=14 miss=580 hit=0 pack=40/40 nth=4 pread_wall=435ms pread_sum=1557ms bytes=748MiB par=3.58 io=1719MiB/s readall=748MiB calls=580 realio=1719MiB/s span=1 pmgmt=458.2ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=579 avg_run=1.0 max_run=2 zerocopy=100%
+0.04.525.064 I common_context_can_seq_rm: the context supports bounded partial sequence removal
+0.04.554.039 I common_speculative_impl_draft_dflash: adding speculative implementation 'draft-dspark'
+0.04.554.041 I common_speculative_impl_draft_dflash: - n_max=3, n_min=0, p_min=0.00
+0.04.554.041 I common_speculative_impl_draft_dflash: - block_size=15, mask_token_id=248076, n_extract=5
+0.04.556.031 I srv    load_model: speculative decoding context initialized
+0.04.556.033 I slot   load_model: id  0 | task -1 | new slot, n_ctx = 8192
+0.04.557.271 I srv    load_model: prompt cache is disabled - use `--cache-ram N` to enable it
+0.04.557.273 I srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+0.04.557.273 I srv    load_model: context checkpoints disabled
+0.04.559.628 W srv          init: --cache-idle-slots requires --kv-unified, disabling
+0.04.595.895 I init: chat template, example_format: '<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+'
+0.04.602.047 I srv          init: init: chat template, thinking = 0
+0.04.602.075 I srv  update_slots: all slots are idle
+0.04.678.331 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+0.04.678.350 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+[moe-ssd] layer l=0 tok=7 used=8 unique=48 miss=48 hit=0 pack=1 nth=4 pread_wall=35.2ms pread_sum=135.7ms pread_max=3.8ms bytes=61.9MiB par=3.86
+[moe-ssd] layer l=1 tok=7 used=8 unique=43 miss=43 hit=0 pack=1 nth=4 pread_wall=31.6ms pread_sum=121.8ms pread_max=3.8ms bytes=55.4MiB par=3.86
+[moe-ssd] layer l=19 tok=7 used=8 unique=27 miss=27 hit=0 pack=1 nth=4 pread_wall=12.8ms pread_sum=44.7ms pread_max=3.3ms bytes=34.8MiB par=3.49
+[moe-ssd] layer l=39 tok=7 used=8 unique=31 miss=31 hit=0 pack=1 nth=4 pread_wall=26.1ms pread_sum=99.6ms pread_max=4.2ms bytes=40.0MiB par=3.82
+[moe-ssd] prefill #2 tok=7 used=8 layers=40 unique/l=30 miss=1197 hit=0 pack=40/40 nth=4 pread_wall=726ms pread_sum=2729ms bytes=1543MiB par=3.76 io=2125MiB/s readall=1543MiB calls=1197 realio=2125MiB/s span=1 pmgmt=715.3ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=1192 avg_run=1.0 max_run=2 zerocopy=100%
+0.05.715.263 I srv  process_chun: processing image...
+0.05.955.513 W find_slot: non-consecutive token position 7 after 6 for sequence 0 with 60 new tokens
+0.05.955.541 W find_slot: non-consecutive token position 7 after 6 for sequence 0 with 60 new tokens
+/Volumes/HD-LDF-A/Development/Projects/Astro/LiltingChannelWeb/.minicpm-work/llama.cpp-omni/ggml/src/ggml-metal/ggml-metal-ops.cpp:2355: GGML_ASSERT(ne02 <= ggml_metal_pipeline_max_theads_per_threadgroup(pipeline)) failed
+WARNING: Using native backtrace. Set GGML_BACKTRACE_LLDB for more info.
+WARNING: GGML_BACKTRACE_LLDB may cause native MacOS Terminal.app to crash.
+See: https://github.com/ggml-org/llama.cpp/pull/17869
+0   libggml-base.0.13.1.dylib           0x00000001030593d0 ggml_print_backtrace + 276
+1   libggml-base.0.13.1.dylib           0x00000001030c5d34 ggml_abort + 156
+2   libggml-metal.0.13.1.dylib          0x00000001032b8358 ggml_metal_op_mul_mat_id + 1984
+3   libggml-metal.0.13.1.dylib          0x00000001032b2e18 ggml_metal_op_encode + 2120
+4   libggml-metal.0.13.1.dylib          0x00000001032b23d8 __ggml_metal_set_n_cb_block_invoke + 188
+5   libggml-metal.0.13.1.dylib          0x00000001032b1f94 ggml_metal_graph_compute + 588
+6   libggml-base.0.13.1.dylib           0x00000001030751b8 ggml_backend_sched_graph_compute_async + 2508
+7   libllama.0.0.1.dylib                0x0000000103887198 _ZN13llama_context13graph_computeEP11ggml_cgraphb + 164
+8   libllama.0.0.1.dylib                0x0000000103886d44 _ZN13llama_context14process_ubatchERK12llama_ubatch14llm_graph_typeP22llama_memory_context_iR11ggml_status + 448
+9   libllama.0.0.1.dylib                0x0000000103888984 _ZN13llama_context6decodeERK11llama_batch + 2340
+10  libllama.0.0.1.dylib                0x000000010388e0d4 llama_decode + 20
+11  libmtmd.0.0.1.dylib                 0x0000000102c7ce00 mtmd_helper_decode_image_chunk + 1104
+12  libmtmd.0.0.1.dylib                 0x0000000102c7d450 mtmd_helper_eval_chunk_single + 536
+13  libllama-cli-impl.dylib             0x0000000102e4e794 _ZNK13server_tokens13process_chunkEP13llama_contextP12mtmd_contextmiiRm + 252
+14  libllama-cli-impl.dylib             0x0000000102e7c4fc _ZN19server_context_impl12update_slotsEv + 8596
+15  libllama-cli-impl.dylib             0x0000000102e45678 _ZN12server_queue10start_loopEx + 484
+16  libllama-cli-impl.dylib             0x0000000102dddd50 _ZNSt3__114__thread_proxyB9nqe210106INS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEZ9llama_cliiPPcE3$_1EEEEEPvSB_ + 52
+17  libsystem_pthread.dylib             0x00000001902d9c58 _pthread_start + 136
+18  libsystem_pthread.dylib             0x00000001902d4c1c thread_start + 8
+time: command terminated abnormally
+        6.39 real         1.11 user         1.27 sys
+          5082906624  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              403575  page reclaims
+               51039  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2728  voluntary context switches
+               22133  involuntary context switches
+         27093143932  instructions retired
+          9850823716  cycles elapsed
+          2847528408  peak memory footprint

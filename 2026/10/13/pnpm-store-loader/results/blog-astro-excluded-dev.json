@@ -1,0 +1,9 @@
+{
+  "label": "blog-astro-excluded-dev",
+  "timestamp": "2026-10-13T15:39:27.464113+09:00",
+  "url": "http://127.0.0.1:4463/articles/pnpm-store-loader",
+  "cwd": "$WORK/projects/blog-astro-excluded",
+  "status": null,
+  "exit_code": 1,
+  "seconds_to_response_or_exit": 45.996
+}

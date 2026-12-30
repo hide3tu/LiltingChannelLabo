@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-59dd192c-3fe0-9c82-80c2-545d89664fd5",
+  "object": "chat.completion",
+  "created": 1791896799,
+  "model": "Qwen-Ambassador/Qwen3.8-Max",
+  "system_fingerprint": "",
+  "choices": [
+    {
+      "index": 0,
+      "delta": {
+        "role": null,
+        "content": "",
+        "tool_calls": null,
+        "function_calls": null,
+        "reasoning_content": ""
+      },
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "{\"interval_code\":\"import math\\n\\ndef merge_intervals(intervals):\\n    if not isinstance(intervals, (list, tuple)):\\n        raise ValueError(\\\"intervals must be a list or tuple\\\")\\n    parsed = []\\n    for iv in intervals:\\n        if not isinstance(iv, (list, tuple)) or len(iv) != 2:\\n            raise ValueError(\\\"Each interval must be a list or tuple of length 2\\\")\\n        s, e = iv[0], iv[1]\\n        for v in (s, e):\\n            if isinstance(v, bool) or not isinstance(v, (int, float)):\\n                raise ValueError(\\\"Endpoints must be int or float, not bool\\\")\\n            if math.isnan(v) or math.isinf(v):\\n                raise ValueError(\\\"Endpoints must be finite numbers\\\")\\n        if s > e:\\n            raise ValueError(\\\"start must not be greater than end\\\")\\n        if s == e:\\n            continue\\n        parsed.append([float(s), float(e)])\\n    parsed.sort(key=lambda x: x[0])\\n    result = []\\n    for s, e in parsed:\\n        if result and s < result[-1][1]:\\n            if e > result[-1][1]:\\n                result[-1][1] = e\\n        else:\\n            result.append([s, e])\\n    out = []\\n    for s, e in result:\\n        si = int(s) if s == int(s) else s\\n        ei = int(e) if e == int(e) else e\\n        out.append([si, ei])\\n    return out\",\"reconciliation\":{\"paid_ids\":[\"a\",\"c\",\"d\",\"e\"],\"totals_cents\":{\"USD\":1650,\"JPY\":500,\"EUR\":80}},\"source_check\":{\"A\":\"not_stated\",\"B\":\"contradicted\",\"C\":\"supported\"}}",
+        "tool_calls": null,
+        "function_calls": null,
+        "reasoning_content": ""
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 771,
+    "completion_tokens": 417,
+    "total_tokens": 1188
+  }
+}

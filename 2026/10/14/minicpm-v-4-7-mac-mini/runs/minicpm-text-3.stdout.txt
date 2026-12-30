@@ -1,0 +1,49 @@
+
+Loading model... 
+
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-0b74404
+model      : MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+> 同一の小テストを複数のモデルへ送っている。ツール、外部検索、ファイル読み書き、コード実行、他エージェントを使わず、この入力だけで答えること。最終回答はJSONオブジェクト1個だけ。Markdownの囲みや説明文を付けない。次の3つのキーを必ず含めること。
+
+1. "interval_code": Python 3の関数 merge_intervals(intervals) のソースコード文字列。
+intervalsはlistまたはtupleで、各要素� ... (truncated)
+
+{
+  "interval_code": "import math\n\ndef merge_intervals(intervals):\n    if not isinstance(intervals, (list, tuple)):\n        raise ValueError(\"intervals must be a list or tuple\")\n    \n    processed = []\n    for item in intervals:\n        if not isinstance(item, (list, tuple)) or len(item) != 2:\n            raise ValueError(\"Each interval must be a list or tuple of length 2\")\n        start, end = item\n        \n        if isinstance(start, bool) or isinstance(end, bool):\n            raise ValueError(\"Boolean values are not allowed for endpoints\")\n        if not isinstance(start, (int, float)) or not isinstance(end, (int, float)):\n            raise ValueError(\"Endpoints must be int or float\")\n        if math.isnan(start) or math.isnan(end):\n            raise ValueError(\"NaN values are not allowed\")\n        if math.isinf(start) or math.isinf(end):\n            raise ValueError(\"Infinite values are not allowed\")\n        if start > end:\n            raise ValueError(\"start must not be greater than end\")\n        \n        if start == end:\n            continue\n            \n        processed.append((start, end))\n    \n    if not processed:\n        return []\n    \n    processed.sort(key=lambda x: x[0])\n    \n    merged = []\n    current_start, current_end = processed[0]\n    \n    for start, end in processed[1:]:\n        if start < current_end:  # Overlap (half-open [start, end))\n            current_end = max(current_end, end)\n        else:\n            merged.append([current_start, current_end])\n            current_start, current_end = start, end\n    \n    merged.append([current_start, current_end])\n    return merged",
+  "reconciliation": {
+    "paid_ids": ["a", "c", "d", "e"],
+    "totals_cents": {
+      "USD": 1650,
+      "JPY": 500,
+      "EUR": 80
+    }
+  },
+  "source_check": {
+    "A": "not_stated",
+    "B": "contradicted",
+    "C": "supported"
+  }
+}
+
+[ Prompt: 32.4 t/s | Generation: 7.6 t/s ]
+
+Exiting...

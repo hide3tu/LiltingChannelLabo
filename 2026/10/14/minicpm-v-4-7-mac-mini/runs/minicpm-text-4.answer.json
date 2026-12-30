@@ -1,0 +1,21 @@
+{
+  "interval_code": "import math\n\ndef merge_intervals(intervals):\n    if not isinstance(intervals, (list, tuple)):\n        raise ValueError(\"intervals must be a list or tuple\")\n    \n    processed = []\n    for item in intervals:\n        if not isinstance(item, (list, tuple)) or len(item) != 2:\n            raise ValueError(\"Each interval must be a list or tuple of length 2\")\n        start, end = item\n        \n        if isinstance(start, bool) or isinstance(end, bool):\n            raise ValueError(\"Booleans are not allowed as endpoints\")\n        if not isinstance(start, (int, float)) or not isinstance(end, (int, float)):\n            raise ValueError(\"Endpoints must be int or float\")\n        if math.isnan(start) or math.isnan(end):\n            raise ValueError(\"NaN values are not allowed\")\n        if math.isinf(start) or math.isinf(end):\n            raise ValueError(\"Infinite values are not allowed\")\n        if start > end:\n            raise ValueError(\"start must not be greater than end\")\n        \n        if start == end:\n            continue\n            \n        processed.append((start, end))\n    \n    if not processed:\n        return []\n    \n    processed.sort(key=lambda x: x[0])\n    \n    merged = []\n    current_start, current_end = processed[0]\n    \n    for start, end in processed[1:]:\n        if start < current_end:  # Overlap: start < end of current interval\n            current_end = max(current_end, end)\n        else:\n            merged.append([current_start, current_end])\n            current_start, current_end = start, end\n    \n    merged.append([current_start, current_end])\n    return merged",
+  "reconciliation": {
+    "paid_ids": [
+      "a",
+      "c",
+      "d",
+      "e"
+    ],
+    "totals_cents": {
+      "USD": 1650,
+      "JPY": 500,
+      "EUR": 80
+    }
+  },
+  "source_check": {
+    "A": "not_stated",
+    "B": "contradicted",
+    "C": "supported"
+  }
+}

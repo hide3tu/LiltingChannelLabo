@@ -1,0 +1,20 @@
+$ node probe.mjs
+{"node":"26.10.0","esm":"ok","commonjs":"ok","jsonImport":"ok","resolved":"$WORK/store/v11/links/@/picocolors/1.1.1/a2cca8821324d9b53ce284317d33c07b8ca7ab5b808164538a24d91cf6e92abb/node_modules/picocolors/package.json","exists":true,"filesystem":{"status":"ok","name":"picocolors"}}
+        0.07 real         0.05 user         0.02 sys
+            67108864  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6646  page reclaims
+                  93  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   4  voluntary context switches
+                 315  involuntary context switches
+           100701886  instructions retired
+            49489017  cycles elapsed
+            12763616  peak memory footprint

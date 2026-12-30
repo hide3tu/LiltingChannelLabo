@@ -1,0 +1,37 @@
+$ node scripts/generate-tag-map.mjs && node scripts/generate-og-images.mjs
+tag-map.json generated: ja=790 tags, en=781 tags
+[og-images] sources: 117, generated: 460, from cache: 8, pruned: 0
+$ astro build
+Error: ENOENT: no such file or directory, open '$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/a53c00510112f9b0a59625554de537dfa1c5191572acdb55bd10eb7b6dcbec2b/package.json'
+    at Object.openSync (node:fs:561:18)
+    at readFileSync (node:fs:445:35)
+    at file://$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/a53c00510112f9b0a59625554de537dfa1c5191572acdb55bd10eb7b6dcbec2b/dist/node/chunks/logger.js:117:32
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async node:internal/modules/esm/loader:643:26
+    at async runCommand (file://$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/5cf2c6c9e306c00688d04536f5b0bdc90c0c3c0ed431f649640a643535a39d69/dist/cli/index.js:172:22)
+    at async cli (file://$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/5cf2c6c9e306c00688d04536f5b0bdc90c0c3c0ed431f649640a643535a39d69/dist/cli/index.js:220:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '$WORK/projects/blog-native-excluded/node_modules/.pnpm/.pnpm-loader/a53c00510112f9b0a59625554de537dfa1c5191572acdb55bd10eb7b6dcbec2b/package.json'
+}
+[ELIFECYCLE] Command failed with exit code 1.
+       34.57 real        36.26 user         1.52 sys
+           466370560  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               58244  page reclaims
+                 571  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3092  voluntary context switches
+              286506  involuntary context switches
+           103792810  instructions retired
+            40513023  cycles elapsed
+            12796384  peak memory footprint

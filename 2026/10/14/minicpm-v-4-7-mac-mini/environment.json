@@ -1,0 +1,237 @@
+{
+  "hardware": {
+    "chip": "Apple M4",
+    "model": "Mac16,10",
+    "memory_bytes": 17179869184,
+    "os": "macOS 26.5.2"
+  },
+  "engine": {
+    "repo": "https://github.com/OpenBMB/llama.cpp-omni",
+    "revision": "0b74404c9b3dfe2c6b11aebe0dd58fc23f133ee2"
+  },
+  "model": {
+    "repo": "tc-mb/MiniCPM-V-Apps-gguf",
+    "revision": "8716e5209f308fd53f197ccd7d50c6fdcc2dc37d",
+    "directory": "~/.cache/lilting-experiments/minicpm-v47"
+  },
+  "files": [
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf",
+      "expected_bytes": 1662732800,
+      "actual_bytes": 1662732800
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_000.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_001.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_002.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_003.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_004.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_005.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_006.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_007.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_008.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_009.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_010.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_011.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_012.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_013.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_014.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_015.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_016.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_017.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_018.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_019.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_020.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_021.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_022.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_023.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_024.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_025.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_026.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_027.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_028.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_029.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_030.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_031.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_032.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_033.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_034.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_035.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_036.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_037.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_038.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/layer_039.bin",
+      "expected_bytes": 346030080,
+      "actual_bytes": 346030080
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/experts/manifest.json",
+      "expected_bytes": 73668,
+      "actual_bytes": 73668
+    },
+    {
+      "file": "MiniCPM-V-4.7-35B-A3B/mmproj-model-f16.gguf",
+      "expected_bytes": 1119575840,
+      "actual_bytes": 1119575840
+    }
+  ],
+  "total_bytes": 16623585508,
+  "codex_version": "0.162.1",
+  "claude_version": "2.1.285"
+}

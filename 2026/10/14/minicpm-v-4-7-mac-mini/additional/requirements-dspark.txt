@@ -1,0 +1,2 @@
+# convert_dspark.pyの実行環境。ggufは固定したエンジンのgguf-pyを直接importする。
+numpy==2.5.1

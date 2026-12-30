@@ -1,0 +1,116 @@
+[moe-ssd] init pack=on pack_layers=40/40 bank=640 shared=on experts=256 io_threads=4 stride0=1351680 preadv=on park_window=on
+[moe-ssd] lookahead-prefetch: on depth=8 reserved=[624,640)
+[moe-ssd] decode-cache: 预读与缓存共用一个 LRU 窗口（窗口 24 slot，K=8）
+[moe-ssd] decode-cache: 按层宽度 off（均匀）（前几层 0:24 1:24 2:24 3:24 4:24 5:24 ）
+[moe-ssd] decode-cache: 窗口覆盖批宽 1..1（只服务单 token decode）
+[moe-ssd] decode-cache: 预读保留，改为写进目标层窗口（depth=8）
+[moe-ssd] decode-cache: on cache=16 + prefetch=8 slots/layer × 40 层 = 640 slots (825 MiB，与 640-slot 的 prefill 共享 bank 同处一块 base)
+[moe-ssd] decode-cache: 40 层绑定 decode 张量（每层 24 = cache 16 + prefetch 8 slot，pack ok）
+[moe-ssd] init pack=on pack_layers=40/40 bank=640 shared=on experts=256 io_threads=4 stride0=1351680 preadv=on park_window=on
+[moe-ssd] lookahead-prefetch: on depth=8 reserved=[624,640)
+[moe-ssd] decode-cache: 预读与缓存共用一个 LRU 窗口（窗口 24 slot，K=8）
+[moe-ssd] decode-cache: 按层宽度 off（均匀）（前几层 0:24 1:24 2:24 3:24 4:24 5:24 ）
+[moe-ssd] decode-cache: 窗口覆盖批宽 1..1（只服务单 token decode）
+[moe-ssd] decode-cache: 预读保留，改为写进目标层窗口（depth=8）
+[moe-ssd] decode-cache: on cache=16 + prefetch=8 slots/layer × 40 层 = 640 slots (825 MiB，与 640-slot 的 prefill 共享 bank 同处一块 base)
+[moe-ssd] decode-cache: 40 层绑定 decode 张量（每层 24 = cache 16 + prefetch 8 slot，pack ok）
+[moe-ssd] layer l=0 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=8.6ms pread_sum=30.5ms pread_max=3.3ms bytes=19.3MiB par=3.55
+[moe-ssd] layer l=1 tok=2 used=8 unique=16 miss=16 hit=0 pack=1 nth=4 pread_wall=8.6ms pread_sum=29.4ms pread_max=2.8ms bytes=20.6MiB par=3.43
+[moe-ssd] layer l=19 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=6.7ms pread_sum=24.0ms pread_max=2.3ms bytes=19.3MiB par=3.57
+[moe-ssd] layer l=39 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=9.8ms pread_sum=35.3ms pread_max=3.0ms bytes=19.3MiB par=3.60
+[moe-ssd] prefill #1 tok=2 used=8 layers=40 unique/l=14 miss=580 hit=0 pack=40/40 nth=4 pread_wall=315ms pread_sum=1117ms bytes=748MiB par=3.54 io=2371MiB/s readall=748MiB calls=580 realio=2371MiB/s span=1 pmgmt=305.9ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=579 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] layer l=0 tok=7 used=8 unique=48 miss=48 hit=0 pack=1 nth=4 pread_wall=26.3ms pread_sum=101.6ms pread_max=3.6ms bytes=61.9MiB par=3.87
+[moe-ssd] layer l=1 tok=7 used=8 unique=43 miss=43 hit=0 pack=1 nth=4 pread_wall=23.3ms pread_sum=89.5ms pread_max=3.4ms bytes=55.4MiB par=3.84
+[moe-ssd] layer l=19 tok=7 used=8 unique=27 miss=27 hit=0 pack=1 nth=4 pread_wall=7.7ms pread_sum=27.7ms pread_max=2.1ms bytes=34.8MiB par=3.59
+[moe-ssd] layer l=39 tok=7 used=8 unique=31 miss=31 hit=0 pack=1 nth=4 pread_wall=13.6ms pread_sum=50.6ms pread_max=2.8ms bytes=40.0MiB par=3.73
+[moe-ssd] prefill #2 tok=7 used=8 layers=40 unique/l=30 miss=1197 hit=0 pack=40/40 nth=4 pread_wall=469ms pread_sum=1729ms bytes=1543MiB par=3.69 io=3290MiB/s readall=1543MiB calls=1197 realio=3290MiB/s span=1 pmgmt=465.7ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=1192 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] prefill #3 tok=60 used=8 layers=40 unique/l=81 miss=3239 hit=0 pack=40/40 nth=4 pread_wall=1731ms pread_sum=6784ms bytes=4175MiB par=3.92 io=2411MiB/s readall=4175MiB calls=3239 realio=2411MiB/s span=1 pmgmt=1707.5ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=3230 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] prefill #4 tok=2 used=8 layers=40 unique/l=12 miss=476 hit=0 pack=40/40 nth=4 pread_wall=182ms pread_sum=633ms bytes=614MiB par=3.48 io=3368MiB/s readall=614MiB calls=476 realio=3368MiB/s span=1 pmgmt=223.9ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=475 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] prefill #5 tok=60 used=8 layers=40 unique/l=83 miss=3327 hit=0 pack=40/40 nth=4 pread_wall=1877ms pread_sum=7372ms bytes=4289MiB par=3.93 io=2284MiB/s readall=4289MiB calls=3327 realio=2284MiB/s span=1 pmgmt=1835.6ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=3316 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] prefill #6 tok=2 used=8 layers=40 unique/l=15 miss=595 hit=0 pack=40/40 nth=4 pread_wall=272ms pread_sum=955ms bytes=767MiB par=3.51 io=2822MiB/s readall=767MiB calls=595 realio=2822MiB/s span=1 pmgmt=323.6ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=595 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] prefill #7 tok=60 used=8 layers=40 unique/l=88 miss=3522 hit=0 pack=40/40 nth=4 pread_wall=1971ms pread_sum=7743ms bytes=4540MiB par=3.93 io=2303MiB/s readall=4540MiB calls=3522 realio=2303MiB/s span=1 pmgmt=1925.0ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=3511 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] prefill #8 tok=3 used=8 layers=40 unique/l=19 miss=763 hit=0 pack=40/40 nth=4 pread_wall=309ms pread_sum=1128ms bytes=984MiB par=3.65 io=3179MiB/s readall=984MiB calls=763 realio=3179MiB/s span=1 pmgmt=359.3ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=761 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] total[prefill]: miss=13699 bytes=17658.9 MiB pread=27462ms
+[moe-ssd] layer l=0 tok=1 used=8 unique=8 miss=8 hit=0 pack=1 nth=4 pread_wall=5.4ms pread_sum=18.0ms pread_max=2.8ms bytes=10.3MiB par=3.32
+[moe-ssd] layer l=1 tok=1 used=8 unique=8 miss=4 hit=4 pack=1 nth=4 pread_wall=2.8ms pread_sum=8.7ms pread_max=2.7ms bytes=5.2MiB par=3.16
+[moe-ssd] layer l=19 tok=1 used=8 unique=8 miss=8 hit=0 pack=1 nth=4 pread_wall=4.9ms pread_sum=16.4ms pread_max=2.5ms bytes=10.3MiB par=3.36
+[moe-ssd] layer l=39 tok=1 used=8 unique=8 miss=3 hit=5 pack=1 nth=3 pread_wall=0.3ms pread_sum=0.6ms pread_max=0.2ms bytes=3.9MiB par=2.41
+[moe-ssd] decode #1 tok=1 used=8 layers=40 unique/l=8 miss=215 hit=105 pack=40/40 nth=4 pread_wall=117ms pread_sum=352ms bytes=277MiB par=3.00 io=2361MiB/s readall=15699MiB calls=12179 realio=133735MiB/s span=1 pmgmt=6988.9ms pfskip=14 pfwait=0/0.0ms pfread=199 pfpub=199 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=215 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] layer l=0 tok=1 used=8 unique=8 miss=8 hit=0 pack=1 nth=4 pread_wall=5.4ms pread_sum=17.4ms pread_max=2.8ms bytes=10.3MiB par=3.23
+[moe-ssd] layer l=1 tok=1 used=8 unique=8 miss=7 hit=1 pack=1 nth=4 pread_wall=6.0ms pread_sum=20.4ms pread_max=4.2ms bytes=9.0MiB par=3.42
+[moe-ssd] layer l=19 tok=1 used=8 unique=8 miss=5 hit=3 pack=1 nth=4 pread_wall=1.7ms pread_sum=3.9ms pread_max=1.3ms bytes=6.4MiB par=2.38
+[moe-ssd] layer l=39 tok=1 used=8 unique=8 miss=2 hit=6 pack=1 nth=2 pread_wall=0.6ms pread_sum=0.8ms pread_max=0.6ms bytes=2.6MiB par=1.23
+[moe-ssd] decode #2 tok=1 used=8 layers=40 unique/l=8 miss=101 hit=219 pack=40/40 nth=4 pread_wall=63ms pread_sum=160ms bytes=130MiB par=2.56 io=2081MiB/s readall=272MiB calls=211 realio=4348MiB/s span=1 pmgmt=62.5ms pfskip=10 pfwait=0/0.0ms pfread=113 pfpub=113 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=164 usedpf=17 runs=101 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] decode #3 tok=1 used=8 layers=40 unique/l=8 miss=72 hit=248 pack=40/40 nth=4 pread_wall=42ms pread_sum=92ms bytes=93MiB par=2.16 io=2185MiB/s readall=183MiB calls=142 realio=4310MiB/s span=1 pmgmt=42.4ms pfskip=7 pfwait=0/0.0ms pfread=73 pfpub=73 pfhit=0 pfpredict=0 pevsave=4 pevforced=0 pfcached=387 usedpf=57 runs=72 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] decode #4 tok=1 used=8 layers=40 unique/l=8 miss=62 hit=258 pack=40/40 nth=4 pread_wall=37ms pread_sum=76ms bytes=80MiB par=2.06 io=2167MiB/s readall=177MiB calls=137 realio=4789MiB/s span=1 pmgmt=35.6ms pfskip=8 pfwait=0/0.0ms pfread=73 pfpub=73 pfhit=0 pfpredict=0 pevsave=21 pevforced=0 pfcached=606 usedpf=124 runs=62 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] decode #5 tok=1 used=8 layers=40 unique/l=8 miss=36 hit=284 pack=40/40 nth=4 pread_wall=25ms pread_sum=65ms bytes=46MiB par=2.66 io=1883MiB/s readall=88MiB calls=68 realio=3557MiB/s span=1 pmgmt=27.4ms pfskip=3 pfwait=0/0.0ms pfread=34 pfpub=34 pfhit=0 pfpredict=0 pevsave=39 pevforced=0 pfcached=873 usedpf=181 runs=36 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] decode #6 tok=1 used=8 layers=40 unique/l=8 miss=78 hit=242 pack=40/40 nth=4 pread_wall=49ms pread_sum=110ms bytes=101MiB par=2.27 io=2073MiB/s readall=191MiB calls=148 realio=3933MiB/s span=1 pmgmt=47.1ms pfskip=10 pfwait=0/0.0ms pfread=68 pfpub=68 pfhit=0 pfpredict=0 pevsave=70 pevforced=0 pfcached=1087 usedpf=296 runs=78 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] decode #7 tok=1 used=8 layers=40 unique/l=8 miss=39 hit=281 pack=40/40 nth=4 pread_wall=25ms pread_sum=47ms bytes=50MiB par=1.86 io=1990MiB/s readall=135MiB calls=105 realio=5357MiB/s span=1 pmgmt=26.0ms pfskip=3 pfwait=0/0.0ms pfread=69 pfpub=69 pfhit=0 pfpredict=0 pevsave=96 pevforced=0 pfcached=1329 usedpf=404 runs=38 avg_run=1.0 max_run=2 zerocopy=95%
+[moe-ssd] decode #8 tok=1 used=8 layers=40 unique/l=8 miss=105 hit=215 pack=40/40 nth=4 pread_wall=62ms pread_sum=152ms bytes=135MiB par=2.45 io=2181MiB/s readall=254MiB calls=197 realio=4091MiB/s span=1 pmgmt=63.9ms pfskip=11 pfwait=0/0.0ms pfread=90 pfpub=90 pfhit=0 pfpredict=0 pevsave=194 pevforced=0 pfcached=1511 usedpf=520 runs=105 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] total[decode]: miss=26886 bytes=34657.7 MiB pread=56208ms
+[moe-ssd] total[decode]: miss=27923 bytes=35994.5 MiB pread=57254ms
+[moe-ssd] total[decode]: miss=29251 bytes=37706.4 MiB pread=58821ms
+[moe-ssd] decode #32 tok=1 used=8 layers=40 unique/l=8 miss=107 hit=213 pack=40/40 nth=4 pread_wall=49ms pread_sum=108ms bytes=138MiB par=2.21 io=2824MiB/s readall=5101MiB calls=3957 realio=104418MiB/s span=24 pmgmt=1136.7ms pfskip=213 pfwait=0/0.0ms pfread=1947 pfpub=1947 pfhit=0 pfpredict=0 pevsave=2141 pevforced=0 pfcached=6302 usedpf=3077 runs=107 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] total[decode]: miss=30843 bytes=39758.6 MiB pread=60535ms
+[moe-ssd] total[decode]: miss=32608 bytes=42033.8 MiB pread=62368ms
+[moe-ssd] total[decode]: miss=34299 bytes=44213.6 MiB pread=63988ms
+[moe-ssd] total[decode]: miss=35973 bytes=46371.4 MiB pread=66333ms
+[moe-ssd] decode #64 tok=1 used=8 layers=40 unique/l=8 miss=113 hit=207 pack=40/40 nth=4 pread_wall=60ms pread_sum=133ms bytes=146MiB par=2.21 io=2424MiB/s readall=9457MiB calls=7336 realio=157355MiB/s span=32 pmgmt=2123.5ms pfskip=409 pfwait=0/0.0ms pfread=3318 pfpub=3318 pfhit=0 pfpredict=0 pevsave=5998 pevforced=0 pfcached=11192 usedpf=6392 runs=113 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] total[decode]: miss=38179 bytes=49215.1 MiB pread=69536ms
+[moe-ssd] total[decode]: miss=40313 bytes=51966.0 MiB pread=72688ms
+[moe-ssd] total[decode]: miss=42405 bytes=54662.7 MiB pread=75164ms
+[moe-ssd] total[decode]: miss=44606 bytes=57499.9 MiB pread=77744ms
+[moe-ssd] decode #96 tok=1 used=8 layers=40 unique/l=8 miss=158 hit=162 pack=40/40 nth=4 pread_wall=99ms pread_sum=269ms bytes=204MiB par=2.72 io=2061MiB/s readall=10640MiB calls=8254 realio=107678MiB/s span=32 pmgmt=2484.4ms pfskip=458 pfwait=0/0.0ms pfread=3511 pfpub=3511 pfhit=0 pfpredict=0 pevsave=10552 pevforced=0 pfcached=15369 usedpf=9714 runs=158 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] total[decode]: miss=46433 bytes=59855.0 MiB pread=80395ms
+[moe-ssd] total[decode]: miss=48522 bytes=62547.9 MiB pread=83643ms
+[moe-ssd] total[decode]: miss=50545 bytes=65155.7 MiB pread=86552ms
+[moe-ssd] total[decode]: miss=52441 bytes=67599.7 MiB pread=89119ms
+[moe-ssd] decode #128 tok=1 used=8 layers=40 unique/l=8 miss=133 hit=187 pack=40/40 nth=4 pread_wall=63ms pread_sum=149ms bytes=171MiB par=2.36 io=2726MiB/s readall=10398MiB calls=8066 realio=165348MiB/s span=32 pmgmt=2656.9ms pfskip=471 pfwait=0/0.0ms pfread=3384 pfpub=3384 pfhit=0 pfpredict=0 pevsave=15036 pevforced=0 pfcached=19736 usedpf=13069 runs=132 avg_run=1.0 max_run=2 zerocopy=98%
+[moe-ssd] total[decode]: miss=54499 bytes=70252.6 MiB pread=91550ms
+[moe-ssd] total[decode]: miss=56700 bytes=73089.8 MiB pread=94489ms
+[moe-ssd] total[decode]: miss=58535 bytes=75455.3 MiB pread=97324ms
+[moe-ssd] total[decode]: miss=60774 bytes=78341.5 MiB pread=100406ms
+[moe-ssd] decode #160 tok=1 used=8 layers=40 unique/l=8 miss=131 hit=189 pack=40/40 nth=4 pread_wall=77ms pread_sum=214ms bytes=169MiB par=2.77 io=2192MiB/s readall=10778MiB calls=8361 realio=139927MiB/s span=32 pmgmt=2817.7ms pfskip=495 pfwait=0/0.0ms pfread=3400 pfpub=3400 pfhit=0 pfpredict=0 pevsave=19790 pevforced=0 pfcached=23865 usedpf=16503 runs=130 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] total[decode]: miss=62860 bytes=81030.5 MiB pread=103416ms
+[moe-ssd] total[decode]: miss=64829 bytes=83568.6 MiB pread=106046ms
+[moe-ssd] total[decode]: miss=66942 bytes=86292.4 MiB pread=108480ms
+[moe-ssd] total[decode]: miss=68837 bytes=88735.2 MiB pread=111192ms
+[moe-ssd] decode #192 tok=1 used=8 layers=40 unique/l=8 miss=182 hit=138 pack=40/40 nth=4 pread_wall=93ms pread_sum=268ms bytes=235MiB par=2.87 io=2511MiB/s readall=10413MiB calls=8078 realio=111469MiB/s span=32 pmgmt=2571.8ms pfskip=458 pfwait=0/0.0ms pfread=3425 pfpub=3425 pfhit=0 pfpredict=0 pevsave=24248 pevforced=0 pfcached=28236 usedpf=19892 runs=182 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] total[decode]: miss=70938 bytes=91443.5 MiB pread=114315ms
+[moe-ssd] total[decode]: miss=73074 bytes=94197.0 MiB pread=117339ms
+[moe-ssd] total[decode]: miss=75181 bytes=96913.0 MiB pread=120265ms
+[moe-ssd] total[decode]: miss=77502 bytes=99904.9 MiB pread=123678ms
+[moe-ssd] decode #224 tok=1 used=8 layers=40 unique/l=8 miss=131 hit=189 pack=40/40 nth=4 pread_wall=77ms pread_sum=195ms bytes=169MiB par=2.53 io=2193MiB/s readall=11185MiB calls=8677 realio=145281MiB/s span=32 pmgmt=2708.8ms pfskip=490 pfwait=0/0.0ms pfread=3598 pfpub=3598 pfhit=0 pfpredict=0 pevsave=29147 pevforced=0 pfcached=32107 usedpf=23278 runs=130 avg_run=1.0 max_run=2 zerocopy=98%
+[moe-ssd] total[decode]: miss=79615 bytes=102628.7 MiB pread=126277ms
+[moe-ssd] total[decode]: miss=81215 bytes=104691.2 MiB pread=128806ms
+[moe-ssd] total[decode]: miss=82832 bytes=106775.6 MiB pread=131170ms
+[moe-ssd] total[decode]: miss=84171 bytes=108501.7 MiB pread=133172ms
+[moe-ssd] decode #256 tok=1 used=8 layers=40 unique/l=8 miss=135 hit=185 pack=40/40 nth=4 pread_wall=74ms pread_sum=184ms bytes=174MiB par=2.48 io=2342MiB/s readall=7995MiB calls=6202 realio=107585MiB/s span=32 pmgmt=2161.9ms pfskip=414 pfwait=0/0.0ms pfread=2606 pfpub=2606 pfhit=0 pfpredict=0 pevsave=32554 pevforced=0 pfcached=37864 usedpf=26733 runs=135 avg_run=1.0 max_run=1 zerocopy=100%
+[moe-ssd] total[decode]: miss=85817 bytes=110623.5 MiB pread=135614ms
+[moe-ssd] total[decode]: miss=87685 bytes=113031.4 MiB pread=138540ms
+[moe-ssd] total[decode]: miss=89303 bytes=115117.1 MiB pread=140773ms
+[ggml-metal] park: 2062.50 MiB metal=released allocated now 3026.89 MiB
+[moe-ssd] park expert memory: 1 metal buffer(s)
+[moe-ssd] lookahead-prefetch: armed=6627 hits=0 (0.0% of predictions)
+[moe-ssd] miss position (score order, avg over 10880 steps): 0:0.26 1:0.31 2:0.36 3:0.41 4:0.45 5:0.49 6:0.54 7:0.58 
+[moe-ssd] miss/layer (avg over 272 steps): 0:6.64 1:4.87 2:4.62 3:4.94 4:4.52 5:3.13 6:3.12 7:3.36 8:3.31 9:3.12 10:3.73 11:4.04 12:3.94 13:3.38 14:2.91 15:3.09 16:3.16 17:2.86 18:3.26 19:3.10 20:3.19 21:3.11 22:3.51 23:3.44 24:3.58 25:3.62 26:3.08 27:3.83 28:3.10 29:2.84 30:2.64 31:2.35 32:2.58 33:2.65 34:2.25 35:2.97 36:2.75 37:2.64 38:2.71 39:3.93 
+[moe-ssd] total[final]: miss=89304 bytes=115118.4 MiB pread=140774ms
+[moe-ssd] merge-scan: experts=62444 runs=62251 avg_run=1.00 max_run=2 zerocopy=99.7% scatter_experts=196 syscalls=99.7% of current (avg read = 1.00 experts)
+       62.84 real         2.21 user        17.58 sys
+          4595679232  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              527015  page reclaims
+                2430  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               76823  voluntary context switches
+              378111  involuntary context switches
+         90033097747  instructions retired
+         74930852304  cycles elapsed
+          3312242864  peak memory footprint

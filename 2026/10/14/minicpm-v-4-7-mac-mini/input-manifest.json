@@ -1,0 +1,14 @@
+{
+  "prompt-text.txt": {
+    "sha256": "1123a11dd84c4cbf1f8530b546786106b18aa2dfcf0b021868979642f1572aef",
+    "bytes": 2946
+  },
+  "prompt-vision.txt": {
+    "sha256": "ab00436ebe1b439b5c0b3142a577d02635ac238d79eb6e291ea7a2eda3a5f3ac",
+    "bytes": 619
+  },
+  "vision-table.png": {
+    "sha256": "754cd9bc9a9cd465ce3f77b7012e47a84a081e34bdf83d2d9ddd60e845c81ebd",
+    "bytes": 53092
+  }
+}

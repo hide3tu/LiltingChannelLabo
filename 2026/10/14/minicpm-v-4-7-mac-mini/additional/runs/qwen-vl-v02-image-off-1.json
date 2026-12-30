@@ -1,0 +1,77 @@
+{
+  "backend": "qwen-vl",
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "task": "additional",
+  "case": "v02",
+  "format": "image",
+  "thinking": "off",
+  "trial": 1,
+  "label": "",
+  "started_at_jst": "2026-10-13T22:48:31.405469+09:00",
+  "prompt": "画像の表だけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。unknown_invoice_dateには、画像に日付がなければnullを入れてください。\n",
+  "prompt_sha256": "ab00436ebe1b439b5c0b3142a577d02635ac238d79eb6e291ea7a2eda3a5f3ac",
+  "image_sha256": "2411fdba33051aed3d1ea7207eb6594785831c3b50ac32b4d101894c8593b996",
+  "request_parameters": {
+    "model": "Qwen/Qwen3.5-35B-A3B",
+    "temperature": 0.2,
+    "max_tokens": 3072,
+    "stream": false,
+    "enable_thinking": false
+  },
+  "http_status": 200,
+  "answer": "```json\n{\n  \"rows\": [\n    {\n      \"id\": \"A-02\",\n      \"status\": \"支払済\",\n      \"count\": 4,\n      \"unit_price\": 1550\n    },\n    {\n      \"id\": \"B-02\",\n      \"status\": \"支払済\",\n      \"count\": 8,\n      \"unit_price\": 600\n    },\n    {\n      \"id\": \"E-02\",\n      \"status\": \"未払い\",\n      \"count\": 6,\n      \"unit_price\": 1375\n    },\n    {\n      \"id\": \"C-02\",\n      \"status\": \"支払済\",\n      \"count\": 1,\n      \"unit_price\": 550\n    },\n    {\n      \"id\": \"D-02\",\n      \"status\": \"取消\",\n      \"count\": 4,\n      \"unit_price\": 700\n    }\n  ],\n  \"paid_total\": 11950,\n  \"largest_paid_id\": \"B-02\",\n  \"unknown_invoice_date\": null\n}\n```",
+  "reasoning_content": "",
+  "usage": {
+    "prompt_tokens": 750,
+    "completion_tokens": 274,
+    "total_tokens": 1024
+  },
+  "finish_reason": "stop",
+  "response_model": "Qwen/Qwen3.5-35B-A3B",
+  "exit_code": 0,
+  "elapsed_s": 5.988,
+  "answer_json": {
+    "rows": [
+      {
+        "id": "A-02",
+        "status": "支払済",
+        "count": 4,
+        "unit_price": 1550
+      },
+      {
+        "id": "B-02",
+        "status": "支払済",
+        "count": 8,
+        "unit_price": 600
+      },
+      {
+        "id": "E-02",
+        "status": "未払い",
+        "count": 6,
+        "unit_price": 1375
+      },
+      {
+        "id": "C-02",
+        "status": "支払済",
+        "count": 1,
+        "unit_price": 550
+      },
+      {
+        "id": "D-02",
+        "status": "取消",
+        "count": 4,
+        "unit_price": 700
+      }
+    ],
+    "paid_total": 11950,
+    "largest_paid_id": "B-02",
+    "unknown_invoice_date": null
+  },
+  "checks": {
+    "transcription": true,
+    "paid_total": false,
+    "largest_paid_id": false,
+    "unknown_invoice_date": true
+  },
+  "all_correct": false
+}

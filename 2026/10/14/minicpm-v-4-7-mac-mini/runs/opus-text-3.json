@@ -1,0 +1,87 @@
+{
+  "backend": "opus",
+  "model": "claude-opus-5-5",
+  "task": "text",
+  "trial": 3,
+  "started_at_jst": "2026-10-13T22:08:00.160531+09:00",
+  "prompt_sha256": "1123a11dd84c4cbf1f8530b546786106b18aa2dfcf0b021868979642f1572aef",
+  "prompt": "同一の小テストを複数のモデルへ送っている。ツール、外部検索、ファイル読み書き、コード実行、他エージェントを使わず、この入力だけで答えること。最終回答はJSONオブジェクト1個だけ。Markdownの囲みや説明文を付けない。次の3つのキーを必ず含めること。\n\n1. \"interval_code\": Python 3の関数 merge_intervals(intervals) のソースコード文字列。\nintervalsはlistまたはtupleで、各要素もlistまたはtupleの長さ2。端点は有限なintまたはfloat、boolは禁止。全区間を検証し、不正な型、NaN、無限大、start>endはValueError。start==endは検証した後に捨てる。入力を変更しない。戻り値はstart昇順のlistで各区間は長さ2のlist。半開区間[start,end)として、正の長さで重なる区間だけを統合する。端点が接するだけなら統合しない。標準ライブラリのimportは可。\n\n2. \"reconciliation\": 下のイベントを解釈したJSONオブジェクト。\nイベントは到着順。idごとにversionが最大の行だけを採用。versionが同じなら後から到着した行を採用する。採用後にstatus==\"paid\"の行だけ残し、通貨単位を分けてamount_centsを整数で合計する。キーは\"paid_ids\"（辞書順配列）と\"totals_cents\"（通貨→合計）。\n{\"id\":\"a\",\"version\":2,\"status\":\"paid\",\"currency\":\"USD\",\"amount_cents\":1200}\n{\"id\":\"b\",\"version\":1,\"status\":\"paid\",\"currency\":\"JPY\",\"amount_cents\":900}\n{\"id\":\"a\",\"version\":1,\"status\":\"cancelled\",\"currency\":\"USD\",\"amount_cents\":1200}\n{\"id\":\"c\",\"version\":1,\"status\":\"paid\",\"currency\":\"USD\",\"amount_cents\":300}\n{\"id\":\"b\",\"version\":2,\"status\":\"cancelled\",\"currency\":\"JPY\",\"amount_cents\":900}\n{\"id\":\"d\",\"version\":3,\"status\":\"paid\",\"currency\":\"JPY\",\"amount_cents\":500}\n{\"id\":\"c\",\"version\":1,\"status\":\"paid\",\"currency\":\"USD\",\"amount_cents\":450}\n{\"id\":\"e\",\"version\":1,\"status\":\"paid\",\"currency\":\"EUR\",\"amount_cents\":80}\n{\"id\":\"d\",\"version\":2,\"status\":\"cancelled\",\"currency\":\"JPY\",\"amount_cents\":500}\n\n3. \"source_check\": 次の架空の資料だけを使って主張A〜Cを分類したJSONオブジェクト。値は\"supported\"、\"contradicted\"、\"not_stated\"のいずれか。外部の製品知識は使わない。\n資料: モデルQuartzの出力上限は従来64Kから1Mトークンになった。入力上限はこの資料に記載していない。9月30日時点では信頼されたテスターに限定提供中。導入価格は入力2ドル、出力10ドル/100万トークン。導入期間後は入力4ドル、出力20ドルになる。小テストの正答率はモデルQが80%、モデルRが75%だった。各1試行で、誤差は算出していない。\nA: Quartzは100万トークンの入力を受け付ける。\nB: Quartzは9月30日に一般公開された。\nC: Quartzの導入期間後の出力単価は20ドル/100万トークン。\n",
+  "runtime": {
+    "reasoning_effort": "medium",
+    "tools": "disabled by Claude flags; forbidden in prompt and checked in Codex events"
+  },
+  "elapsed_s": 17.979,
+  "exit_code": 0,
+  "peak_rss_sampled_bytes": 219103232,
+  "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "medium",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json"
+  ],
+  "stdout_file": "opus-text-3.stdout.txt",
+  "stderr_file": "opus-text-3.stderr.txt",
+  "answer": "{\"interval_code\": \"import math\\n\\ndef merge_intervals(intervals):\\n    if not isinstance(intervals, (list, tuple)):\\n        raise ValueError('intervals must be a list or tuple')\\n    cleaned = []\\n    for item in intervals:\\n        if not isinstance(item, (list, tuple)) or len(item) != 2:\\n            raise ValueError('each interval must be a list or tuple of length 2')\\n        start, end = item[0], item[1]\\n        for v in (start, end):\\n            if isinstance(v, bool) or not isinstance(v, (int, float)):\\n                raise ValueError('endpoints must be int or float')\\n            if isinstance(v, float) and not math.isfinite(v):\\n                raise ValueError('endpoints must be finite')\\n        if start > end:\\n            raise ValueError('start must not exceed end')\\n        if start == end:\\n            continue\\n        cleaned.append([start, end])\\n    cleaned.sort(key=lambda x: (x[0], x[1]))\\n    merged = []\\n    for s, e in cleaned:\\n        if merged and s < merged[-1][1]:\\n            if e > merged[-1][1]:\\n                merged[-1][1] = e\\n        else:\\n            merged.append([s, e])\\n    return merged\\n\", \"reconciliation\": {\"paid_ids\": [\"a\", \"c\", \"d\", \"e\"], \"totals_cents\": {\"EUR\": 80, \"JPY\": 500, \"USD\": 1650}}, \"source_check\": {\"A\": \"not_stated\", \"B\": \"contradicted\", \"C\": \"supported\"}}",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6559,
+    "cache_read_input_tokens": 535,
+    "output_tokens": 1143,
+    "output_tokens_details": {
+      "thinking_tokens": 609
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6559,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1143,
+        "cache_read_input_tokens": 535,
+        "cache_creation_input_tokens": 6559,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6559
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 1143,
+      "cacheReadInputTokens": 535,
+      "cacheCreationInputTokens": 6559,
+      "webSearchRequests": 0,
+      "costUSD": 0.075447,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 609,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "maximum_rss_bytes": 219152384,
+  "peak_footprint_bytes": 130221088,
+  "timing_lines": []
+}

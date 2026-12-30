@@ -1,0 +1,29 @@
+✓ Lockfile passes supply-chain policies (verified 6m ago)
+Lockfile is up to date, resolution step is skipped
+Packages are cloned from the content-addressable store to the virtual store.
+  Content-addressable store is at: $WORK/store/v11
+  Virtual store is at:             ../../store/v11/links
+Progress: resolved 518, reused 518, downloaded 0, added 34, done
+.../node_modules/sharp install$ node install/check.js || npm run build
+.../node_modules/sharp install: Done
+Packages: +34
+++++++++++++++++++++++++++++++++++
+Done in 6.8s using pnpm v12.11.2
+        6.82 real         0.17 user         0.29 sys
+            74907648  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               13800  page reclaims
+                 125  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 534  voluntary context switches
+                8290  involuntary context switches
+          2481762978  instructions retired
+          1425099407  cycles elapsed
+            46891608  peak memory footprint

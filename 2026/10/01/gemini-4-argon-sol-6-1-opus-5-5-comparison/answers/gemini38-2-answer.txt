@@ -1,0 +1,22 @@
+{
+  "interval_code": "def merge_intervals(intervals):\n    import math\n\n    if not isinstance(intervals, (list, tuple)):\n        raise ValueError(\"intervals must be a list or tuple\")\n\n    valid = []\n    for item in intervals:\n        if not isinstance(item, (list, tuple)) or len(item) != 2:\n            raise ValueError(\"Each interval must be a list or tuple of length 2\")\n        start, end = item[0], item[1]\n        if isinstance(start, bool) or not isinstance(start, (int, float)):\n            raise ValueError(\"Endpoints must be int or float, not bool\")\n        if isinstance(end, bool) or not isinstance(end, (int, float)):\n            raise ValueError(\"Endpoints must be int or float, not bool\")\n        if not (math.isfinite(start) and math.isfinite(end)):\n            raise ValueError(\"Endpoints must be finite numbers\")\n        if start > end:\n            raise ValueError(\"start must be less than or equal to end\")\n        if start == end:\n            continue\n        valid.append([start, end])\n\n    if not valid:\n        return []\n\n    valid.sort(key=lambda x: (x[0], x[1]))\n    res = [[valid[0][0], valid[0][1]]]\n    for cur in valid[1:]:\n        last = res[-1]\n        if cur[0] < last[1]:\n            if cur[1] > last[1]:\n                last[1] = cur[1]\n        else:\n            res.append([cur[0], cur[1]])\n    return res",
+  "reconciliation": {
+    "paid_ids": [
+      "a",
+      "c",
+      "d",
+      "e"
+    ],
+    "totals_cents": {
+      "EUR": 80,
+      "JPY": 500,
+      "USD": 1650
+    }
+  },
+  "source_check": {
+    "A": "not_stated",
+    "B": "contradicted",
+    "C": "supported",
+    "D": "contradicted"
+  }
+}

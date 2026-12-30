@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-fa818714-71b1-95d0-8038-d0163ffa4850",
+  "object": "chat.completion",
+  "created": 1791899208,
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "system_fingerprint": "",
+  "choices": [
+    {
+      "index": 0,
+      "delta": {
+        "role": null,
+        "content": "",
+        "tool_calls": null,
+        "function_calls": null,
+        "reasoning_content": ""
+      },
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\n  \"rows\": [\n    {\n      \"id\": \"A-17\",\n      \"status\": \"支払済\",\n      \"count\": 3,\n      \"unit_price\": 1200\n    },\n    {\n      \"id\": \"B-08\",\n      \"status\": \"取消\",\n      \"count\": 2,\n      \"unit_price\": 980\n    },\n    {\n      \"id\": \"C-23\",\n      \"status\": \"支払済\",\n      \"count\": 7,\n      \"unit_price\": 450\n    },\n    {\n      \"id\": \"D-04\",\n      \"status\": \"未払い\",\n      \"count\": 5,\n      \"unit_price\": 620\n    },\n    {\n      \"id\": \"E-11\",\n      \"status\": \"支払済\",\n      \"count\": 4,\n      \"unit_price\": 875\n    }\n  ],\n  \"paid_total\": 10250,\n  \"largest_paid_id\": \"A-17\",\n  \"unknown_invoice_date\": null\n}\n```",
+        "tool_calls": null,
+        "function_calls": null,
+        "reasoning_content": "Based on the visual content of the image, I need to extract the table data and perform specific calculations.\n\n**1. Table Extraction:**\nThe table has four columns: ID, 状態 (Status), 個数 (Count), 単価 (Unit Price).\nThere are 5 rows of data.\n\n*   **Row 1:** ID: A-17, Status: 支払済 (Paid), Count: 3, Unit Price: 1,200\n*   **Row 2:** ID: B-08, Status: 取消 (Cancelled), Count: 2, Unit Price: 980\n*   **Row 3:** ID: C-23, Status: 支払済 (Paid), Count: 7, Unit Price: 450\n*   **Row 4:** ID: D-04, Status: 未払い (Unpaid), Count: 5, Unit Price: 620\n*   **Row 5:** ID: E-11, Status: 支払済 (Paid), Count: 4, Unit Price: 875\n\n**2. Constructing the `rows` array:**\nI will create a list of objects for each row with keys `id`, `status`, `count`, `unit_price`. Note that `unit_price` in the image has commas (e.g., \"1,200\"), but usually, numerical values are stored without formatting or as numbers. The prompt asks to transcribe. I'll keep them as numbers or strings representing the number. Let's look at the example format implied. It asks for `count` and `unit_price`. I will treat them as numbers.\n\n*   Row 1: `{\"id\": \"A-17\", \"status\": \"支払済\", \"count\": 3, \"unit_price\": 1200}`\n*   Row 2: `{\"id\": \"B-08\", \"status\": \"取消\", \"count\": 2, \"unit_price\": 980}`\n*   Row 3: `{\"id\": \"C-23\", \"status\": \"支払済\", \"count\": 7, \"unit_price\": 450}`\n*   Row 4: `{\"id\": \"D-04\", \"status\": \"未払い\", \"count\": 5, \"unit_price\": 620}`\n*   Row 5: `{\"id\": \"E-11\", \"status\": \"支払済\", \"count\": 4, \"unit_price\": 875}`\n\n**3. Calculating `paid_total`:**\nI need to sum `count * unit_price` for rows where status is \"支払済\" (Paid).\n*   Row 1 (A-17): Paid. Value = 3 * 1200 = 3600.\n*   Row 3 (C-23): Paid. Value = 7 * 450 = 3150.\n*   Row 5 (E-11): Paid. Value = 4 * 875 = 3500.\n\nTotal Sum = 3600 + 3150 + 3500\nTotal Sum = 6750 + 3500\nTotal Sum = 10250\n\n**4. Finding `largest_paid_id`:**\nI need to find the ID of the paid row with the highest total value (`count * unit_price`).\n*   A-17: 3600\n*   C-23: 3150\n*   E-11: 3500\n\nThe largest value is 3600, which corresponds to ID \"A-17\".\n\n**5. Checking `unknown_invoice_date`:**\nThe prompt asks for `null` if there is no date in the image. Looking at the image, there is no invoice date visible. There is a title \"注文の明細\" (Order Details) and some text below, but no specific date like \"2023/10/01\". So this should be `null`.\n\n**Final JSON Construction:**\n```json\n{\n  \"rows\": [\n    {\"id\": \"A-17\", \"status\": \"支払済\", \"count\": 3, \"unit_price\": 1200},\n    {\"id\": \"B-08\", \"status\": \"取消\", \"count\": 2, \"unit_price\": 980},\n    {\"id\": \"C-23\", \"status\": \"支払済\", \"count\": 7, \"unit_price\": 450},\n    {\"id\": \"D-04\", \"status\": \"未払い\", \"count\": 5, \"unit_price\": 620},\n    {\"id\": \"E-11\", \"status\": \"支払済\", \"count\": 4, \"unit_price\": 875}\n  ],\n  \"paid_total\": 10250,\n  \"largest_paid_id\": \"A-17\",\n  \"unknown_invoice_date\": null\n}\n```\nWait, let me double check the unit price transcription. The image shows \"1,200\". I will store it as an integer 1200.\nLet me double check the calculations.\n3 * 1200 = 3600. Correct.\n7 * 450 = 3150. Correct.\n4 * 875 = 3500. Correct.\nSum: 3600 + 3150 + 3500 = 10250. Correct.\nMax paid item: 3600 (A-17) vs 3150 (C-23) vs 3500 (E-11). Max is 3600 -> A-17. Correct.\n\nOne detail: \"unit_price\" in the prompt description says \"transcribe\". In the image, it's \"1,200\". I will output it as a number 1200 to be safe for calculation, or string \"1,200\"? The prompt asks for `count * unit_price` calculation later, implying numeric types. I will use integers.\n\nLet's re-read carefully: \"rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。\" -> Transcribe the full data rows.\n\"paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。\" -> Integer sum.\n\"largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。\" -> ID of max paid row.\n\"unknown_invoice_dateには、画像に日付がなければnullを入れてください。\" -> Null if no date.\n\nOkay, everything looks consistent.\n"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 748,
+    "completion_tokens": 1793,
+    "total_tokens": 2541
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<rect width="1000" height="650" fill="#fff"/>
+<g font-family="Hiragino Sans, sans-serif" fill="#172b40">
+<text x="55" y="70" font-size="32" font-weight="600">注文の明細</text>
+<text x="55" y="108" font-size="19" fill="#57687a">実験用の架空データ　金額の単位：円</text>
+<rect x="50" y="145" width="900" height="62" fill="#e2ebf4"/>
+<path d="M50 145H950V545H50ZM280 145V545M530 145V545M705 145V545M50 207H950M50 273H950M50 341H950M50 409H950M50 477H950" fill="none" stroke="#8d9cac" stroke-width="2"/>
+<g font-size="25"><text x="75" y="187">ID</text><text x="305" y="187">状態</text><text x="560" y="187">個数</text><text x="745" y="187">単価</text></g>
+<g font-size="28">
+<text x="75" y="251">E-03</text><text x="305" y="251">取消</text><text x="585" y="251">1</text><text x="745" y="251">575</text>
+<text x="75" y="319">C-03</text><text x="305" y="319">支払済</text><text x="585" y="319">8</text><text x="745" y="319">1,375</text>
+<text x="75" y="387">A-03</text><text x="305" y="387">支払済</text><text x="585" y="387">9</text><text x="745" y="387">1,625</text>
+<text x="75" y="455">B-03</text><text x="305" y="455">支払済</text><text x="585" y="455">8</text><text x="745" y="455">1,500</text>
+<text x="75" y="523">D-03</text><text x="305" y="523">支払済</text><text x="585" y="523">4</text><text x="745" y="523">1,100</text>
+</g>
+<text x="55" y="600" font-size="21">支払済の注文だけを集計対象とする。</text>
+</g></svg>

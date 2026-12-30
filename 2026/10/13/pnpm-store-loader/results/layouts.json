@@ -1,0 +1,49 @@
+{
+  "blog-astro-excluded": {
+    "manifest_entries": {
+      "workspace": 1,
+      "node": 350,
+      "cas": 134
+    }
+  },
+  "blog-native-excluded": {
+    "manifest_entries": {
+      "workspace": 1,
+      "cas": 381,
+      "node": 103
+    }
+  },
+  "native-excluded": {
+    "manifest_entries": {
+      "workspace": 1,
+      "node": 42
+    }
+  },
+  "native24-excluded": {
+    "manifest_entries": {
+      "workspace": 1,
+      "node": 42
+    }
+  },
+  "simple-excluded": {
+    "manifest_entries": {
+      "workspace": 1,
+      "cas": 1,
+      "node": 1
+    },
+    "regular_files": 8,
+    "logical_bytes": 125274
+  },
+  "simple-isolated": {
+    "regular_files": 23,
+    "logical_bytes": 28268
+  },
+  "simple-loaded": {
+    "manifest_entries": {
+      "workspace": 1,
+      "cas": 2
+    },
+    "regular_files": 8,
+    "logical_bytes": 126085
+  }
+}

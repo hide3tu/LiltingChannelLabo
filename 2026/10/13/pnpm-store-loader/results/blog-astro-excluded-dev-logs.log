@@ -1,0 +1,19 @@
+{"message":"No dev server is running.","label":"SKIP_FORMAT","level":"error"}
+        1.25 real         0.30 user         0.08 sys
+           178798592  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               13212  page reclaims
+                 267  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1009  voluntary context switches
+                1060  involuntary context switches
+            97560028  instructions retired
+            37088506  cycles elapsed
+            12747232  peak memory footprint

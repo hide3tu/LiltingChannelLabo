@@ -1,0 +1,22 @@
+{
+  "interval_code": "import math\n\ndef merge_intervals(intervals):\n    if not isinstance(intervals, (list, tuple)):\n        raise ValueError(\"intervals must be a list or tuple\")\n    valid = []\n    for item in intervals:\n        if not isinstance(item, (list, tuple)) or len(item) != 2:\n            raise ValueError(\"each interval must be a list or tuple of length 2\")\n        start, end = item\n        if isinstance(start, bool) or isinstance(end, bool):\n            raise ValueError(\"boolean values are not allowed\")\n        if not (isinstance(start, (int, float)) and isinstance(end, (int, float))):\n            raise ValueError(\"endpoints must be int or float\")\n        if not (math.isfinite(start) and math.isfinite(end)):\n            raise ValueError(\"endpoints must be finite numbers\")\n        if start > end:\n            raise ValueError(\"start must not be greater than end\")\n        if start == end:\n            continue\n        valid.append([start, end])\n    if not valid:\n        return []\n    valid.sort(key=lambda x: (x[0], x[1]))\n    merged = [valid[0]]\n    for cur in valid[1:]:\n        last = merged[-1]\n        if cur[0] < last[1]:\n            if cur[1] > last[1]:\n                last[1] = cur[1]\n        else:\n            merged.append(cur)\n    return merged",
+  "reconciliation": {
+    "paid_ids": [
+      "a",
+      "c",
+      "d",
+      "e"
+    ],
+    "totals_cents": {
+      "EUR": 80,
+      "JPY": 500,
+      "USD": 1650
+    }
+  },
+  "source_check": {
+    "A": "not_stated",
+    "B": "contradicted",
+    "C": "supported",
+    "D": "contradicted"
+  }
+}

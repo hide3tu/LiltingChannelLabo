@@ -1,0 +1,31 @@
+Progress: resolved 0, reused 0, downloaded 1, added 0
+Packages are cloned from the content-addressable store to the virtual store.
+  Content-addressable store is at: $WORK/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +2
+++
+Progress: resolved 2, reused 0, downloaded 2, added 2, done
+
+dependencies:
++ nanoid 5.1.5
++ picocolors 1.1.1
+
+Done in 715ms using pnpm v12.11.2
+        0.72 real         0.03 user         0.03 sys
+            38961152  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                4466  page reclaims
+                  20  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  47  messages sent
+                 156  messages received
+                   0  signals received
+                  30  voluntary context switches
+                 711  involuntary context switches
+           783469493  instructions retired
+           250111668  cycles elapsed
+            15581784  peak memory footprint

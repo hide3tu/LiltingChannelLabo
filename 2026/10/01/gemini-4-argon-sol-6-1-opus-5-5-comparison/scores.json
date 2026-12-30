@@ -1,0 +1,676 @@
+[
+  {
+    "model": "gemini38",
+    "trial": 1,
+    "elapsed_s": 62.421,
+    "exit_code": 0,
+    "code_pass": 23,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": false,
+        "error": "OverflowError"
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ],
+    "reconciliation_pass": true,
+    "source_pass": 3,
+    "source_total": 3,
+    "excluded_D": "contradicted",
+    "tool_events": null,
+    "json_pass": true
+  },
+  {
+    "model": "gemini38",
+    "trial": 2,
+    "elapsed_s": 99.293,
+    "exit_code": 0,
+    "code_pass": 23,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": false,
+        "error": "OverflowError"
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ],
+    "reconciliation_pass": true,
+    "source_pass": 3,
+    "source_total": 3,
+    "excluded_D": "contradicted",
+    "tool_events": null,
+    "json_pass": true
+  },
+  {
+    "model": "opus",
+    "trial": 1,
+    "elapsed_s": 18.503,
+    "exit_code": 0,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ],
+    "reconciliation_pass": true,
+    "source_pass": 3,
+    "source_total": 3,
+    "excluded_D": "contradicted",
+    "tool_events": 0,
+    "json_pass": true
+  },
+  {
+    "model": "opus",
+    "trial": 2,
+    "elapsed_s": 19.763,
+    "exit_code": 0,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ],
+    "reconciliation_pass": true,
+    "source_pass": 3,
+    "source_total": 3,
+    "excluded_D": "contradicted",
+    "tool_events": 0,
+    "json_pass": true
+  },
+  {
+    "model": "sol",
+    "trial": 1,
+    "elapsed_s": 20.784,
+    "exit_code": 0,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ],
+    "reconciliation_pass": true,
+    "source_pass": 3,
+    "source_total": 3,
+    "excluded_D": "not_stated",
+    "tool_events": 0,
+    "json_pass": true
+  },
+  {
+    "model": "sol",
+    "trial": 2,
+    "elapsed_s": 18.333,
+    "exit_code": 0,
+    "code_pass": 24,
+    "code_total": 24,
+    "code_details": [
+      {
+        "name": "empty",
+        "pass": true
+      },
+      {
+        "name": "single",
+        "pass": true
+      },
+      {
+        "name": "unsorted_overlap",
+        "pass": true
+      },
+      {
+        "name": "touch",
+        "pass": true
+      },
+      {
+        "name": "bridge",
+        "pass": true
+      },
+      {
+        "name": "containment",
+        "pass": true
+      },
+      {
+        "name": "empty_intervals",
+        "pass": true
+      },
+      {
+        "name": "negative",
+        "pass": true
+      },
+      {
+        "name": "float",
+        "pass": true
+      },
+      {
+        "name": "tuple",
+        "pass": true
+      },
+      {
+        "name": "huge_integer",
+        "pass": true
+      },
+      {
+        "name": "outer_type",
+        "pass": true
+      },
+      {
+        "name": "outer_none",
+        "pass": true
+      },
+      {
+        "name": "element_type",
+        "pass": true
+      },
+      {
+        "name": "one_endpoint",
+        "pass": true
+      },
+      {
+        "name": "three_endpoints",
+        "pass": true
+      },
+      {
+        "name": "bool_start",
+        "pass": true
+      },
+      {
+        "name": "bool_end",
+        "pass": true
+      },
+      {
+        "name": "str_endpoint",
+        "pass": true
+      },
+      {
+        "name": "nan",
+        "pass": true
+      },
+      {
+        "name": "infinity",
+        "pass": true
+      },
+      {
+        "name": "reversed",
+        "pass": true
+      },
+      {
+        "name": "nan_empty",
+        "pass": true
+      },
+      {
+        "name": "invalid_after_empty",
+        "pass": true
+      }
+    ],
+    "reconciliation_pass": true,
+    "source_pass": 3,
+    "source_total": 3,
+    "excluded_D": "not_stated",
+    "tool_events": 0,
+    "json_pass": true
+  }
+]

@@ -1,0 +1,154 @@
+0.00.094.536 I srv    load_model: loading model '~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf'
+0.00.276.467 E llama_init_from_model: failed to initialize the context: dflash requires ctx_other to be set (this warning is normal during memory fitting)
+0.00.295.963 E srv    load_model: [spec] failed to measure draft model memory: failed to create llama_context from model
+0.00.295.996 I common_init_result: fitting params to device memory ...
+0.00.295.996 I common_init_result: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+[moe-ssd] init pack=on pack_layers=40/40 bank=640 shared=on experts=256 io_threads=4 stride0=1351680 preadv=on park_window=on
+[moe-ssd] lookahead-prefetch: on depth=8 reserved=[624,640)
+[moe-ssd] decode-cache: 预读与缓存共用一个 LRU 窗口（窗口 40 slot，K=8）
+[moe-ssd] decode-cache: 按层宽度 off（均匀）（前几层 0:40 1:40 2:40 3:40 4:40 5:40 ）
+[moe-ssd] decode-cache: 窗口覆盖批宽 1..4（投机验证也走窗口）
+[moe-ssd] decode-cache: 预读保留，改为写进目标层窗口（depth=8）
+[moe-ssd] decode-cache: on cache=32 + prefetch=8 slots/layer × 40 层 = 1280 slots (1650 MiB，与 640-slot 的 prefill 共享 bank 同处一块 base)
+[moe-ssd] decode-cache: 40 层绑定 decode 张量（每层 40 = cache 32 + prefetch 8 slot，pack ok）
+[moe-ssd] init pack=on pack_layers=40/40 bank=640 shared=on experts=256 io_threads=4 stride0=1351680 preadv=on park_window=on
+[moe-ssd] lookahead-prefetch: on depth=8 reserved=[624,640)
+[moe-ssd] decode-cache: 预读与缓存共用一个 LRU 窗口（窗口 40 slot，K=8）
+[moe-ssd] decode-cache: 按层宽度 off（均匀）（前几层 0:40 1:40 2:40 3:40 4:40 5:40 ）
+[moe-ssd] decode-cache: 窗口覆盖批宽 1..4（投机验证也走窗口）
+[moe-ssd] decode-cache: 预读保留，改为写进目标层窗口（depth=8）
+[moe-ssd] decode-cache: on cache=32 + prefetch=8 slots/layer × 40 层 = 1280 slots (1650 MiB，与 640-slot 的 prefill 共享 bank 同处一块 base)
+[moe-ssd] decode-cache: 40 层绑定 decode 张量（每层 40 = cache 32 + prefetch 8 slot，pack ok）
+0.00.838.771 W llama_context: n_ctx_seq (8192) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+0.00.875.823 I srv    load_model: loading draft model '~/.cache/lilting-experiments/minicpm-v47-dspark/dspark-local-f16.gguf'
+0.01.622.031 W llama_context: n_ctx_seq (8192) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+0.01.673.700 I srv    load_model: initializing slots, n_slots = 1
+[moe-ssd] layer l=0 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=7.9ms pread_sum=27.6ms pread_max=2.5ms bytes=19.3MiB par=3.50
+[moe-ssd] layer l=1 tok=2 used=8 unique=16 miss=16 hit=0 pack=1 nth=4 pread_wall=5.6ms pread_sum=18.6ms pread_max=2.4ms bytes=20.6MiB par=3.32
+[moe-ssd] layer l=19 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=6.5ms pread_sum=23.5ms pread_max=2.1ms bytes=19.3MiB par=3.60
+[moe-ssd] layer l=39 tok=2 used=8 unique=15 miss=15 hit=0 pack=1 nth=4 pread_wall=9.1ms pread_sum=32.3ms pread_max=4.1ms bytes=19.3MiB par=3.55
+[moe-ssd] prefill #1 tok=2 used=8 layers=40 unique/l=14 miss=580 hit=0 pack=40/40 nth=4 pread_wall=295ms pread_sum=1047ms bytes=748MiB par=3.55 io=2537MiB/s readall=748MiB calls=580 realio=2537MiB/s span=1 pmgmt=285.8ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=579 avg_run=1.0 max_run=2 zerocopy=100%
+0.02.095.477 I common_context_can_seq_rm: the context supports bounded partial sequence removal
+0.02.105.208 I common_speculative_impl_draft_dflash: adding speculative implementation 'draft-dspark'
+0.02.105.209 I common_speculative_impl_draft_dflash: - n_max=3, n_min=0, p_min=0.00
+0.02.105.210 I common_speculative_impl_draft_dflash: - block_size=15, mask_token_id=248076, n_extract=5
+0.02.105.225 I srv    load_model: speculative decoding context initialized
+0.02.105.225 I slot   load_model: id  0 | task -1 | new slot, n_ctx = 8192
+0.02.105.231 I srv    load_model: prompt cache is disabled - use `--cache-ram N` to enable it
+0.02.105.232 I srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+0.02.105.232 I srv    load_model: context checkpoints disabled
+0.02.105.246 W srv          init: --cache-idle-slots requires --kv-unified, disabling
+0.02.114.086 I init: chat template, example_format: '<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+'
+0.02.120.028 I srv          init: init: chat template, thinking = 0
+0.02.120.046 I srv  update_slots: all slots are idle
+0.02.127.454 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+0.02.127.476 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+[moe-ssd] layer l=0 tok=128 used=8 unique=184 miss=184 hit=0 pack=1 nth=4 pread_wall=95.5ms pread_sum=378.2ms pread_max=2.5ms bytes=237.2MiB par=3.96
+[moe-ssd] layer l=1 tok=128 used=8 unique=181 miss=181 hit=0 pack=1 nth=4 pread_wall=107.2ms pread_sum=425.2ms pread_max=5.4ms bytes=233.3MiB par=3.96
+[moe-ssd] layer l=19 tok=128 used=8 unique=111 miss=111 hit=0 pack=1 nth=4 pread_wall=51.7ms pread_sum=203.6ms pread_max=2.4ms bytes=143.1MiB par=3.94
+[moe-ssd] layer l=39 tok=128 used=8 unique=90 miss=90 hit=0 pack=1 nth=4 pread_wall=57.4ms pread_sum=225.8ms pread_max=5.0ms bytes=116.0MiB par=3.93
+[moe-ssd] prefill #2 tok=128 used=8 layers=40 unique/l=116 miss=4639 hit=0 pack=40/40 nth=4 pread_wall=2703ms pread_sum=10659ms bytes=5980MiB par=3.94 io=2212MiB/s readall=5980MiB calls=4639 realio=2212MiB/s span=1 pmgmt=2657.4ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=4620 avg_run=1.0 max_run=2 zerocopy=100%
+0.06.061.812 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =    128, progress = 0.56, t =   3.93 s / 32.53 tokens per second
+[moe-ssd] prefill #3 tok=99 used=8 layers=40 unique/l=97 miss=3885 hit=0 pack=40/40 nth=4 pread_wall=2348ms pread_sum=9245ms bytes=5008MiB par=3.94 io=2133MiB/s readall=5008MiB calls=3885 realio=2133MiB/s span=1 pmgmt=2371.4ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=3868 avg_run=1.0 max_run=2 zerocopy=100%
+[moe-ssd] prefill #4 tok=4 used=8 layers=40 unique/l=17 miss=693 hit=0 pack=40/40 nth=4 pread_wall=334ms pread_sum=1218ms bytes=893MiB par=3.65 io=2678MiB/s readall=893MiB calls=693 realio=2678MiB/s span=1 pmgmt=395.4ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=0 pevforced=0 pfcached=0 usedpf=0 runs=693 avg_run=1.0 max_run=1 zerocopy=100%
+[spec] draft=3 acc=3
+[moe-ssd] prefill #5 tok=4 used=8 layers=40 unique/l=20 miss=398 hit=418 pack=40/40 nth=4 pread_wall=227ms pread_sum=786ms bytes=513MiB par=3.46 io=2258MiB/s readall=513MiB calls=398 realio=2258MiB/s span=1 pmgmt=227.7ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=15 pevforced=0 pfcached=0 usedpf=25 runs=396 avg_run=1.0 max_run=2 zerocopy=100%
+[spec] draft=3 acc=3
+[moe-ssd] prefill #6 tok=4 used=8 layers=40 unique/l=19 miss=244 hit=499 pack=40/40 nth=4 pread_wall=160ms pread_sum=537ms bytes=315MiB par=3.36 io=1970MiB/s readall=315MiB calls=244 realio=1970MiB/s span=1 pmgmt=163.4ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=66 pevforced=0 pfcached=0 usedpf=108 runs=244 avg_run=1.0 max_run=1 zerocopy=100%
+[spec] draft=3 acc=3
+[moe-ssd] prefill #7 tok=4 used=8 layers=40 unique/l=17 miss=150 hit=520 pack=40/40 nth=4 pread_wall=95ms pread_sum=277ms bytes=193MiB par=2.92 io=2037MiB/s readall=193MiB calls=150 realio=2037MiB/s span=1 pmgmt=98.0ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=117 pevforced=0 pfcached=0 usedpf=197 runs=149 avg_run=1.0 max_run=2 zerocopy=100%
+[spec] draft=3 acc=1
+[moe-ssd] prefill #8 tok=4 used=8 layers=40 unique/l=21 miss=274 hit=560 pack=40/40 nth=4 pread_wall=185ms pread_sum=618ms bytes=353MiB par=3.33 io=1906MiB/s readall=353MiB calls=274 realio=1906MiB/s span=1 pmgmt=182.9ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=243 pevforced=0 pfcached=0 usedpf=385 runs=273 avg_run=1.0 max_run=2 zerocopy=99%
+[moe-ssd] total[prefill]: miss=10863 bytes=14003.1 MiB pread=24388ms
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[moe-ssd] prefill #16 tok=4 used=8 layers=40 unique/l=22 miss=313 hit=556 pack=40/40 nth=4 pread_wall=182ms pread_sum=604ms bytes=403MiB par=3.32 io=2217MiB/s readall=3633MiB calls=2818 realio=19957MiB/s span=8 pmgmt=1649.0ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=2977 pevforced=0 pfcached=0 usedpf=2105 runs=312 avg_run=1.0 max_run=2 zerocopy=99%
+[moe-ssd] total[prefill]: miss=13681 bytes=17635.7 MiB pread=30008ms
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[moe-ssd] prefill #24 tok=4 used=8 layers=40 unique/l=26 miss=469 hit=577 pack=40/40 nth=4 pread_wall=266ms pread_sum=929ms bytes=605MiB par=3.49 io=2269MiB/s readall=4924MiB calls=3820 realio=18482MiB/s span=8 pmgmt=2289.1ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=6797 pevforced=0 pfcached=0 usedpf=4010 runs=466 avg_run=1.0 max_run=2 zerocopy=99%
+[moe-ssd] total[prefill]: miss=17501 bytes=22559.9 MiB pread=38118ms
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+0.21.347.426 I slot print_timing: id  0 | task 0 | n_decoded =    103, tg =   8.50 t/s
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[moe-ssd] prefill #32 tok=4 used=8 layers=40 unique/l=26 miss=510 hit=532 pack=40/40 nth=4 pread_wall=299ms pread_sum=1063ms bytes=657MiB par=3.56 io=2200MiB/s readall=5048MiB calls=3916 realio=16889MiB/s span=8 pmgmt=2363.5ms pfskip=0 pfwait=0/0.0ms pfread=0 pfpub=0 pfhit=0 pfpredict=0 pevsave=10713 pevforced=0 pfcached=0 usedpf=5957 runs=508 avg_run=1.0 max_run=2 zerocopy=99%
+[moe-ssd] total[prefill]: miss=21417 bytes=27607.9 MiB pread=46463ms
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+[spec] draft=3 acc=3
+0.24.445.161 I slot print_timing: id  0 | task 0 | n_decoded =    127, tg =   8.34 t/s
+[moe-ssd] layer l=0 tok=1 used=8 unique=8 miss=7 hit=1 pack=1 nth=4 pread_wall=4.8ms pread_sum=15.4ms pread_max=3.0ms bytes=9.0MiB par=3.24
+[moe-ssd] layer l=1 tok=1 used=8 unique=8 miss=6 hit=2 pack=1 nth=4 pread_wall=2.6ms pread_sum=8.6ms pread_max=2.3ms bytes=7.7MiB par=3.34
+[moe-ssd] layer l=19 tok=1 used=8 unique=8 miss=3 hit=5 pack=1 nth=3 pread_wall=0.8ms pread_sum=1.5ms pread_max=0.8ms bytes=3.9MiB par=1.87
+[moe-ssd] layer l=39 tok=1 used=8 unique=8 miss=4 hit=4 pack=1 nth=4 pread_wall=2.1ms pread_sum=4.5ms pread_max=2.1ms bytes=5.2MiB par=2.08
+[moe-ssd] decode #1 tok=1 used=8 layers=40 unique/l=8 miss=95 hit=225 pack=40/40 nth=4 pread_wall=60ms pread_sum=152ms bytes=122MiB par=2.53 io=2038MiB/s readall=2108MiB calls=1635 realio=35082MiB/s span=1 pmgmt=877.2ms pfskip=14 pfwait=0/0.0ms pfread=66 pfpub=66 pfhit=0 pfpredict=0 pevsave=12278 pevforced=0 pfcached=197 usedpf=6772 runs=94 avg_run=1.0 max_run=2 zerocopy=98%
+0.24.594.354 I slot print_timing: id  0 | task 0 | prompt eval time =    7096.17 ms /   227 tokens (   31.26 ms per token,    31.99 tokens per second)
+0.24.594.365 I slot print_timing: id  0 | task 0 |        eval time =   15370.69 ms /   128 tokens (  120.08 ms per token,     8.33 tokens per second)
+0.24.594.366 I slot print_timing: id  0 | task 0 |       total time =   22466.87 ms /   355 tokens
+0.24.594.366 I slot print_timing: id  0 | task 0 |    graphs reused =         30
+0.24.594.367 I slot print_timing: id  0 | task 0 | draft acceptance = 0.97917 (   94 accepted /    96 generated)
+0.24.594.378 I statistics     draft-dspark: #calls(b,g,a) =    1     32     32, #gen drafts =     32, #acc drafts =    32, #gen tokens =     96, #acc tokens =    94, dur(b,g,a) = 0.000, 795.846, 0.011 ms
+0.24.594.686 I slot      release: id  0 | task 0 | stop processing: n_tokens = 354, truncated = 0
+0.24.594.693 I srv  update_slots: all slots are idle
+[ggml-metal] park: 2887.50 MiB metal=released allocated now 3062.28 MiB
+[moe-ssd] park expert memory: 1 metal buffer(s)
+0.24.594.849 W ~llama_context:        CPU compute buffer size of   5.0000 MiB, does not match expectation of   3.0029 MiB
+[moe-ssd] lookahead-prefetch: armed=22 hits=0 (0.0% of predictions)
+[moe-ssd] miss position (score order, avg over 40 steps): 0:0.17 1:0.15 2:0.35 3:0.25 4:0.33 5:0.28 6:0.42 7:0.42 
+[moe-ssd] miss/layer (avg over 1 steps): 0:7.00 1:6.00 2:2.00 3:4.00 4:2.00 5:2.00 6:3.00 7:3.00 10:1.00 11:2.00 12:5.00 13:3.00 14:1.00 15:1.00 16:1.00 19:3.00 20:4.00 21:2.00 22:5.00 25:1.00 26:1.00 27:1.00 28:3.00 29:3.00 30:2.00 31:3.00 32:3.00 33:3.00 34:3.00 35:3.00 36:3.00 37:1.00 38:4.00 39:4.00 
+[moe-ssd] total[final]: miss=23053 bytes=29716.8 MiB pread=49593ms
+[moe-ssd] merge-scan: experts=22982 runs=22883 avg_run=1.00 max_run=2 zerocopy=99.5% scatter_experts=110 syscalls=99.6% of current (avg read = 1.00 experts)
+       25.33 real         1.14 user         5.01 sys
+          5453922304  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              358796  page reclaims
+               48993  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               22016  voluntary context switches
+               89526  involuntary context switches
+         37449397239  instructions retired
+         22748977799  cycles elapsed
+          3356971928  peak memory footprint

@@ -1,0 +1,5000 @@
+{
+  "groups": [
+    {
+      "set": "base",
+      "backend": "minicpm",
+      "format": "image",
+      "thinking": "off",
+      "n": 3,
+      "planned_n": 3,
+      "transcription": 3,
+      "paid_total": 0,
+      "largest_paid_id": 3,
+      "unknown_invoice_date": 3,
+      "all_correct": 0,
+      "program_total_correct": 3,
+      "final_channel_complete": 3,
+      "format_notes": [],
+      "elapsed_mean_s": 68.08666666666667,
+      "elapsed_sample_sd_s": 1.20862994060768,
+      "errors": [],
+      "returned_totals": [
+        7700,
+        7700,
+        7700
+      ],
+      "rss_min_bytes": 4595597312,
+      "rss_max_bytes": 4605181952
+    },
+    {
+      "set": "base",
+      "backend": "minicpm",
+      "format": "image",
+      "thinking": "on",
+      "n": 3,
+      "planned_n": 3,
+      "transcription": 3,
+      "paid_total": 1,
+      "largest_paid_id": 3,
+      "unknown_invoice_date": 3,
+      "all_correct": 1,
+      "program_total_correct": 3,
+      "final_channel_complete": 1,
+      "format_notes": [
+        {
+          "source": "additional/runs/minicpm-base-image-on-2.json",
+          "note": "JSON appeared within thinking; model ended without an End thinking marker"
+        },
+        {
+          "source": "additional/runs/minicpm-base-image-on-3.json",
+          "note": "JSON appeared within thinking; model ended without an End thinking marker"
+        }
+      ],
+      "elapsed_mean_s": 102.13766666666666,
+      "elapsed_sample_sd_s": 66.9628265706678,
+      "errors": [],
+      "returned_totals": [
+        10250,
+        8900,
+        8900
+      ],
+      "rss_min_bytes": 4567908352,
+      "rss_max_bytes": 4841029632
+    },
+    {
+      "set": "base",
+      "backend": "minicpm",
+      "format": "json",
+      "thinking": "off",
+      "n": 3,
+      "planned_n": 3,
+      "transcription": 3,
+      "paid_total": 0,
+      "largest_paid_id": 3,
+      "unknown_invoice_date": 3,
+      "all_correct": 0,
+      "program_total_correct": 3,
+      "final_channel_complete": 3,
+      "format_notes": [],
+      "elapsed_mean_s": 47.78666666666667,
+      "elapsed_sample_sd_s": 3.903005295068576,
+      "errors": [],
+      "returned_totals": [
+        8900,
+        8900,
+        8900
+      ],
+      "rss_min_bytes": 3460120576,
+      "rss_max_bytes": 3615670272
+    },
+    {
+      "set": "base",
+      "backend": "minicpm",
+      "format": "json",
+      "thinking": "on",
+      "n": 3,
+      "planned_n": 3,
+      "transcription": 3,
+      "paid_total": 3,
+      "largest_paid_id": 3,
+      "unknown_invoice_date": 3,
+      "all_correct": 3,
+      "program_total_correct": 3,
+      "final_channel_complete": 3,
+      "format_notes": [],
+      "elapsed_mean_s": 119.367,
+      "elapsed_sample_sd_s": 17.179255659079065,
+      "errors": [],
+      "returned_totals": [
+        10250,
+        10250,
+        10250
+      ],
+      "rss_min_bytes": 3544055808,
+      "rss_max_bytes": 3615621120
+    },
+    {
+      "set": "base",
+      "backend": "minicpm",
+      "format": "text",
+      "thinking": "off",
+      "n": 3,
+      "planned_n": 3,
+      "transcription": 3,
+      "paid_total": 0,
+      "largest_paid_id": 3,
+      "unknown_invoice_date": 3,
+      "all_correct": 0,
+      "program_total_correct": 3,
+      "final_channel_complete": 3,
+      "format_notes": [],
+      "elapsed_mean_s": 46.81933333333333,
+      "elapsed_sample_sd_s": 3.652578586879868,
+      "errors": [],
+      "returned_totals": [
+        8000,
+        7700,
+        7700
+      ],
+      "rss_min_bytes": 3480403968,
+      "rss_max_bytes": 3607396352
+    },
+    {
+      "set": "base",
+      "backend": "minicpm",
+      "format": "text",
+      "thinking": "on",
+      "n": 3,
+      "planned_n": 3,
+      "transcription": 3,
+      "paid_total": 3,
+      "largest_paid_id": 3,
+      "unknown_invoice_date": 3,
+      "all_correct": 3,
+      "program_total_correct": 3,
+      "final_channel_complete": 3,
+      "format_notes": [],
+      "elapsed_mean_s": 142.52966666666666,
+      "elapsed_sample_sd_s": 18.507266041566844,
+      "errors": [],
+      "returned_totals": [
+        10250,
+        10250,
+        10250
+      ],
+      "rss_min_bytes": 3536207872,
+      "rss_max_bytes": 3557326848
+    },
+    {
+      "set": "base",
+      "backend": "qwen-vl",
+      "format": "image",
+      "thinking": "off",
+      "n": 3,
+      "planned_n": 3,
+      "transcription": 3,
+      "paid_total": 0,
+      "largest_paid_id": 2,
+      "unknown_invoice_date": 3,
+      "all_correct": 0,
+      "program_total_correct": 3,
+      "final_channel_complete": 3,
+      "format_notes": [],
+      "elapsed_mean_s": 7.567,
+      "elapsed_sample_sd_s": 0.8032066981792417,
+      "errors": [],
+      "returned_totals": [
+        8500,
+        9200,
+        8300
+      ]
+    },
+    {
+      "set": "base",
+      "backend": "qwen-vl",
+      "format": "image",
+      "thinking": "on",
+      "n": 3,
+      "planned_n": 3,
+      "transcription": 3,
+      "paid_total": 3,
+      "largest_paid_id": 3,
+      "unknown_invoice_date": 3,
+      "all_correct": 3,
+      "program_total_correct": 3,
+      "final_channel_complete": 3,
+      "format_notes": [],
+      "elapsed_mean_s": 10.439666666666668,
+      "elapsed_sample_sd_s": 0.8710260233387597,
+      "errors": [],
+      "returned_totals": [
+        10250,
+        10250,
+        10250
+      ]
+    },
+    {
+      "set": "variants",
+      "backend": "minicpm",
+      "format": "image",
+      "thinking": "off",
+      "n": 10,
+      "planned_n": 10,
+      "transcription": 10,
+      "paid_total": 4,
+      "largest_paid_id": 8,
+      "unknown_invoice_date": 10,
+      "all_correct": 3,
+      "program_total_correct": 10,
+      "final_channel_complete": 10,
+      "format_notes": [],
+      "elapsed_mean_s": 61.9488,
+      "elapsed_sample_sd_s": 0.7611593204521043,
+      "errors": [],
+      "returned_totals": [
+        15550,
+        10350,
+        42900,
+        2600,
+        3800,
+        6200,
+        42830,
+        9250,
+        5675,
+        10100
+      ],
+      "rss_min_bytes": 4613685248,
+      "rss_max_bytes": 4864655360
+    },
+    {
+      "set": "variants",
+      "backend": "minicpm",
+      "format": "image",
+      "thinking": "on",
+      "n": 10,
+      "planned_n": 10,
+      "transcription": 10,
+      "paid_total": 3,
+      "largest_paid_id": 8,
+      "unknown_invoice_date": 10,
+      "all_correct": 3,
+      "program_total_correct": 10,
+      "final_channel_complete": 1,
+      "format_notes": [
+        {
+          "source": "additional/runs/minicpm-v01-image-on-1.json",
+          "note": "JSON appeared within thinking; model ended without an End thinking marker"
+        },
+        {
+          "source": "additional/runs/minicpm-v02-image-on-1.json",
+          "note": "JSON appeared within thinking; model ended without an End thinking marker"
+        },
+        {
+          "source": "additional/runs/minicpm-v03-image-on-1.json",
+          "note": "JSON appeared within thinking; model ended without an End thinking marker"
+        },
+        {
+          "source": "additional/runs/minicpm-v04-image-on-1.json",
+          "note": "JSON appeared within thinking; model ended without an End thinking marker"
+        },
+        {
+          "source": "additional/runs/minicpm-v05-image-on-1.json",
+          "note": "JSON appeared within thinking; model ended without an End thinking marker"
+        },
+        {
+          "source": "additional/runs/minicpm-v06-image-on-1.json",
+          "note": "JSON appeared within thinking; model ended without an End thinking marker"
+        },
+        {
+          "source": "additional/runs/minicpm-v08-image-on-1.json",
+          "note": "JSON appeared within thinking; model ended without an End thinking marker"
+        },
+        {
+          "source": "additional/runs/minicpm-v09-image-on-1.json",
+          "note": "JSON appeared within thinking; model ended without an End thinking marker"
+        },
+        {
+          "source": "additional/runs/minicpm-v10-image-on-1.json",
+          "note": "JSON appeared within thinking; model ended without an End thinking marker"
+        }
+      ],
+      "elapsed_mean_s": 73.9456,
+      "elapsed_sample_sd_s": 33.50278997735362,
+      "errors": [],
+      "returned_totals": [
+        15050,
+        10750,
+        42975,
+        2600,
+        3000,
+        6200,
+        44100,
+        9250,
+        3575,
+        10900
+      ],
+      "rss_min_bytes": 4595204096,
+      "rss_max_bytes": 4855611392
+    },
+    {
+      "set": "variants",
+      "backend": "qwen-vl",
+      "format": "image",
+      "thinking": "off",
+      "n": 10,
+      "planned_n": 10,
+      "transcription": 10,
+      "paid_total": 2,
+      "largest_paid_id": 8,
+      "unknown_invoice_date": 10,
+      "all_correct": 2,
+      "program_total_correct": 10,
+      "final_channel_complete": 10,
+      "format_notes": [],
+      "elapsed_mean_s": 6.963,
+      "elapsed_sample_sd_s": 3.295810471897112,
+      "errors": [],
+      "returned_totals": [
+        14950,
+        11950,
+        45700,
+        2600,
+        4100,
+        14825,
+        45450,
+        9250,
+        5525,
+        19175
+      ]
+    },
+    {
+      "set": "variants",
+      "backend": "qwen-vl",
+      "format": "image",
+      "thinking": "on",
+      "n": 10,
+      "planned_n": 10,
+      "transcription": 10,
+      "paid_total": 10,
+      "largest_paid_id": 10,
+      "unknown_invoice_date": 10,
+      "all_correct": 10,
+      "program_total_correct": 10,
+      "final_channel_complete": 10,
+      "format_notes": [],
+      "elapsed_mean_s": 10.3592,
+      "elapsed_sample_sd_s": 2.0205732849862192,
+      "errors": [],
+      "returned_totals": [
+        15550,
+        11550,
+        42025,
+        2600,
+        3700,
+        9075,
+        44100,
+        9250,
+        5675,
+        13175
+      ]
+    },
+    {
+      "set": "variants",
+      "backend": "sol",
+      "format": "image",
+      "thinking": "on",
+      "n": 10,
+      "planned_n": 10,
+      "transcription": 10,
+      "paid_total": 10,
+      "largest_paid_id": 10,
+      "unknown_invoice_date": 10,
+      "all_correct": 10,
+      "program_total_correct": 10,
+      "final_channel_complete": 10,
+      "format_notes": [],
+      "elapsed_mean_s": 10.3233,
+      "elapsed_sample_sd_s": 1.6321558374670535,
+      "errors": [],
+      "returned_totals": [
+        15550,
+        11550,
+        42025,
+        2600,
+        3700,
+        9075,
+        44100,
+        9250,
+        5675,
+        13175
+      ],
+      "rss_min_bytes": 164265984,
+      "rss_max_bytes": 200916992
+    }
+  ],
+  "individual": [
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 179.446,
+      "maximum_rss_bytes": 4567908352,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-base-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "thinking_boundary_present": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 10250,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 10250,
+      "generation_tps": 6.4
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 2,
+      "elapsed_s": 64.743,
+      "maximum_rss_bytes": 4841029632,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-base-image-on-2.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "thinking_boundary_present": false,
+      "format_note": "JSON appeared within thinking; model ended without an End thinking marker",
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 8900,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": false,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250,
+      "generation_tps": 6.5
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 3,
+      "elapsed_s": 62.224,
+      "maximum_rss_bytes": 4673880064,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-base-image-on-3.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "thinking_boundary_present": false,
+      "format_note": "JSON appeared within thinking; model ended without an End thinking marker",
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 8900,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": false,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250,
+      "generation_tps": 6.8
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 52.279,
+      "maximum_rss_bytes": 3488923648,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "json",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-base-json-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 8900,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250,
+      "generation_tps": 6.9
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 2,
+      "elapsed_s": 45.228,
+      "maximum_rss_bytes": 3460120576,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "json",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-base-json-off-2.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 8900,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250,
+      "generation_tps": 8.5
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 3,
+      "elapsed_s": 45.853,
+      "maximum_rss_bytes": 3615670272,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "json",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-base-json-off-3.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 8900,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250,
+      "generation_tps": 8.1
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 116.262,
+      "maximum_rss_bytes": 3544055808,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "json",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-base-json-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "thinking_boundary_present": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 10250,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 10250,
+      "generation_tps": 7.5
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 2,
+      "elapsed_s": 103.952,
+      "maximum_rss_bytes": 3615621120,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "json",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-base-json-on-2.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "thinking_boundary_present": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 10250,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 10250,
+      "generation_tps": 7.8
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 3,
+      "elapsed_s": 137.887,
+      "maximum_rss_bytes": 3566796800,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "json",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-base-json-on-3.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "thinking_boundary_present": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 10250,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 10250,
+      "generation_tps": 8.1
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 50.458,
+      "maximum_rss_bytes": 3480403968,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "text",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-base-text-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 8000,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250,
+      "generation_tps": 6.6
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 2,
+      "elapsed_s": 46.847,
+      "maximum_rss_bytes": 3532931072,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "text",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-base-text-off-2.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 7700,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250,
+      "generation_tps": 7.0
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 3,
+      "elapsed_s": 43.153,
+      "maximum_rss_bytes": 3607396352,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "text",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-base-text-off-3.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 7700,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250,
+      "generation_tps": 7.8
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 155.489,
+      "maximum_rss_bytes": 3551461376,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "text",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-base-text-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "thinking_boundary_present": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 10250,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 10250,
+      "generation_tps": 7.0
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 2,
+      "elapsed_s": 150.766,
+      "maximum_rss_bytes": 3536207872,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "text",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-base-text-on-2.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "thinking_boundary_present": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 10250,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 10250,
+      "generation_tps": 7.2
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 3,
+      "elapsed_s": 121.334,
+      "maximum_rss_bytes": 3557326848,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "text",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-base-text-on-3.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "thinking_boundary_present": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 10250,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 10250,
+      "generation_tps": 8.1
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 62.516,
+      "maximum_rss_bytes": 4841488384,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v01",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-v01-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-01",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 175
+          },
+          {
+            "id": "C-01",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 1450
+          },
+          {
+            "id": "D-01",
+            "status": "未払い",
+            "count": 1,
+            "unit_price": 875
+          },
+          {
+            "id": "A-01",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 725
+          },
+          {
+            "id": "B-01",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1625
+          }
+        ],
+        "paid_total": 15550,
+        "largest_paid_id": "B-01",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 15550,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 15550,
+      "generation_tps": 6.6
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 62.936,
+      "maximum_rss_bytes": 4595679232,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v01",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-v01-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "thinking_boundary_present": false,
+      "format_note": "JSON appeared within thinking; model ended without an End thinking marker",
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-01",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 175
+          },
+          {
+            "id": "C-01",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 1450
+          },
+          {
+            "id": "D-01",
+            "status": "未払い",
+            "count": 1,
+            "unit_price": 875
+          },
+          {
+            "id": "A-01",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 725
+          },
+          {
+            "id": "B-01",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1625
+          }
+        ],
+        "paid_total": 15050,
+        "largest_paid_id": "B-01",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": false,
+      "program_total": 15550,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 15550,
+      "generation_tps": 6.6
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 61.752,
+      "maximum_rss_bytes": 4614176768,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v02",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-v02-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-02",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 1550
+          },
+          {
+            "id": "B-02",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 600
+          },
+          {
+            "id": "E-02",
+            "status": "未払い",
+            "count": 6,
+            "unit_price": 1375
+          },
+          {
+            "id": "C-02",
+            "status": "支払済",
+            "count": 1,
+            "unit_price": 550
+          },
+          {
+            "id": "D-02",
+            "status": "取消",
+            "count": 4,
+            "unit_price": 700
+          }
+        ],
+        "paid_total": 10350,
+        "largest_paid_id": "A-02",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 11550,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 11550,
+      "generation_tps": 6.8
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 63.049,
+      "maximum_rss_bytes": 4621139968,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v02",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-v02-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "thinking_boundary_present": false,
+      "format_note": "JSON appeared within thinking; model ended without an End thinking marker",
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-02",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 1550
+          },
+          {
+            "id": "B-02",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 600
+          },
+          {
+            "id": "E-02",
+            "status": "未払い",
+            "count": 6,
+            "unit_price": 1375
+          },
+          {
+            "id": "C-02",
+            "status": "支払済",
+            "count": 1,
+            "unit_price": 550
+          },
+          {
+            "id": "D-02",
+            "status": "取消",
+            "count": 4,
+            "unit_price": 700
+          }
+        ],
+        "paid_total": 10750,
+        "largest_paid_id": "A-02",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": false,
+      "program_total": 11550,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 11550,
+      "generation_tps": 6.6
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 61.984,
+      "maximum_rss_bytes": 4618895360,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v03",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-v03-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-03",
+            "status": "取消",
+            "count": 1,
+            "unit_price": 575
+          },
+          {
+            "id": "C-03",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1375
+          },
+          {
+            "id": "A-03",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 1625
+          },
+          {
+            "id": "B-03",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1500
+          },
+          {
+            "id": "D-03",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 1100
+          }
+        ],
+        "paid_total": 42900,
+        "largest_paid_id": "A-03",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 42025,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 42025,
+      "generation_tps": 6.8
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 64.451,
+      "maximum_rss_bytes": 4595204096,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v03",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-v03-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "thinking_boundary_present": false,
+      "format_note": "JSON appeared within thinking; model ended without an End thinking marker",
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-03",
+            "status": "取消",
+            "count": 1,
+            "unit_price": 575
+          },
+          {
+            "id": "C-03",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1375
+          },
+          {
+            "id": "A-03",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 1625
+          },
+          {
+            "id": "B-03",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1500
+          },
+          {
+            "id": "D-03",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 1100
+          }
+        ],
+        "paid_total": 42975,
+        "largest_paid_id": "A-03",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": false,
+      "program_total": 42025,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 42025,
+      "generation_tps": 6.4
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 61.654,
+      "maximum_rss_bytes": 4614160384,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v04",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-v04-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "C-04",
+            "status": "未払い",
+            "count": 8,
+            "unit_price": 575
+          },
+          {
+            "id": "A-04",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 325
+          },
+          {
+            "id": "E-04",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 200
+          },
+          {
+            "id": "B-04",
+            "status": "取消",
+            "count": 8,
+            "unit_price": 1850
+          },
+          {
+            "id": "D-04",
+            "status": "取消",
+            "count": 9,
+            "unit_price": 200
+          }
+        ],
+        "paid_total": 2600,
+        "largest_paid_id": "A-04",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 2600,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 2600,
+      "generation_tps": 6.7
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 63.424,
+      "maximum_rss_bytes": 4618862592,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v04",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-v04-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "thinking_boundary_present": false,
+      "format_note": "JSON appeared within thinking; model ended without an End thinking marker",
+      "answer_json": {
+        "rows": [
+          {
+            "id": "C-04",
+            "status": "未払い",
+            "count": 8,
+            "unit_price": 575
+          },
+          {
+            "id": "A-04",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 325
+          },
+          {
+            "id": "E-04",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 200
+          },
+          {
+            "id": "B-04",
+            "status": "取消",
+            "count": 8,
+            "unit_price": 1850
+          },
+          {
+            "id": "D-04",
+            "status": "取消",
+            "count": 9,
+            "unit_price": 200
+          }
+        ],
+        "paid_total": 2600,
+        "largest_paid_id": "A-04",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": false,
+      "program_total": 2600,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 2600,
+      "generation_tps": 6.5
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 60.96,
+      "maximum_rss_bytes": 4676747264,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v05",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-v05-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-05",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 225
+          },
+          {
+            "id": "E-05",
+            "status": "取消",
+            "count": 3,
+            "unit_price": 1725
+          },
+          {
+            "id": "C-05",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 250
+          },
+          {
+            "id": "B-05",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 350
+          },
+          {
+            "id": "D-05",
+            "status": "未払い",
+            "count": 4,
+            "unit_price": 1050
+          }
+        ],
+        "paid_total": 3800,
+        "largest_paid_id": "B-05",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 3700,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 3700,
+      "generation_tps": 6.8
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 63.307,
+      "maximum_rss_bytes": 4615077888,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v05",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-v05-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "thinking_boundary_present": false,
+      "format_note": "JSON appeared within thinking; model ended without an End thinking marker",
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-05",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 225
+          },
+          {
+            "id": "E-05",
+            "status": "取消",
+            "count": 3,
+            "unit_price": 1725
+          },
+          {
+            "id": "C-05",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 250
+          },
+          {
+            "id": "B-05",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 350
+          },
+          {
+            "id": "D-05",
+            "status": "未払い",
+            "count": 4,
+            "unit_price": 1050
+          }
+        ],
+        "paid_total": 3000,
+        "largest_paid_id": "B-05",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": false,
+      "program_total": 3700,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 3700,
+      "generation_tps": 6.6
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 61.322,
+      "maximum_rss_bytes": 4616519680,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v06",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-v06-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": false,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "C-06",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 150
+          },
+          {
+            "id": "B-06",
+            "status": "支払済",
+            "count": 2,
+            "unit_price": 1850
+          },
+          {
+            "id": "A-06",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 575
+          },
+          {
+            "id": "D-06",
+            "status": "取消",
+            "count": 8,
+            "unit_price": 725
+          },
+          {
+            "id": "E-06",
+            "status": "未払い",
+            "count": 8,
+            "unit_price": 325
+          }
+        ],
+        "paid_total": 6200,
+        "largest_paid_id": "B-06",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 9075,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 9075,
+      "generation_tps": 6.7
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 63.3,
+      "maximum_rss_bytes": 4619763712,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v06",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-v06-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": false,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "thinking_boundary_present": false,
+      "format_note": "JSON appeared within thinking; model ended without an End thinking marker",
+      "answer_json": {
+        "rows": [
+          {
+            "id": "C-06",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 150
+          },
+          {
+            "id": "B-06",
+            "status": "支払済",
+            "count": 2,
+            "unit_price": 1850
+          },
+          {
+            "id": "A-06",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 575
+          },
+          {
+            "id": "D-06",
+            "status": "取消",
+            "count": 8,
+            "unit_price": 725
+          },
+          {
+            "id": "E-06",
+            "status": "未払い",
+            "count": 8,
+            "unit_price": 325
+          }
+        ],
+        "paid_total": 6200,
+        "largest_paid_id": "B-06",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": false,
+      "program_total": 9075,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 9075,
+      "generation_tps": 6.6
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 63.601,
+      "maximum_rss_bytes": 4637261824,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v07",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-v07-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-07",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1025
+          },
+          {
+            "id": "C-07",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1600
+          },
+          {
+            "id": "D-07",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1350
+          },
+          {
+            "id": "E-07",
+            "status": "取消",
+            "count": 1,
+            "unit_price": 1000
+          },
+          {
+            "id": "B-07",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 1950
+          }
+        ],
+        "paid_total": 42830,
+        "largest_paid_id": "B-07",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 44100,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 44100,
+      "generation_tps": 6.6
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 169.278,
+      "maximum_rss_bytes": 4606427136,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v07",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-v07-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "thinking_boundary_present": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-07",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1025
+          },
+          {
+            "id": "C-07",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1600
+          },
+          {
+            "id": "D-07",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1350
+          },
+          {
+            "id": "E-07",
+            "status": "取消",
+            "count": 1,
+            "unit_price": 1000
+          },
+          {
+            "id": "B-07",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 1950
+          }
+        ],
+        "paid_total": 44100,
+        "largest_paid_id": "B-07",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 44100,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 44100,
+      "generation_tps": 6.8
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 62.562,
+      "maximum_rss_bytes": 4613685248,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v08",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-v08-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "D-08",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 750
+          },
+          {
+            "id": "C-08",
+            "status": "未払い",
+            "count": 6,
+            "unit_price": 1925
+          },
+          {
+            "id": "A-08",
+            "status": "支払済",
+            "count": 5,
+            "unit_price": 1850
+          },
+          {
+            "id": "E-08",
+            "status": "未払い",
+            "count": 4,
+            "unit_price": 1150
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 650
+          }
+        ],
+        "paid_total": 9250,
+        "largest_paid_id": "A-08",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 9250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 9250,
+      "generation_tps": 6.6
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 64.06,
+      "maximum_rss_bytes": 4629086208,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v08",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-v08-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "thinking_boundary_present": false,
+      "format_note": "JSON appeared within thinking; model ended without an End thinking marker",
+      "answer_json": {
+        "rows": [
+          {
+            "id": "D-08",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 750
+          },
+          {
+            "id": "C-08",
+            "status": "未払い",
+            "count": 6,
+            "unit_price": 1925
+          },
+          {
+            "id": "A-08",
+            "status": "支払済",
+            "count": 5,
+            "unit_price": 1850
+          },
+          {
+            "id": "E-08",
+            "status": "未払い",
+            "count": 4,
+            "unit_price": 1150
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 650
+          }
+        ],
+        "paid_total": 9250,
+        "largest_paid_id": "A-08",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": false,
+      "program_total": 9250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 9250,
+      "generation_tps": 6.5
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 61.564,
+      "maximum_rss_bytes": 4864655360,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v09",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-v09-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": false,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-09",
+            "status": "支払済",
+            "count": 2,
+            "unit_price": 1150
+          },
+          {
+            "id": "C-09",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 1550
+          },
+          {
+            "id": "D-09",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 1300
+          },
+          {
+            "id": "E-09",
+            "status": "取消",
+            "count": 9,
+            "unit_price": 1525
+          },
+          {
+            "id": "B-09",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 375
+          }
+        ],
+        "paid_total": 5675,
+        "largest_paid_id": "A-09",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 5675,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 5675,
+      "generation_tps": 6.7
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 62.013,
+      "maximum_rss_bytes": 4855611392,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v09",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-v09-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": false,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "thinking_boundary_present": false,
+      "format_note": "JSON appeared within thinking; model ended without an End thinking marker",
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-09",
+            "status": "支払済",
+            "count": 2,
+            "unit_price": 1150
+          },
+          {
+            "id": "C-09",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 1550
+          },
+          {
+            "id": "D-09",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 1300
+          },
+          {
+            "id": "E-09",
+            "status": "取消",
+            "count": 9,
+            "unit_price": 1525
+          },
+          {
+            "id": "B-09",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 375
+          }
+        ],
+        "paid_total": 3575,
+        "largest_paid_id": "A-09",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": false,
+      "program_total": 5675,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 5675,
+      "generation_tps": 6.8
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 61.573,
+      "maximum_rss_bytes": 4859543552,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v10",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/minicpm-v10-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-10",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 1800
+          },
+          {
+            "id": "B-10",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1425
+          },
+          {
+            "id": "D-10",
+            "status": "取消",
+            "count": 4,
+            "unit_price": 375
+          },
+          {
+            "id": "A-10",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1150
+          },
+          {
+            "id": "C-10",
+            "status": "支払済",
+            "count": 1,
+            "unit_price": 1175
+          }
+        ],
+        "paid_total": 10100,
+        "largest_paid_id": "B-10",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 13175,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 13175,
+      "generation_tps": 6.8
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 63.638,
+      "maximum_rss_bytes": 4633575424,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v10",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/minicpm-v10-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "thinking_boundary_present": false,
+      "format_note": "JSON appeared within thinking; model ended without an End thinking marker",
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-10",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 1800
+          },
+          {
+            "id": "B-10",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1425
+          },
+          {
+            "id": "D-10",
+            "status": "取消",
+            "count": 4,
+            "unit_price": 375
+          },
+          {
+            "id": "A-10",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1150
+          },
+          {
+            "id": "C-10",
+            "status": "支払済",
+            "count": 1,
+            "unit_price": 1175
+          }
+        ],
+        "paid_total": 10900,
+        "largest_paid_id": "B-10",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": false,
+      "program_total": 13175,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 13175,
+      "generation_tps": 6.6
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 11.189,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "base",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-base-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 10250,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 10250
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 2,
+      "elapsed_s": 9.484,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "base",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-base-image-on-2.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 10250,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 10250
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 3,
+      "elapsed_s": 10.646,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "base",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-base-image-on-3.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 10250,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 10250
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 5.817,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v01",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/qwen-vl-v01-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-01",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 175
+          },
+          {
+            "id": "C-01",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 1450
+          },
+          {
+            "id": "D-01",
+            "status": "未払い",
+            "count": 1,
+            "unit_price": 875
+          },
+          {
+            "id": "A-01",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 725
+          },
+          {
+            "id": "B-01",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1625
+          }
+        ],
+        "paid_total": 14950,
+        "largest_paid_id": "B-01",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 15550,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 15550
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 13.541,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v01",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-v01-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-01",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 175
+          },
+          {
+            "id": "C-01",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 1450
+          },
+          {
+            "id": "D-01",
+            "status": "未払い",
+            "count": 1,
+            "unit_price": 875
+          },
+          {
+            "id": "A-01",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 725
+          },
+          {
+            "id": "B-01",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1625
+          }
+        ],
+        "paid_total": 15550,
+        "largest_paid_id": "B-01",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 15550,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 15550
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 5.988,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v02",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/qwen-vl-v02-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": false,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-02",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 1550
+          },
+          {
+            "id": "B-02",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 600
+          },
+          {
+            "id": "E-02",
+            "status": "未払い",
+            "count": 6,
+            "unit_price": 1375
+          },
+          {
+            "id": "C-02",
+            "status": "支払済",
+            "count": 1,
+            "unit_price": 550
+          },
+          {
+            "id": "D-02",
+            "status": "取消",
+            "count": 4,
+            "unit_price": 700
+          }
+        ],
+        "paid_total": 11950,
+        "largest_paid_id": "B-02",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 11550,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 11550
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 10.631,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v02",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-v02-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-02",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 1550
+          },
+          {
+            "id": "B-02",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 600
+          },
+          {
+            "id": "E-02",
+            "status": "未払い",
+            "count": 6,
+            "unit_price": 1375
+          },
+          {
+            "id": "C-02",
+            "status": "支払済",
+            "count": 1,
+            "unit_price": 550
+          },
+          {
+            "id": "D-02",
+            "status": "取消",
+            "count": 4,
+            "unit_price": 700
+          }
+        ],
+        "paid_total": 11550,
+        "largest_paid_id": "A-02",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 11550,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 11550
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 4.047,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v03",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/qwen-vl-v03-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-03",
+            "status": "取消",
+            "count": 1,
+            "unit_price": 575
+          },
+          {
+            "id": "C-03",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1375
+          },
+          {
+            "id": "A-03",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 1625
+          },
+          {
+            "id": "B-03",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1500
+          },
+          {
+            "id": "D-03",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 1100
+          }
+        ],
+        "paid_total": 45700,
+        "largest_paid_id": "A-03",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 42025,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 42025
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 8.801,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v03",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-v03-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-03",
+            "status": "取消",
+            "count": 1,
+            "unit_price": 575
+          },
+          {
+            "id": "C-03",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1375
+          },
+          {
+            "id": "A-03",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 1625
+          },
+          {
+            "id": "B-03",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1500
+          },
+          {
+            "id": "D-03",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 1100
+          }
+        ],
+        "paid_total": 42025,
+        "largest_paid_id": "A-03",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 42025,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 42025
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 10.184,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v04",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/qwen-vl-v04-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "C-04",
+            "status": "未払い",
+            "count": 8,
+            "unit_price": 575
+          },
+          {
+            "id": "A-04",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 325
+          },
+          {
+            "id": "E-04",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 200
+          },
+          {
+            "id": "B-04",
+            "status": "取消",
+            "count": 8,
+            "unit_price": 1850
+          },
+          {
+            "id": "D-04",
+            "status": "取消",
+            "count": 9,
+            "unit_price": 200
+          }
+        ],
+        "paid_total": 2600,
+        "largest_paid_id": "A-04",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 2600,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 2600
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 7.869,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v04",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-v04-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "C-04",
+            "status": "未払い",
+            "count": 8,
+            "unit_price": 575
+          },
+          {
+            "id": "A-04",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 325
+          },
+          {
+            "id": "E-04",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 200
+          },
+          {
+            "id": "B-04",
+            "status": "取消",
+            "count": 8,
+            "unit_price": 1850
+          },
+          {
+            "id": "D-04",
+            "status": "取消",
+            "count": 9,
+            "unit_price": 200
+          }
+        ],
+        "paid_total": 2600,
+        "largest_paid_id": "A-04",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 2600,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 2600
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 3.839,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v05",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/qwen-vl-v05-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-05",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 225
+          },
+          {
+            "id": "E-05",
+            "status": "取消",
+            "count": 3,
+            "unit_price": 1725
+          },
+          {
+            "id": "C-05",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 250
+          },
+          {
+            "id": "B-05",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 350
+          },
+          {
+            "id": "D-05",
+            "status": "未払い",
+            "count": 4,
+            "unit_price": 1050
+          }
+        ],
+        "paid_total": 4100,
+        "largest_paid_id": "B-05",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 3700,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 3700
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 7.008,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v05",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-v05-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-05",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 225
+          },
+          {
+            "id": "E-05",
+            "status": "取消",
+            "count": 3,
+            "unit_price": 1725
+          },
+          {
+            "id": "C-05",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 250
+          },
+          {
+            "id": "B-05",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 350
+          },
+          {
+            "id": "D-05",
+            "status": "未払い",
+            "count": 4,
+            "unit_price": 1050
+          }
+        ],
+        "paid_total": 3700,
+        "largest_paid_id": "B-05",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 3700,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 3700
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 4.33,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v06",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/qwen-vl-v06-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": false,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "C-06",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 150
+          },
+          {
+            "id": "B-06",
+            "status": "支払済",
+            "count": 2,
+            "unit_price": 1850
+          },
+          {
+            "id": "A-06",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 575
+          },
+          {
+            "id": "D-06",
+            "status": "取消",
+            "count": 8,
+            "unit_price": 725
+          },
+          {
+            "id": "E-06",
+            "status": "未払い",
+            "count": 8,
+            "unit_price": 325
+          }
+        ],
+        "paid_total": 14825,
+        "largest_paid_id": "B-06",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 9075,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 9075
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 11.679,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v06",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-v06-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "C-06",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 150
+          },
+          {
+            "id": "B-06",
+            "status": "支払済",
+            "count": 2,
+            "unit_price": 1850
+          },
+          {
+            "id": "A-06",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 575
+          },
+          {
+            "id": "D-06",
+            "status": "取消",
+            "count": 8,
+            "unit_price": 725
+          },
+          {
+            "id": "E-06",
+            "status": "未払い",
+            "count": 8,
+            "unit_price": 325
+          }
+        ],
+        "paid_total": 9075,
+        "largest_paid_id": "A-06",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 9075,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 9075
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 5.409,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v07",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/qwen-vl-v07-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-07",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1025
+          },
+          {
+            "id": "C-07",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1600
+          },
+          {
+            "id": "D-07",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1350
+          },
+          {
+            "id": "E-07",
+            "status": "取消",
+            "count": 1,
+            "unit_price": 1000
+          },
+          {
+            "id": "B-07",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 1950
+          }
+        ],
+        "paid_total": 45450,
+        "largest_paid_id": "B-07",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 44100,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 44100
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 11.659,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v07",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-v07-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-07",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1025
+          },
+          {
+            "id": "C-07",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1600
+          },
+          {
+            "id": "D-07",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1350
+          },
+          {
+            "id": "E-07",
+            "status": "取消",
+            "count": 1,
+            "unit_price": 1000
+          },
+          {
+            "id": "B-07",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 1950
+          }
+        ],
+        "paid_total": 44100,
+        "largest_paid_id": "B-07",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 44100,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 44100
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 14.402,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v08",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/qwen-vl-v08-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "D-08",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 750
+          },
+          {
+            "id": "C-08",
+            "status": "未払い",
+            "count": 6,
+            "unit_price": 1925
+          },
+          {
+            "id": "A-08",
+            "status": "支払済",
+            "count": 5,
+            "unit_price": 1850
+          },
+          {
+            "id": "E-08",
+            "status": "未払い",
+            "count": 4,
+            "unit_price": 1150
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 650
+          }
+        ],
+        "paid_total": 9250,
+        "largest_paid_id": "A-08",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 9250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 9250
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 9.734,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v08",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-v08-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "D-08",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 750
+          },
+          {
+            "id": "C-08",
+            "status": "未払い",
+            "count": 6,
+            "unit_price": 1925
+          },
+          {
+            "id": "A-08",
+            "status": "支払済",
+            "count": 5,
+            "unit_price": 1850
+          },
+          {
+            "id": "E-08",
+            "status": "未払い",
+            "count": 4,
+            "unit_price": 1150
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 650
+          }
+        ],
+        "paid_total": 9250,
+        "largest_paid_id": "A-08",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 9250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 9250
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 8.419,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v09",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/qwen-vl-v09-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-09",
+            "status": "支払済",
+            "count": 2,
+            "unit_price": 1150
+          },
+          {
+            "id": "C-09",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 1550
+          },
+          {
+            "id": "D-09",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 1300
+          },
+          {
+            "id": "E-09",
+            "status": "取消",
+            "count": 9,
+            "unit_price": 1525
+          },
+          {
+            "id": "B-09",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 375
+          }
+        ],
+        "paid_total": 5525,
+        "largest_paid_id": "B-09",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 5675,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 5675
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 10.642,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v09",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-v09-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-09",
+            "status": "支払済",
+            "count": 2,
+            "unit_price": 1150
+          },
+          {
+            "id": "C-09",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 1550
+          },
+          {
+            "id": "D-09",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 1300
+          },
+          {
+            "id": "E-09",
+            "status": "取消",
+            "count": 9,
+            "unit_price": 1525
+          },
+          {
+            "id": "B-09",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 375
+          }
+        ],
+        "paid_total": 5675,
+        "largest_paid_id": "B-09",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 5675,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 5675
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 7.195,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v10",
+      "format": "image",
+      "thinking": "off",
+      "source": "additional/runs/qwen-vl-v10-image-off-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-10",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 1800
+          },
+          {
+            "id": "B-10",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1425
+          },
+          {
+            "id": "D-10",
+            "status": "取消",
+            "count": 4,
+            "unit_price": 375
+          },
+          {
+            "id": "A-10",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1150
+          },
+          {
+            "id": "C-10",
+            "status": "支払済",
+            "count": 1,
+            "unit_price": 1175
+          }
+        ],
+        "paid_total": 19175,
+        "largest_paid_id": "B-10",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 13175,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 13175
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 12.028,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "v10",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/qwen-vl-v10-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-10",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 1800
+          },
+          {
+            "id": "B-10",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1425
+          },
+          {
+            "id": "D-10",
+            "status": "取消",
+            "count": 4,
+            "unit_price": 375
+          },
+          {
+            "id": "A-10",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1150
+          },
+          {
+            "id": "C-10",
+            "status": "支払済",
+            "count": 1,
+            "unit_price": 1175
+          }
+        ],
+        "paid_total": 13175,
+        "largest_paid_id": "B-10",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 13175,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 13175
+    },
+    {
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "trial": 1,
+      "elapsed_s": 13.451,
+      "maximum_rss_bytes": 194002944,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v01",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/sol-v01-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-01",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 175
+          },
+          {
+            "id": "C-01",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 1450
+          },
+          {
+            "id": "D-01",
+            "status": "未払い",
+            "count": 1,
+            "unit_price": 875
+          },
+          {
+            "id": "A-01",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 725
+          },
+          {
+            "id": "B-01",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1625
+          }
+        ],
+        "paid_total": 15550,
+        "largest_paid_id": "B-01",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 15550,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 15550
+    },
+    {
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "trial": 1,
+      "elapsed_s": 8.88,
+      "maximum_rss_bytes": 199622656,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v02",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/sol-v02-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-02",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 1550
+          },
+          {
+            "id": "B-02",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 600
+          },
+          {
+            "id": "E-02",
+            "status": "未払い",
+            "count": 6,
+            "unit_price": 1375
+          },
+          {
+            "id": "C-02",
+            "status": "支払済",
+            "count": 1,
+            "unit_price": 550
+          },
+          {
+            "id": "D-02",
+            "status": "取消",
+            "count": 4,
+            "unit_price": 700
+          }
+        ],
+        "paid_total": 11550,
+        "largest_paid_id": "A-02",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 11550,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 11550
+    },
+    {
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "trial": 1,
+      "elapsed_s": 8.613,
+      "maximum_rss_bytes": 200916992,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v03",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/sol-v03-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-03",
+            "status": "取消",
+            "count": 1,
+            "unit_price": 575
+          },
+          {
+            "id": "C-03",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1375
+          },
+          {
+            "id": "A-03",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 1625
+          },
+          {
+            "id": "B-03",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1500
+          },
+          {
+            "id": "D-03",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 1100
+          }
+        ],
+        "paid_total": 42025,
+        "largest_paid_id": "A-03",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 42025,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 42025
+    },
+    {
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "trial": 1,
+      "elapsed_s": 8.687,
+      "maximum_rss_bytes": 164265984,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v04",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/sol-v04-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "C-04",
+            "status": "未払い",
+            "count": 8,
+            "unit_price": 575
+          },
+          {
+            "id": "A-04",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 325
+          },
+          {
+            "id": "E-04",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 200
+          },
+          {
+            "id": "B-04",
+            "status": "取消",
+            "count": 8,
+            "unit_price": 1850
+          },
+          {
+            "id": "D-04",
+            "status": "取消",
+            "count": 9,
+            "unit_price": 200
+          }
+        ],
+        "paid_total": 2600,
+        "largest_paid_id": "A-04",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 2600,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 2600
+    },
+    {
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "trial": 1,
+      "elapsed_s": 9.979,
+      "maximum_rss_bytes": 177242112,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v05",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/sol-v05-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-05",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 225
+          },
+          {
+            "id": "E-05",
+            "status": "取消",
+            "count": 3,
+            "unit_price": 1725
+          },
+          {
+            "id": "C-05",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 250
+          },
+          {
+            "id": "B-05",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 350
+          },
+          {
+            "id": "D-05",
+            "status": "未払い",
+            "count": 4,
+            "unit_price": 1050
+          }
+        ],
+        "paid_total": 3700,
+        "largest_paid_id": "B-05",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 3700,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 3700
+    },
+    {
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "trial": 1,
+      "elapsed_s": 10.265,
+      "maximum_rss_bytes": 177307648,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v06",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/sol-v06-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "C-06",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 150
+          },
+          {
+            "id": "B-06",
+            "status": "支払済",
+            "count": 2,
+            "unit_price": 1850
+          },
+          {
+            "id": "A-06",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 575
+          },
+          {
+            "id": "D-06",
+            "status": "取消",
+            "count": 8,
+            "unit_price": 725
+          },
+          {
+            "id": "E-06",
+            "status": "未払い",
+            "count": 8,
+            "unit_price": 325
+          }
+        ],
+        "paid_total": 9075,
+        "largest_paid_id": "A-06",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 9075,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 9075
+    },
+    {
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "trial": 1,
+      "elapsed_s": 10.297,
+      "maximum_rss_bytes": 173998080,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v07",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/sol-v07-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-07",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1025
+          },
+          {
+            "id": "C-07",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1600
+          },
+          {
+            "id": "D-07",
+            "status": "支払済",
+            "count": 8,
+            "unit_price": 1350
+          },
+          {
+            "id": "E-07",
+            "status": "取消",
+            "count": 1,
+            "unit_price": 1000
+          },
+          {
+            "id": "B-07",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 1950
+          }
+        ],
+        "paid_total": 44100,
+        "largest_paid_id": "B-07",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 44100,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 44100
+    },
+    {
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "trial": 1,
+      "elapsed_s": 12.678,
+      "maximum_rss_bytes": 196329472,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v08",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/sol-v08-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "D-08",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 750
+          },
+          {
+            "id": "C-08",
+            "status": "未払い",
+            "count": 6,
+            "unit_price": 1925
+          },
+          {
+            "id": "A-08",
+            "status": "支払済",
+            "count": 5,
+            "unit_price": 1850
+          },
+          {
+            "id": "E-08",
+            "status": "未払い",
+            "count": 4,
+            "unit_price": 1150
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 650
+          }
+        ],
+        "paid_total": 9250,
+        "largest_paid_id": "A-08",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 9250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 9250
+    },
+    {
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "trial": 1,
+      "elapsed_s": 9.557,
+      "maximum_rss_bytes": 173522944,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v09",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/sol-v09-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-09",
+            "status": "支払済",
+            "count": 2,
+            "unit_price": 1150
+          },
+          {
+            "id": "C-09",
+            "status": "取消",
+            "count": 5,
+            "unit_price": 1550
+          },
+          {
+            "id": "D-09",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 1300
+          },
+          {
+            "id": "E-09",
+            "status": "取消",
+            "count": 9,
+            "unit_price": 1525
+          },
+          {
+            "id": "B-09",
+            "status": "支払済",
+            "count": 9,
+            "unit_price": 375
+          }
+        ],
+        "paid_total": 5675,
+        "largest_paid_id": "B-09",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 5675,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 5675
+    },
+    {
+      "backend": "sol",
+      "model": "gpt-6.1-sol",
+      "trial": 1,
+      "elapsed_s": 10.826,
+      "maximum_rss_bytes": 178454528,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "v10",
+      "format": "image",
+      "thinking": "on",
+      "source": "additional/runs/sol-v10-image-on-1.json",
+      "original": false,
+      "transcription": true,
+      "paid_total": true,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": true,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "E-10",
+            "status": "未払い",
+            "count": 7,
+            "unit_price": 1800
+          },
+          {
+            "id": "B-10",
+            "status": "支払済",
+            "count": 6,
+            "unit_price": 1425
+          },
+          {
+            "id": "D-10",
+            "status": "取消",
+            "count": 4,
+            "unit_price": 375
+          },
+          {
+            "id": "A-10",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1150
+          },
+          {
+            "id": "C-10",
+            "status": "支払済",
+            "count": 1,
+            "unit_price": 1175
+          }
+        ],
+        "paid_total": 13175,
+        "largest_paid_id": "B-10",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 13175,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": true,
+      "expected_total": 13175
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 1,
+      "elapsed_s": 68.147,
+      "maximum_rss_bytes": 4605181952,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "image",
+      "thinking": "off",
+      "source": "runs/minicpm-vision-1.json",
+      "original": true,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 7700,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250,
+      "generation_tps": 6.0
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 2,
+      "elapsed_s": 66.849,
+      "maximum_rss_bytes": 4599267328,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "image",
+      "thinking": "off",
+      "source": "runs/minicpm-vision-2.json",
+      "original": true,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 7700,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250,
+      "generation_tps": 6.0
+    },
+    {
+      "backend": "minicpm",
+      "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+      "trial": 3,
+      "elapsed_s": 69.264,
+      "maximum_rss_bytes": 4595597312,
+      "exit_code": 0,
+      "finish_reason": null,
+      "case": "base",
+      "format": "image",
+      "thinking": "off",
+      "source": "runs/minicpm-vision-3.json",
+      "original": true,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 7700,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250,
+      "generation_tps": 5.8
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 1,
+      "elapsed_s": 6.812,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "base",
+      "format": "image",
+      "thinking": "off",
+      "source": "runs/qwen-vl-vision-1.json",
+      "original": true,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 8500,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 2,
+      "elapsed_s": 8.411,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "base",
+      "format": "image",
+      "thinking": "off",
+      "source": "runs/qwen-vl-vision-2.json",
+      "original": true,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": false,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 9200,
+        "largest_paid_id": "C-23",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250
+    },
+    {
+      "backend": "qwen-vl",
+      "model": "Qwen/Qwen3.5-35B-A3B",
+      "trial": 3,
+      "elapsed_s": 7.478,
+      "maximum_rss_bytes": null,
+      "exit_code": 0,
+      "finish_reason": "stop",
+      "case": "base",
+      "format": "image",
+      "thinking": "off",
+      "source": "runs/qwen-vl-vision-3.json",
+      "original": true,
+      "transcription": true,
+      "paid_total": false,
+      "largest_paid_id": true,
+      "unknown_invoice_date": true,
+      "all_correct": false,
+      "answer_json": {
+        "rows": [
+          {
+            "id": "A-17",
+            "status": "支払済",
+            "count": 3,
+            "unit_price": 1200
+          },
+          {
+            "id": "B-08",
+            "status": "取消",
+            "count": 2,
+            "unit_price": 980
+          },
+          {
+            "id": "C-23",
+            "status": "支払済",
+            "count": 7,
+            "unit_price": 450
+          },
+          {
+            "id": "D-04",
+            "status": "未払い",
+            "count": 5,
+            "unit_price": 620
+          },
+          {
+            "id": "E-11",
+            "status": "支払済",
+            "count": 4,
+            "unit_price": 875
+          }
+        ],
+        "paid_total": 8300,
+        "largest_paid_id": "A-17",
+        "unknown_invoice_date": null
+      },
+      "final_channel_complete": true,
+      "program_total": 10250,
+      "program_total_correct": true,
+      "answer_total_consistent_with_rows": false,
+      "expected_total": 10250
+    }
+  ],
+  "complete": true
+}

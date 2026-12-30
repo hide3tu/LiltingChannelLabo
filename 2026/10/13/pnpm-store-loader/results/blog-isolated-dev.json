@@ -1,0 +1,13 @@
+{
+  "label": "blog-isolated-dev",
+  "timestamp": "2026-10-13T15:41:05.285195+09:00",
+  "url": "http://127.0.0.1:4461/articles/pnpm-store-loader",
+  "cwd": "$WORK/projects/blog-isolated",
+  "status": 200,
+  "exit_code": 0,
+  "seconds_to_response_or_exit": 7.931,
+  "cli_exit_code": 0,
+  "browser_exit_code": 0,
+  "cleanup_exit_code": 0,
+  "followup_evidence": "blog-isolated-dev-browser.log; blog-isolated-dev-stop.log"
+}

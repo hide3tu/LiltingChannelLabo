@@ -1,0 +1,50 @@
+{
+  "accessed_at_jst": "2026-10-13",
+  "sources": [
+    {
+      "file": "OpenBMB-MiniCPM-V-README.md",
+      "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-V/main/README.md",
+      "sha256": "589e4f6dbfb300ac19ae2e25c3b849a5bb536f9b3b0620aa3dd6e5f86a62a1f1"
+    },
+    {
+      "file": "OpenBMB-MiniCPM-V-Apps-README.md",
+      "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-V-Apps/main/README.md",
+      "sha256": "74d5e6b85082c48b4c5273b29a4afadb7e2d2b471f801b4974e94ddb53d080b2"
+    },
+    {
+      "file": "LES.md",
+      "url": "https://raw.githubusercontent.com/OpenBMB/llama.cpp-omni/main/docs/les/lookahead-expert-scheduling.md",
+      "sha256": "8acd3b819c088047d5ed6e483edf7dd40b509b61193963882157d429b05343ba"
+    },
+    {
+      "file": "official-gguf-files.json",
+      "url": "https://huggingface.co/api/models/openbmb/MiniCPM-V-4.7-35B-A3B-gguf/tree/main",
+      "sha256": "95d8252ccbe51f713f164faac8c7021fe8aac56256257bf265bddf3f7c3889ce"
+    },
+    {
+      "file": "split-gguf-files.json",
+      "url": "https://huggingface.co/api/models/tc-mb/MiniCPM-V-Apps-gguf/tree/main/MiniCPM-V-4.7-35B-A3B?recursive=true&limit=100",
+      "sha256": "611de7e17e8ef7ea8b24c6359404f8f53ebabe894cf0f41d997321816720289b"
+    },
+    {
+      "file": "base-model-info.json",
+      "url": "https://huggingface.co/api/models/openbmb/MiniCPM-V-4.7-35B-A3B",
+      "sha256": "0b76bdc63de67a203c03cd24bb1e07031906d91b0e875fc32de575c9c516f901"
+    },
+    {
+      "file": "python-math-3.14.html",
+      "url": "https://docs.python.org/3.14/library/math.html",
+      "sha256": "e81d8ba7a428a79653df5b349e0456f58cf8728158c13d6f19945b0038ef3b7a"
+    },
+    {
+      "file": "dspark-model-card.md",
+      "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark/raw/main/README.md",
+      "sha256": "cd29de72d25d6a6d929a9d693dba2675a5499c79ef97ac7c43e5672aca129f5a"
+    },
+    {
+      "file": "base-model-card.md",
+      "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B/raw/main/README.md",
+      "sha256": "da8657484e16e80fa347615aede973f243595e84fe6272b7d7905c1666ce1b82"
+    }
+  ]
+}

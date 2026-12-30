@@ -1,0 +1,33 @@
+file://$WORK/projects/simple-loaded/node_modules/.pnpm/.store-loader.mjs:140
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+
+Error: The pnpm store loader requires Node.js ^24.18.0 or >=26.2.0, but this is Node.js 22.22.0. Use a supported Node.js version, or install with a different nodeLinker.
+    at L (file://$WORK/projects/simple-loaded/node_modules/.pnpm/.store-loader.mjs:140:26033)
+    at Al (file://$WORK/projects/simple-loaded/node_modules/.pnpm/.store-loader.mjs:140:31368)
+    at so (file://$WORK/projects/simple-loaded/node_modules/.pnpm/.store-loader.mjs:140:31170)
+    at file://$WORK/projects/simple-loaded/node_modules/.pnpm/.store-loader.mjs:140:34470
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:112:9) {
+  code: 'ERR_PNPM_LOADER_UNSUPPORTED_NODE'
+}
+
+Node.js v22.22.0
+        0.82 real         0.01 user         0.00 sys
+            46350336  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                3117  page reclaims
+                   6  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   6  voluntary context switches
+                  66  involuntary context switches
+           286853992  instructions retired
+            93424840  cycles elapsed
+            15337296  peak memory footprint

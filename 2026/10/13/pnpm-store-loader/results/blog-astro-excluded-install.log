@@ -1,0 +1,25 @@
+✓ Lockfile passes supply-chain policies (verified 9m ago)
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 627, reused 627, downloaded 0, added 143, done
+Packages: +143
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Done in 7.1s using pnpm v12.11.2
+        7.15 real         0.13 user         0.21 sys
+            65191936  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6713  page reclaims
+                  44  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 513  voluntary context switches
+                7841  involuntary context switches
+          2079918375  instructions retired
+          1150034942  cycles elapsed
+            44597848  peak memory footprint

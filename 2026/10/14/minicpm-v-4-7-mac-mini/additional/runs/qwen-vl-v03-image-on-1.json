@@ -1,0 +1,77 @@
+{
+  "backend": "qwen-vl",
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "task": "additional",
+  "case": "v03",
+  "format": "image",
+  "thinking": "on",
+  "trial": 1,
+  "label": "",
+  "started_at_jst": "2026-10-13T22:49:01.447223+09:00",
+  "prompt": "画像の表だけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。unknown_invoice_dateには、画像に日付がなければnullを入れてください。\n",
+  "prompt_sha256": "ab00436ebe1b439b5c0b3142a577d02635ac238d79eb6e291ea7a2eda3a5f3ac",
+  "image_sha256": "8be413670781d04802d395fa36217748277527c17624d8bcaf72d293d5f8348e",
+  "request_parameters": {
+    "model": "Qwen/Qwen3.5-35B-A3B",
+    "temperature": 0.2,
+    "max_tokens": 3072,
+    "stream": false,
+    "enable_thinking": true
+  },
+  "http_status": 200,
+  "answer": "```json\n{\n  \"rows\": [\n    {\n      \"id\": \"E-03\",\n      \"status\": \"取消\",\n      \"count\": 1,\n      \"unit_price\": 575\n    },\n    {\n      \"id\": \"C-03\",\n      \"status\": \"支払済\",\n      \"count\": 8,\n      \"unit_price\": 1375\n    },\n    {\n      \"id\": \"A-03\",\n      \"status\": \"支払済\",\n      \"count\": 9,\n      \"unit_price\": 1625\n    },\n    {\n      \"id\": \"B-03\",\n      \"status\": \"支払済\",\n      \"count\": 8,\n      \"unit_price\": 1500\n    },\n    {\n      \"id\": \"D-03\",\n      \"status\": \"支払済\",\n      \"count\": 4,\n      \"unit_price\": 1100\n    }\n  ],\n  \"paid_total\": 42025,\n  \"largest_paid_id\": \"A-03\",\n  \"unknown_invoice_date\": null\n}\n```",
+  "reasoning_content": "Based on the visual content of the image, I need to extract the table data and perform specific calculations.\n\n**1. Table Extraction:**\nThe table has four columns: ID, 状態 (Status), 個数 (Count), 単価 (Unit Price).\nThere are 5 rows of data.\n\n*   **Row 1:** ID: E-03, Status: 取消 (Cancelled), Count: 1, Unit Price: 575\n*   **Row 2:** ID: C-03, Status: 支払済 (Paid), Count: 8, Unit Price: 1,375\n*   **Row 3:** ID: A-03, Status: 支払済 (Paid), Count: 9, Unit Price: 1,625\n*   **Row 4:** ID: B-03, Status: 支払済 (Paid), Count: 8, Unit Price: 1,500\n*   **Row 5:** ID: D-03, Status: 支払済 (Paid), Count: 4, Unit Price: 1,100\n\n**2. Calculations:**\n\n*   **rows:** I will list all rows in order.\n    *   Row 1: {\"id\": \"E-03\", \"status\": \"取消\", \"count\": 1, \"unit_price\": 575}\n    *   Row 2: {\"id\": \"C-03\", \"status\": \"支払済\", \"count\": 8, \"unit_price\": 1375}\n    *   Row 3: {\"id\": \"A-03\", \"status\": \"支払済\", \"count\": 9, \"unit_price\": 1625}\n    *   Row 4: {\"id\": \"B-03\", \"status\": \"支払済\", \"count\": 8, \"unit_price\": 1500}\n    *   Row 5: {\"id\": \"D-03\", \"status\": \"支払済\", \"count\": 4, \"unit_price\": 1100}\n\n*   **paid_total:** Sum of (count * unit_price) for rows where status is \"支払済\".\n    *   Row 2 (C-03): 8 * 1,375 = 11,000\n    *   Row 3 (A-03): 9 * 1,625 = 14,625\n    *   Row 4 (B-03): 8 * 1,500 = 12,000\n    *   Row 5 (D-03): 4 * 1,100 = 4,400\n    *   Total: 11,000 + 14,625 + 12,000 + 4,400 = 42,025\n\n*   **largest_paid_id:** Find the row with the highest (count * unit_price) among paid rows.\n    *   C-03: 11,000\n    *   A-03: 14,625\n    *   B-03: 12,000\n    *   D-03: 4,400\n    *   The largest is 14,625, which corresponds to ID \"A-03\".\n\n*   **unknown_invoice_date:** There is no invoice date visible in the image. So, null.\n\n**3. Formatting Output:**\nConstruct the JSON object.",
+  "usage": {
+    "prompt_tokens": 748,
+    "completion_tokens": 1081,
+    "total_tokens": 1829
+  },
+  "finish_reason": "stop",
+  "response_model": "Qwen/Qwen3.5-35B-A3B",
+  "exit_code": 0,
+  "elapsed_s": 8.801,
+  "answer_json": {
+    "rows": [
+      {
+        "id": "E-03",
+        "status": "取消",
+        "count": 1,
+        "unit_price": 575
+      },
+      {
+        "id": "C-03",
+        "status": "支払済",
+        "count": 8,
+        "unit_price": 1375
+      },
+      {
+        "id": "A-03",
+        "status": "支払済",
+        "count": 9,
+        "unit_price": 1625
+      },
+      {
+        "id": "B-03",
+        "status": "支払済",
+        "count": 8,
+        "unit_price": 1500
+      },
+      {
+        "id": "D-03",
+        "status": "支払済",
+        "count": 4,
+        "unit_price": 1100
+      }
+    ],
+    "paid_total": 42025,
+    "largest_paid_id": "A-03",
+    "unknown_invoice_date": null
+  },
+  "checks": {
+    "transcription": true,
+    "paid_total": true,
+    "largest_paid_id": true,
+    "unknown_invoice_date": true
+  },
+  "all_correct": true
+}

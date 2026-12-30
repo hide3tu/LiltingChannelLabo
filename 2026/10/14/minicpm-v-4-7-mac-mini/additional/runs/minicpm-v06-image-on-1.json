@@ -1,0 +1,126 @@
+{
+  "backend": "minicpm",
+  "model": "MiniCPM-V-4.7-35B-A3B-mix_q3gud_im-les",
+  "task": "additional",
+  "case": "v06",
+  "format": "image",
+  "thinking": "on",
+  "trial": 1,
+  "label": "",
+  "started_at_jst": "2026-10-13T23:25:43.809981+09:00",
+  "prompt": "画像の表だけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。unknown_invoice_dateには、画像に日付がなければnullを入れてください。\n",
+  "prompt_sha256": "ab00436ebe1b439b5c0b3142a577d02635ac238d79eb6e291ea7a2eda3a5f3ac",
+  "image_sha256": "e396249cee5c8fa0b2f105b29aa510507e5350bd18818edf4474f60b6cc045b6",
+  "runtime": {
+    "context": 8192,
+    "max_tokens": 3072,
+    "temperature": 0.2,
+    "seed": 42,
+    "slots": 640,
+    "window": 16,
+    "prefetch_depth": 8,
+    "dspark_requested": false,
+    "draft_max": null,
+    "env": {
+      "LLAMA_MOE_DECODE_WINDOW": "16",
+      "LLAMA_MOE_LOOKAHEAD_PREFETCH": "1",
+      "LLAMA_MOE_LOOKAHEAD_PREFETCH_DEPTH": "8"
+    }
+  },
+  "elapsed_s": 63.3,
+  "exit_code": 0,
+  "peak_rss_sampled_bytes": 4619665408,
+  "command": [
+    "/Volumes/HD-LDF-A/Development/Projects/Astro/LiltingChannelWeb/.minicpm-work/llama.cpp-omni/build/bin/llama-cli",
+    "-m",
+    "~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf",
+    "--moe-experts",
+    "~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/experts",
+    "--moe-slot-bank",
+    "640",
+    "-ngl",
+    "99",
+    "-c",
+    "8192",
+    "-n",
+    "3072",
+    "-b",
+    "128",
+    "-ub",
+    "128",
+    "--temp",
+    "0.2",
+    "--seed",
+    "42",
+    "--no-warmup",
+    "--single-turn",
+    "--simple-io",
+    "--no-display-prompt",
+    "--color",
+    "off",
+    "--reasoning",
+    "on",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "-p",
+    "画像の表だけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。unknown_invoice_dateには、画像に日付がなければnullを入れてください。\n",
+    "--mmproj",
+    "~/.cache/lilting-experiments/minicpm-v47/MiniCPM-V-4.7-35B-A3B/mmproj-model-f16.gguf",
+    "--image",
+    "/Volumes/HD-LDF-A/Development/Projects/LiltingChannelLabo/2026/10/13/minicpm-v-4-7-mac-mini/additional/inputs/v06/table.png"
+  ],
+  "stdout_file": "minicpm-v06-image-on-1.stdout.txt",
+  "stderr_file": "minicpm-v06-image-on-1.stderr.txt",
+  "answer": "\nLoading model... \n\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b1-0b74404\nmodel      : MiniCPM-V-4_7-35B-A3B-mix_q3gud_im-les.gguf\nmodalities : text, vision\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n  /image <file>       add an image file\n\nLoaded media from '/Volumes/HD-LDF-A/Development/Projects/LiltingChannelLabo/2026/10/13/minicpm-v-4-7-mac-mini/additional/inputs/v06/table.png'\n\n> 画像の表だけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のi ... (truncated)\n\n[Start thinking]\n```json\n{\n  \"rows\": [\n    {\n      \"id\": \"C-06\",\n      \"status\": \"支払済\",\n      \"count\": 9,\n      \"unit_price\": 150\n    },\n    {\n      \"id\": \"B-06\",\n      \"status\": \"支払済\",\n      \"count\": 2,\n      \"unit_price\": 1850\n    },\n    {\n      \"id\": \"A-06\",\n      \"status\": \"支払済\",\n      \"count\": 7,\n      \"unit_price\": 575\n    },\n    {\n      \"id\": \"D-06\",\n      \"status\": \"取消\",\n      \"count\": 8,\n      \"unit_price\": 725\n    },\n    {\n      \"id\": \"E-06\",\n      \"status\": \"未払い\",\n      \"count\": 8,\n      \"unit_price\": 325\n    }\n  ],\n  \"paid_total\": 6200,\n  \"largest_paid_id\": \"B-06\",\n  \"unknown_invoice_date\": null\n}\n```\n\n[ Prompt: 23.2 t/s | Generation: 6.6 t/s ]\n\nExiting...\n",
+  "maximum_rss_bytes": 4619763712,
+  "peak_footprint_bytes": 3313389792,
+  "timing_lines": [
+    "[ Prompt: 23.2 t/s | Generation: 6.6 t/s ]"
+  ],
+  "answer_json": {
+    "rows": [
+      {
+        "id": "C-06",
+        "status": "支払済",
+        "count": 9,
+        "unit_price": 150
+      },
+      {
+        "id": "B-06",
+        "status": "支払済",
+        "count": 2,
+        "unit_price": 1850
+      },
+      {
+        "id": "A-06",
+        "status": "支払済",
+        "count": 7,
+        "unit_price": 575
+      },
+      {
+        "id": "D-06",
+        "status": "取消",
+        "count": 8,
+        "unit_price": 725
+      },
+      {
+        "id": "E-06",
+        "status": "未払い",
+        "count": 8,
+        "unit_price": 325
+      }
+    ],
+    "paid_total": 6200,
+    "largest_paid_id": "B-06",
+    "unknown_invoice_date": null
+  },
+  "checks": {
+    "transcription": true,
+    "paid_total": false,
+    "largest_paid_id": false,
+    "unknown_invoice_date": true
+  },
+  "all_correct": false
+}

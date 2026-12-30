@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a13588-82ba-7420-9592-e206154095eb"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"rows\":[{\"id\":\"D-08\",\"status\":\"取消\",\"count\":5,\"unit_price\":750},{\"id\":\"C-08\",\"status\":\"未払い\",\"count\":6,\"unit_price\":1925},{\"id\":\"A-08\",\"status\":\"支払済\",\"count\":5,\"unit_price\":1850},{\"id\":\"E-08\",\"status\":\"未払い\",\"count\":4,\"unit_price\":1150},{\"id\":\"B-08\",\"status\":\"取消\",\"count\":5,\"unit_price\":650}],\"paid_total\":9250,\"largest_paid_id\":\"A-08\",\"unknown_invoice_date\":null}"}}
+{"type":"turn.completed","usage":{"input_tokens":16271,"cached_input_tokens":12288,"cache_write_input_tokens":0,"output_tokens":131,"reasoning_output_tokens":0}}

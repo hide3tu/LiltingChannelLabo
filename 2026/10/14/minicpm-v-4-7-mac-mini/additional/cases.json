@@ -1,0 +1,409 @@
+{
+  "base": {
+    "rows": [
+      {
+        "id": "A-17",
+        "status": "支払済",
+        "count": 3,
+        "unit_price": 1200
+      },
+      {
+        "id": "B-08",
+        "status": "取消",
+        "count": 2,
+        "unit_price": 980
+      },
+      {
+        "id": "C-23",
+        "status": "支払済",
+        "count": 7,
+        "unit_price": 450
+      },
+      {
+        "id": "D-04",
+        "status": "未払い",
+        "count": 5,
+        "unit_price": 620
+      },
+      {
+        "id": "E-11",
+        "status": "支払済",
+        "count": 4,
+        "unit_price": 875
+      }
+    ],
+    "paid_total": 10250,
+    "largest_paid_id": "A-17",
+    "unknown_invoice_date": null
+  },
+  "v01": {
+    "rows": [
+      {
+        "id": "E-01",
+        "status": "取消",
+        "count": 2,
+        "unit_price": 175
+      },
+      {
+        "id": "C-01",
+        "status": "取消",
+        "count": 2,
+        "unit_price": 1450
+      },
+      {
+        "id": "D-01",
+        "status": "未払い",
+        "count": 1,
+        "unit_price": 875
+      },
+      {
+        "id": "A-01",
+        "status": "支払済",
+        "count": 8,
+        "unit_price": 725
+      },
+      {
+        "id": "B-01",
+        "status": "支払済",
+        "count": 6,
+        "unit_price": 1625
+      }
+    ],
+    "paid_total": 15550,
+    "largest_paid_id": "B-01",
+    "unknown_invoice_date": null
+  },
+  "v02": {
+    "rows": [
+      {
+        "id": "A-02",
+        "status": "支払済",
+        "count": 4,
+        "unit_price": 1550
+      },
+      {
+        "id": "B-02",
+        "status": "支払済",
+        "count": 8,
+        "unit_price": 600
+      },
+      {
+        "id": "E-02",
+        "status": "未払い",
+        "count": 6,
+        "unit_price": 1375
+      },
+      {
+        "id": "C-02",
+        "status": "支払済",
+        "count": 1,
+        "unit_price": 550
+      },
+      {
+        "id": "D-02",
+        "status": "取消",
+        "count": 4,
+        "unit_price": 700
+      }
+    ],
+    "paid_total": 11550,
+    "largest_paid_id": "A-02",
+    "unknown_invoice_date": null
+  },
+  "v03": {
+    "rows": [
+      {
+        "id": "E-03",
+        "status": "取消",
+        "count": 1,
+        "unit_price": 575
+      },
+      {
+        "id": "C-03",
+        "status": "支払済",
+        "count": 8,
+        "unit_price": 1375
+      },
+      {
+        "id": "A-03",
+        "status": "支払済",
+        "count": 9,
+        "unit_price": 1625
+      },
+      {
+        "id": "B-03",
+        "status": "支払済",
+        "count": 8,
+        "unit_price": 1500
+      },
+      {
+        "id": "D-03",
+        "status": "支払済",
+        "count": 4,
+        "unit_price": 1100
+      }
+    ],
+    "paid_total": 42025,
+    "largest_paid_id": "A-03",
+    "unknown_invoice_date": null
+  },
+  "v04": {
+    "rows": [
+      {
+        "id": "C-04",
+        "status": "未払い",
+        "count": 8,
+        "unit_price": 575
+      },
+      {
+        "id": "A-04",
+        "status": "支払済",
+        "count": 8,
+        "unit_price": 325
+      },
+      {
+        "id": "E-04",
+        "status": "未払い",
+        "count": 7,
+        "unit_price": 200
+      },
+      {
+        "id": "B-04",
+        "status": "取消",
+        "count": 8,
+        "unit_price": 1850
+      },
+      {
+        "id": "D-04",
+        "status": "取消",
+        "count": 9,
+        "unit_price": 200
+      }
+    ],
+    "paid_total": 2600,
+    "largest_paid_id": "A-04",
+    "unknown_invoice_date": null
+  },
+  "v05": {
+    "rows": [
+      {
+        "id": "A-05",
+        "status": "支払済",
+        "count": 4,
+        "unit_price": 225
+      },
+      {
+        "id": "E-05",
+        "status": "取消",
+        "count": 3,
+        "unit_price": 1725
+      },
+      {
+        "id": "C-05",
+        "status": "取消",
+        "count": 5,
+        "unit_price": 250
+      },
+      {
+        "id": "B-05",
+        "status": "支払済",
+        "count": 8,
+        "unit_price": 350
+      },
+      {
+        "id": "D-05",
+        "status": "未払い",
+        "count": 4,
+        "unit_price": 1050
+      }
+    ],
+    "paid_total": 3700,
+    "largest_paid_id": "B-05",
+    "unknown_invoice_date": null
+  },
+  "v06": {
+    "rows": [
+      {
+        "id": "C-06",
+        "status": "支払済",
+        "count": 9,
+        "unit_price": 150
+      },
+      {
+        "id": "B-06",
+        "status": "支払済",
+        "count": 2,
+        "unit_price": 1850
+      },
+      {
+        "id": "A-06",
+        "status": "支払済",
+        "count": 7,
+        "unit_price": 575
+      },
+      {
+        "id": "D-06",
+        "status": "取消",
+        "count": 8,
+        "unit_price": 725
+      },
+      {
+        "id": "E-06",
+        "status": "未払い",
+        "count": 8,
+        "unit_price": 325
+      }
+    ],
+    "paid_total": 9075,
+    "largest_paid_id": "A-06",
+    "unknown_invoice_date": null
+  },
+  "v07": {
+    "rows": [
+      {
+        "id": "A-07",
+        "status": "支払済",
+        "count": 6,
+        "unit_price": 1025
+      },
+      {
+        "id": "C-07",
+        "status": "支払済",
+        "count": 6,
+        "unit_price": 1600
+      },
+      {
+        "id": "D-07",
+        "status": "支払済",
+        "count": 8,
+        "unit_price": 1350
+      },
+      {
+        "id": "E-07",
+        "status": "取消",
+        "count": 1,
+        "unit_price": 1000
+      },
+      {
+        "id": "B-07",
+        "status": "支払済",
+        "count": 9,
+        "unit_price": 1950
+      }
+    ],
+    "paid_total": 44100,
+    "largest_paid_id": "B-07",
+    "unknown_invoice_date": null
+  },
+  "v08": {
+    "rows": [
+      {
+        "id": "D-08",
+        "status": "取消",
+        "count": 5,
+        "unit_price": 750
+      },
+      {
+        "id": "C-08",
+        "status": "未払い",
+        "count": 6,
+        "unit_price": 1925
+      },
+      {
+        "id": "A-08",
+        "status": "支払済",
+        "count": 5,
+        "unit_price": 1850
+      },
+      {
+        "id": "E-08",
+        "status": "未払い",
+        "count": 4,
+        "unit_price": 1150
+      },
+      {
+        "id": "B-08",
+        "status": "取消",
+        "count": 5,
+        "unit_price": 650
+      }
+    ],
+    "paid_total": 9250,
+    "largest_paid_id": "A-08",
+    "unknown_invoice_date": null
+  },
+  "v09": {
+    "rows": [
+      {
+        "id": "A-09",
+        "status": "支払済",
+        "count": 2,
+        "unit_price": 1150
+      },
+      {
+        "id": "C-09",
+        "status": "取消",
+        "count": 5,
+        "unit_price": 1550
+      },
+      {
+        "id": "D-09",
+        "status": "未払い",
+        "count": 7,
+        "unit_price": 1300
+      },
+      {
+        "id": "E-09",
+        "status": "取消",
+        "count": 9,
+        "unit_price": 1525
+      },
+      {
+        "id": "B-09",
+        "status": "支払済",
+        "count": 9,
+        "unit_price": 375
+      }
+    ],
+    "paid_total": 5675,
+    "largest_paid_id": "B-09",
+    "unknown_invoice_date": null
+  },
+  "v10": {
+    "rows": [
+      {
+        "id": "E-10",
+        "status": "未払い",
+        "count": 7,
+        "unit_price": 1800
+      },
+      {
+        "id": "B-10",
+        "status": "支払済",
+        "count": 6,
+        "unit_price": 1425
+      },
+      {
+        "id": "D-10",
+        "status": "取消",
+        "count": 4,
+        "unit_price": 375
+      },
+      {
+        "id": "A-10",
+        "status": "支払済",
+        "count": 3,
+        "unit_price": 1150
+      },
+      {
+        "id": "C-10",
+        "status": "支払済",
+        "count": 1,
+        "unit_price": 1175
+      }
+    ],
+    "paid_total": 13175,
+    "largest_paid_id": "B-10",
+    "unknown_invoice_date": null
+  }
+}

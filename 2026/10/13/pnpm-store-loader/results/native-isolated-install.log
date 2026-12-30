@@ -1,0 +1,47 @@
+Progress: resolved 0, reused 0, downloaded 1, added 0
+Downloading @img/sharp-libvips-darwin-arm64@1.2.4: 0.00 B/7.64 MB
+[WARN] 1 deprecated subdependencies found: prebuild-install@7.1.3
+Packages are cloned from the content-addressable store to the virtual store.
+  Content-addressable store is at: $WORK/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Progress: resolved 18, reused 0, downloaded 44, added 3
+Packages: +42
+++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 42, reused 0, downloaded 44, added 42, done
+.../node_modules/better-sqlite3 install$ prebuild-install || node-gyp rebuild --release
+.../sharp@0.34.5/node_modules/sharp install$ node install/check.js || npm run build
+.../node_modules/better-sqlite3 install: prebuild-install warn install No prebuilt binaries found (target=26.10.0 runtime=node arch=arm64 libc= platform=darwin)
+.../node_modules/better-sqlite3 install: sh: node-gyp: command not found
+.../node_modules/better-sqlite3 install: Failed
+.../sharp@0.34.5/node_modules/sharp install: 
+.../sharp@0.34.5/node_modules/sharp install: > sharp@0.34.5 build
+.../sharp@0.34.5/node_modules/sharp install: > node install/build.js
+.../sharp@0.34.5/node_modules/sharp install: 
+.../sharp@0.34.5/node_modules/sharp install: sharp: Attempting to build from source via node-gyp
+.../sharp@0.34.5/node_modules/sharp install: sharp: See https://sharp.pixelplumbing.com/install#building-from-source
+.../sharp@0.34.5/node_modules/sharp install: sharp: Please add node-addon-api to your dependencies
+.../sharp@0.34.5/node_modules/sharp install: Failed
+Error: ERR_PNPM_EXECUTOR_LIFECYCLE_SCRIPT_FAILED
+
+  × installing dependencies
+  ╰─▶ better-sqlite3@12.6.2 install: `prebuild-install || node-gyp rebuild
+      --release` exited with exit status: 127
+
+       20.37 real         0.80 user         0.68 sys
+           220102656  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               75961  page reclaims
+                1299  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 590  messages sent
+                4698  messages received
+                  12  signals received
+                2947  voluntary context switches
+               20680  involuntary context switches
+          3359790337  instructions retired
+          1724231048  cycles elapsed
+            48825040  peak memory footprint

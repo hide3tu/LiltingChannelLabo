@@ -1,0 +1,21 @@
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 2, reused 2, downloaded 0, added 0, done
+Done in 1.3s using pnpm v12.11.2
+        1.27 real         0.01 user         0.01 sys
+            35438592  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                4235  page reclaims
+                  17  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  14  voluntary context switches
+                 431  involuntary context switches
+           164096117  instructions retired
+            86630025  cycles elapsed
+            14434880  peak memory footprint

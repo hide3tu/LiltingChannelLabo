@@ -1,0 +1,19 @@
+{"node":"26.10.0","esm":"ok","commonjs":"ok","jsonImport":"ok","resolved":"$WORK/projects/simple-loaded/node_modules/.pnpm/.pnpm-loader/7c5f372425355293c448d7405cb3b0a1fe19402bd0298caae8e341077624f0b7/package.json","exists":false,"filesystem":{"status":"error","code":"ENOENT"}}
+        0.03 real         0.03 user         0.00 sys
+            68632576  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                4335  page reclaims
+                  89  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 109  involuntary context switches
+           466098949  instructions retired
+           155517242  cycles elapsed
+            20155056  peak memory footprint

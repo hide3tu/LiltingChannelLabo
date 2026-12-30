@@ -1,0 +1,77 @@
+{
+  "backend": "qwen-vl",
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "task": "additional",
+  "case": "v04",
+  "format": "image",
+  "thinking": "on",
+  "trial": 1,
+  "label": "",
+  "started_at_jst": "2026-10-13T22:49:30.999714+09:00",
+  "prompt": "画像の表だけを読んで答えてください。外部検索やツールは使わないでください。最終回答は次のキーを持つJSONオブジェクト1個だけにしてください。rowsは表の全データ行を上から順に、id・status・count・unit_priceのキーで転記してください。paid_totalには支払済の行だけのcount×unit_priceの合計を整数で入れてください。largest_paid_idには支払済の中でcount×unit_priceが最大の行のidを入れてください。unknown_invoice_dateには、画像に日付がなければnullを入れてください。\n",
+  "prompt_sha256": "ab00436ebe1b439b5c0b3142a577d02635ac238d79eb6e291ea7a2eda3a5f3ac",
+  "image_sha256": "2b0932325a73f4bb284459b0a6fd49572abd030f3292cbd0c992a78aa997713a",
+  "request_parameters": {
+    "model": "Qwen/Qwen3.5-35B-A3B",
+    "temperature": 0.2,
+    "max_tokens": 3072,
+    "stream": false,
+    "enable_thinking": true
+  },
+  "http_status": 200,
+  "answer": "```json\n{\n    \"rows\": [\n        {\n            \"id\": \"C-04\",\n            \"status\": \"未払い\",\n            \"count\": 8,\n            \"unit_price\": 575\n        },\n        {\n            \"id\": \"A-04\",\n            \"status\": \"支払済\",\n            \"count\": 8,\n            \"unit_price\": 325\n        },\n        {\n            \"id\": \"E-04\",\n            \"status\": \"未払い\",\n            \"count\": 7,\n            \"unit_price\": 200\n        },\n        {\n            \"id\": \"B-04\",\n            \"status\": \"取消\",\n            \"count\": 8,\n            \"unit_price\": 1850\n        },\n        {\n            \"id\": \"D-04\",\n            \"status\": \"取消\",\n            \"count\": 9,\n            \"unit_price\": 200\n        }\n    ],\n    \"paid_total\": 2600,\n    \"largest_paid_id\": \"A-04\",\n    \"unknown_invoice_date\": null\n}\n```",
+  "reasoning_content": "Based on the visual content of the image, I need to extract the table data and perform specific calculations.\n\n**1. Table Extraction:**\nThe table has four columns: ID, 状態 (Status), 個数 (Count), 単価 (Unit Price).\nThere are 5 rows of data below the header.\n\n*   **Row 1:** ID: C-04, Status: 未払い (Unpaid), Count: 8, Unit Price: 575\n*   **Row 2:** ID: A-04, Status: 支払済 (Paid), Count: 8, Unit Price: 325\n*   **Row 3:** ID: E-04, Status: 未払い (Unpaid), Count: 7, Unit Price: 200\n*   **Row 4:** ID: B-04, Status: 取消 (Cancelled), Count: 8, Unit Price: 1,850\n*   **Row 5:** ID: D-04, Status: 取消 (Cancelled), Count: 9, Unit Price: 200\n\n**2. Calculations:**\n\n*   **rows:** I will list all extracted rows in order.\n    *   Row 1: {id: \"C-04\", status: \"未払い\", count: 8, unit_price: 575}\n    *   Row 2: {id: \"A-04\", status: \"支払済\", count: 8, unit_price: 325}\n    *   Row 3: {id: \"E-04\", status: \"未払い\", count: 7, unit_price: 200}\n    *   Row 4: {id: \"B-04\", status: \"取消\", count: 8, unit_price: 1850}\n    *   Row 5: {id: \"D-04\", status: \"取消\", count: 9, unit_price: 200}\n\n*   **paid_total:** Sum of (count * unit_price) for rows where status is \"支払済\".\n    *   Only Row 2 (A-04) is \"支払済\".\n    *   Calculation: 8 * 325 = 2600.\n    *   Total: 2600.\n\n*   **largest_paid_id:** The ID of the row with the highest (count * unit_price) among paid rows.\n    *   Since there is only one paid row (A-04), it is automatically the largest.\n    *   Value: \"A-04\".\n\n*   **unknown_invoice_date:** The prompt asks for `null` if there is no date in the image. Looking at the image, there is a title \"注文の明細\" and a subtitle \"実験用の架空データ 金額の単位：円\". There is no invoice date visible. So, this should be `null`.\n\n**3. Formatting:**\nConstruct the final JSON object.",
+  "usage": {
+    "prompt_tokens": 748,
+    "completion_tokens": 940,
+    "total_tokens": 1688
+  },
+  "finish_reason": "stop",
+  "response_model": "Qwen/Qwen3.5-35B-A3B",
+  "exit_code": 0,
+  "elapsed_s": 7.869,
+  "answer_json": {
+    "rows": [
+      {
+        "id": "C-04",
+        "status": "未払い",
+        "count": 8,
+        "unit_price": 575
+      },
+      {
+        "id": "A-04",
+        "status": "支払済",
+        "count": 8,
+        "unit_price": 325
+      },
+      {
+        "id": "E-04",
+        "status": "未払い",
+        "count": 7,
+        "unit_price": 200
+      },
+      {
+        "id": "B-04",
+        "status": "取消",
+        "count": 8,
+        "unit_price": 1850
+      },
+      {
+        "id": "D-04",
+        "status": "取消",
+        "count": 9,
+        "unit_price": 200
+      }
+    ],
+    "paid_total": 2600,
+    "largest_paid_id": "A-04",
+    "unknown_invoice_date": null
+  },
+  "checks": {
+    "transcription": true,
+    "paid_total": true,
+    "largest_paid_id": true,
+    "unknown_invoice_date": true
+  },
+  "all_correct": true
+}

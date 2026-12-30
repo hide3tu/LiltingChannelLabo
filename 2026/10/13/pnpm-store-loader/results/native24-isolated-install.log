@@ -1,0 +1,39 @@
+Progress: resolved 0, reused 1, downloaded 0, added 0
+[WARN] 1 deprecated subdependencies found: prebuild-install@7.1.3
+Progress: resolved 1, reused 44, downloaded 0, added 0
+Packages are cloned from the content-addressable store to the virtual store.
+  Content-addressable store is at: $WORK/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +42
+++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 42, reused 44, downloaded 0, added 42, done
+.../node_modules/better-sqlite3 install$ prebuild-install || node-gyp rebuild --release
+.../sharp@0.34.5/node_modules/sharp install$ node install/check.js || npm run build
+.../sharp@0.34.5/node_modules/sharp install: Done
+.../node_modules/better-sqlite3 install: (node:901) [DEP0176] DeprecationWarning: fs.R_OK is deprecated, use fs.constants.R_OK instead
+.../node_modules/better-sqlite3 install: (Use `node --trace-deprecation ...` to show where the warning was created)
+.../node_modules/better-sqlite3 install: Done
+
+dependencies:
++ better-sqlite3 12.6.2
++ sharp 0.34.5
+
+Done in 42.2s using pnpm v12.11.2
+       42.43 real         0.15 user         0.20 sys
+            70500352  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               15771  page reclaims
+                 194  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 466  voluntary context switches
+                7642  involuntary context switches
+           960753777  instructions retired
+           639141125  cycles elapsed
+            30081672  peak memory footprint
