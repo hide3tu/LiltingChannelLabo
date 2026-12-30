@@ -2,7 +2,7 @@
 
 Qwen4-35B-A3B（ggml-org の GGUF、Q8_0 と Q4_K_M）を、EVO-X2（Ryzen AI Max+ 395、Ubuntu、llama.cpp Vulkan）と M1 Max 64GB（llama.cpp Metal、mlx-lm、Ollama）で同じテスト一式にかけたときのスクリプト。生成速度、常駐メモリ、長文入力、MTP投機的デコード、日本語出力に他言語が混ざる現象の切り分けに使った。
 
-記事: [JA](https://www.lilting.ch/articles/qwen4-35b-a3b-evo-x2-m1max-test)（ドラフト）
+記事: [JA](https://www.lilting.ch/articles/qwen4-35b-a3b-evo-x2-m1max-test) / [EN](https://www.lilting.ch/en/articles/qwen4-35b-a3b-evo-x2-m1max-test)
 
 ## 前提
 

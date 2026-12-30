@@ -2,7 +2,7 @@
 
 M4・16GiB・macOS 26.5.2で実施。記事は `draft: true`、実験資材はローカル作成のみで未コミット・未プッシュ。
 
-[記事のローカルプレビュー](http://localhost:4321/articles/minicpm-v-4-7-mac-mini)
+記事: [JA](https://www.lilting.ch/articles/minicpm-v-4-7-mac-mini) / [EN](https://www.lilting.ch/en/articles/minicpm-v-4-7-mac-mini)
 
 ## 結果
 

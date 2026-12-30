@@ -2,7 +2,7 @@
 
 Google Researchの [cogentic_research_papers](https://github.com/google-research/google-research/tree/4a7bc8ab0bc7/cogentic_research_papers) にある「Polynomial Dimension Dependence for Fictitious Play Convergence」の定理1を確かめる。論文の行列 $A_d$ を定義どおりに有理数・整数で厳密に組み、同時架空プレイ（定義1、辞書順のタイブレーク）を回す。
 
-記事: [JA](https://www.lilting.ch/articles/cogentic-gemini-research-papers-integer-factorization)（ドラフト）
+記事: [JA](https://www.lilting.ch/articles/cogentic-gemini-research-papers-integer-factorization) / [EN](https://www.lilting.ch/en/articles/cogentic-gemini-research-papers-integer-factorization)
 
 ## 実行方法
 

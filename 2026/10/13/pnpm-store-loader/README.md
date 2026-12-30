@@ -1,6 +1,6 @@
 # pnpm Store Loaderの隔離環境テスト
 
-2026年10月13日の実験用スナップショット。[ブログ記事](https://lilting.ch/articles/pnpm-store-loader)は下書き。ソースと記録も公開前。
+2026年10月13日の実験用スナップショット。記事: [JA](https://www.lilting.ch/articles/pnpm-store-loader) / [EN](https://www.lilting.ch/en/articles/pnpm-store-loader)
 
 macOS ARM64用。既存のNode.js、pnpm、ブログの依存ディレクトリを変更せず、別ディレクトリに配布バイナリ、ストア、キャッシュ、試験用プロジェクトを作る。OSの権限制限を行うサンドボックスではない。
 

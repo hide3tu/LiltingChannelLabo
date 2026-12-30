@@ -43,4 +43,4 @@ SolとOpusは2回とも24/24、Gemini 3.8 Flash Highは2回とも23/24。
 Geminiの失敗は `10**400` に対するmath.isfiniteのOverflowError。
 集計と資料照合A〜Cは全回答正答。この小テストから一般的な能力の順位は出せない。
 
-記事: https://www.lilting.ch/articles/gemini-4-argon-sol-6-1-opus-5-5-comparison （ローカルドラフト、公開承認待ち）
+記事: [JA](https://www.lilting.ch/articles/gemini-4-argon-sol-6-1-opus-5-5-comparison) / [EN](https://www.lilting.ch/en/articles/gemini-4-argon-sol-6-1-opus-5-5-comparison)

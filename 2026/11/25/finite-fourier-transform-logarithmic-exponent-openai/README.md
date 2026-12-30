@@ -2,7 +2,7 @@
 
 OpenAIの「[The logarithmic exponent of finite Fourier transforms](https://github.com/openai/math/tree/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026)」（2026年11月24日付）の第4節「Prediction and exact spectral repair」に書かれた予測の式を、全部の組み合わせを数えるか厳密に計算して確かめる。乱数は使わない。
 
-記事: [JA](https://www.lilting.ch/articles/finite-fourier-transform-logarithmic-exponent-openai)（ドラフト）
+記事: [JA](https://www.lilting.ch/articles/finite-fourier-transform-logarithmic-exponent-openai) / [EN](https://www.lilting.ch/en/articles/finite-fourier-transform-logarithmic-exponent-openai)
 
 ## 実行方法
 

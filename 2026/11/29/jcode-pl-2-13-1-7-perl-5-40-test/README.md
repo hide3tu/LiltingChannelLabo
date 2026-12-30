@@ -2,7 +2,7 @@
 
 2026年11月29日にリリースされた [jcode.pl 2.13.1.7](https://github.com/tecolicom/jcode.pl/releases/tag/2.13.1.7) を、旧版と一緒に今のPerlで読み込み、変換結果をEncodeとバイト単位で比べる。2.13からの修正点の再現、`getcode` の自動判定、速度、昔のCGIの書き方が今どこで止まるかも見る。
 
-記事: [JA](https://www.lilting.ch/articles/jcode-pl-2-13-1-7-perl-5-40-test)（ドラフト）
+記事: [JA](https://www.lilting.ch/articles/jcode-pl-2-13-1-7-perl-5-40-test) / [EN](https://www.lilting.ch/en/articles/jcode-pl-2-13-1-7-perl-5-40-test)
 
 ## 実行方法
 
